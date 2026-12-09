@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="DEPARTAMENTO_MUNICIPIO" directorySegmentName="seg_0" id="D48DE773-6F28-8E49-16CF-3215FC8C1F7F">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 04:12:46 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<sourcePk>FA8103D2-22FA-60BC-6B74-6F37574354AB</sourcePk>
+<identifying>true</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>572EE9F1-A667-0189-B077-143AA07785F9</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>C46C3DCC-8254-0995-4E17-AA4D13563525</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
