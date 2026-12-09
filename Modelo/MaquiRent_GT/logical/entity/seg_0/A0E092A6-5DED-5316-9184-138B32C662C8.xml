@@ -69,7 +69,7 @@
 <dataTypeSize>250</dataTypeSize>
 <ownDataTypeParameters>250,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_contrato" id="B2FB9294-5E17-D90E-CAF5-0A56CB4A7410">
+<Attribute name="num_contrato" id="B2FB9294-5E17-D90E-CAF5-0A56CB4A7410">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 12:15:34 UTC</createdTime>
 <generatorID>9374A182-36AF-C4DE-1273-CE6DCAF78E67</generatorID>
@@ -83,7 +83,7 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="codigo_unidad" id="35964B59-312F-9485-A2FA-546B56F78561">
+<Attribute name="cod_unidad" id="35964B59-312F-9485-A2FA-546B56F78561">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 12:20:10 UTC</createdTime>
 <generatorID>105FFCEE-23B0-5E0D-A893-F323E168BCEC</generatorID>

@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="nombre_muni" id="9BAB1C8A-4B57-C1F7-B396-ED2110C6F10B">
+<Attribute name="nombre_municipio" id="9BAB1C8A-4B57-C1F7-B396-ED2110C6F10B">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 04:11:57 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -28,7 +28,7 @@
 <dataTypeSize>100</dataTypeSize>
 <ownDataTypeParameters>100,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="codigo_depto" id="D6218896-654A-F089-4DE0-C7D85B370426">
+<Attribute name="cod_departamento" id="D6218896-654A-F089-4DE0-C7D85B370426">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 04:12:46 UTC</createdTime>
 <generatorID>D48DE773-6F28-8E49-16CF-3215FC8C1F7F</generatorID>
@@ -41,21 +41,45 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_municipio" id="620AFAED-5A39-0CBD-CCE3-5A554DF08B41">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 19:21:57 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
-<identifier id="247D4A91-5F98-41F8-7BDF-797B5080E9FA" name="MUNICIPIO PK">
+<identifier id="F88BE3A3-B0CF-1750-0E13-235CF217171D" name="UQ_MUNICIPIO">
 <createdBy>Omen</createdBy>
-<createdTime>2026-12-09 04:12:13 UTC</createdTime>
+<createdTime>2026-12-09 19:23:48 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<newElementsIDs>D6218896-654A-F089-4DE0-C7D85B370426,9BAB1C8A-4B57-C1F7-B396-ED2110C6F10B</newElementsIDs>
+<usedAttributes>
+<attributeRef>D6218896-654A-F089-4DE0-C7D85B370426</attributeRef>
+<attributeRef>9BAB1C8A-4B57-C1F7-B396-ED2110C6F10B</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="60D9D810-4CB8-410D-E636-41A65AFD3508" name="MUNICIPIO PK">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 19:26:50 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
-<attributeRef>9BAB1C8A-4B57-C1F7-B396-ED2110C6F10B</attributeRef>
-<attributeRef>D6218896-654A-F089-4DE0-C7D85B370426</attributeRef>
+<attributeRef>620AFAED-5A39-0CBD-CCE3-5A554DF08B41</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

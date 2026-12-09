@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="codigo_depto" id="72212B94-D5A6-A867-6779-30DAFA445EA5">
+<Attribute name="cod_departamento" id="72212B94-D5A6-A867-6779-30DAFA445EA5">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 04:07:21 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -28,7 +28,7 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="nombre_depto" id="6FDE61FA-0117-C53E-F3C2-1EB9C9FF4C08">
+<Attribute name="nombre" id="6FDE61FA-0117-C53E-F3C2-1EB9C9FF4C08">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 04:07:47 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -53,6 +53,18 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>72212B94-D5A6-A867-6779-30DAFA445EA5</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="68C7D84C-6596-5801-062A-70DB9CEE0293" name="UQ_DEPARTAMENTO_NOMBRE">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 19:20:26 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<newElementsIDs>6FDE61FA-0117-C53E-F3C2-1EB9C9FF4C08</newElementsIDs>
+<usedAttributes>
+<attributeRef>6FDE61FA-0117-C53E-F3C2-1EB9C9FF4C08</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

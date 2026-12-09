@@ -27,7 +27,7 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="marca" id="159CF190-FD76-7C06-BB5A-8DBCDBBC6677">
+<Attribute name="nombre" id="159CF190-FD76-7C06-BB5A-8DBCDBBC6677">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 11:22:52 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -52,6 +52,18 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>54DE5BA0-8293-5F7F-9A7E-44AC7DB32749</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="173E11DD-4F55-65F6-A228-1888F7842ABD" name="UQ_MARCA_NOMBRE">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 19:39:01 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<newElementsIDs>159CF190-FD76-7C06-BB5A-8DBCDBBC6677</newElementsIDs>
+<usedAttributes>
+<attributeRef>159CF190-FD76-7C06-BB5A-8DBCDBBC6677</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

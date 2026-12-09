@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="codigo_unidad" id="A7078A94-D17C-538D-D2C3-BF963E32091E">
+<Attribute name="cod_unidad" id="A7078A94-D17C-538D-D2C3-BF963E32091E">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 11:55:00 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -28,7 +28,7 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="numero_de_serie" id="9CA769E9-CD1D-23B7-B299-D60222A3C2C0">
+<Attribute name="num_serie" id="9CA769E9-CD1D-23B7-B299-D60222A3C2C0">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 11:55:13 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -53,7 +53,7 @@
 <logicalDatatype>LOGDT008</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="codigo_modelo" id="0462FF26-C3F4-27C8-438D-2255F08FA1D3">
+<Attribute name="cod_modelo" id="0462FF26-C3F4-27C8-438D-2255F08FA1D3">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 11:58:11 UTC</createdTime>
 <generatorID>B4F19FA7-35B7-73F5-6A3A-2630025B9FC1</generatorID>
@@ -66,23 +66,9 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="id_estado" id="8A120B95-81D8-487D-03EA-E2369D2D5A55">
-<createdBy>Omen</createdBy>
-<createdTime>2026-12-09 11:59:25 UTC</createdTime>
-<generatorID>25E6F31F-6C30-938F-5668-134408207B5C</generatorID>
-<ownerDesignName>MaquiRent_GT</ownerDesignName>
-<engineerTo>
-<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
-</engineerTo>
-<referedAttribute>7DED13B4-2514-99AC-F83F-51769F150722</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="codigo_sucursal" id="889E3F94-A2CF-4E23-8772-8CAB16E56F43">
+<Attribute name="cod_sucursal" id="889E3F94-A2CF-4E23-8772-8CAB16E56F43">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 12:00:54 UTC</createdTime>
 <generatorID>49F99452-AD00-A1F3-2654-E20C99C26768</generatorID>
@@ -96,6 +82,19 @@
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado_operativo" id="A697D7C5-ED5E-5A10-5F21-FC7C86A67CFC">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 19:43:05 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

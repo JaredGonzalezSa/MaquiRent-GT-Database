@@ -27,7 +27,7 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="categoria" id="8AC72752-BFC2-8467-819A-C148578B7019">
+<Attribute name="nombre" id="8AC72752-BFC2-8467-819A-C148578B7019">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 11:21:35 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -52,6 +52,18 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>87C612FD-0E3C-BE54-82B5-7EAC7085698D</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="BE269DEF-BE2D-1E94-06E0-0745CA088ECA" name="UQ_CATEGORIA_NOMBR">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 19:39:36 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<newElementsIDs>8AC72752-BFC2-8467-819A-C148578B7019</newElementsIDs>
+<usedAttributes>
+<attributeRef>8AC72752-BFC2-8467-819A-C148578B7019</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

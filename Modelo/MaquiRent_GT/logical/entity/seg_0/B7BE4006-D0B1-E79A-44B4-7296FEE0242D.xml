@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="codigo_empleado" id="83B09486-1650-447D-8AB6-8BE8377854A4">
+<Attribute name="cod_empleado" id="83B09486-1650-447D-8AB6-8BE8377854A4">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 04:33:33 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -79,7 +79,7 @@
 <logicalDatatype>LOGDT008</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="codigo_sucursal" id="F7CD96D4-16ED-2691-6530-B8F43533BBEF">
+<Attribute name="cod_sucursal" id="F7CD96D4-16ED-2691-6530-B8F43533BBEF">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 04:43:59 UTC</createdTime>
 <generatorID>582AC013-7E2A-7888-F526-F7B9518933A5</generatorID>
@@ -94,7 +94,7 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="codigo_cargo" id="038E0BD7-A744-6BDC-8056-AA359B88BE3D">
+<Attribute name="cod_cargo" id="038E0BD7-A744-6BDC-8056-AA359B88BE3D">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 04:45:31 UTC</createdTime>
 <generatorID>050BD10C-51CE-9951-D189-DC88C4AC379F</generatorID>

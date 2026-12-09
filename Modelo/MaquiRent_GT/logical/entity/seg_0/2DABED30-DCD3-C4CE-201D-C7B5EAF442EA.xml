@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="id_devolucion" id="D2ADCBDD-E4DE-B35A-BD33-B2889102E585">
+<Attribute name="cod_devolucion" id="D2ADCBDD-E4DE-B35A-BD33-B2889102E585">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 13:29:41 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -39,7 +39,7 @@
 <logicalDatatype>LOGDT008</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_contrato" id="B9A495A2-C3A4-0E05-AA00-9944F9B9F3E0">
+<Attribute name="num_contrato" id="B9A495A2-C3A4-0E05-AA00-9944F9B9F3E0">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 13:32:33 UTC</createdTime>
 <generatorID>71F134D0-9D08-0D29-4D08-9608D4E46511</generatorID>
@@ -53,7 +53,7 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="codigo_empleado" id="120ADD33-2F92-0BA2-092E-48BBF4E8C22D">
+<Attribute name="cod_empleado" id="120ADD33-2F92-0BA2-092E-48BBF4E8C22D">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 13:34:45 UTC</createdTime>
 <generatorID>E95EECA0-04C2-852D-2081-D1A9460D843A</generatorID>
@@ -80,6 +80,18 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>D2ADCBDD-E4DE-B35A-BD33-B2889102E585</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="649C1306-C848-28F5-103F-80317F17AF1B" name="UQ_DEVOLUCION_CONTRATO">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 20:10:21 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<newElementsIDs>B9A495A2-C3A4-0E05-AA00-9944F9B9F3E0</newElementsIDs>
+<usedAttributes>
+<attributeRef>B9A495A2-C3A4-0E05-AA00-9944F9B9F3E0</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

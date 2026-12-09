@@ -27,7 +27,7 @@
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="tipo_documento" id="36AABC07-483C-E8BA-1F9D-7D0B5A9FFA09">
+<Attribute name="nombre" id="36AABC07-483C-E8BA-1F9D-7D0B5A9FFA09">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 11:13:44 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -52,6 +52,18 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>28C4A21F-9220-5CE1-29F4-6A85F46B10C9</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="AF05D62A-31DA-7D91-AF12-A19DA24BCDAD" name="UQ_TIPO_DOCUMENTO_NOMBRE">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 19:36:48 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<newElementsIDs>36AABC07-483C-E8BA-1F9D-7D0B5A9FFA09</newElementsIDs>
+<usedAttributes>
+<attributeRef>36AABC07-483C-E8BA-1F9D-7D0B5A9FFA09</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="codigo_sucursal" id="924948DC-65F1-4ABB-6E5E-C4D67EC48FDB">
+<Attribute name="cod_sucursal" id="924948DC-65F1-4ABB-6E5E-C4D67EC48FDB">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 04:16:06 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -67,35 +67,19 @@
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="nombre_muni" id="B60C2F2D-8033-948E-A840-6C72C10E025E">
+<Attribute name="id_municipio" id="DC91BD51-C6BC-2075-0CE0-56E40F6009CA">
 <createdBy>Omen</createdBy>
-<createdTime>2026-12-09 04:27:37 UTC</createdTime>
+<createdTime>2026-12-09 19:30:32 UTC</createdTime>
 <generatorID>093F3569-D5CE-3341-98CF-5A44456BCC49</generatorID>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
-<referedAttribute>9BAB1C8A-4B57-C1F7-B396-ED2110C6F10B</referedAttribute>
+<referedAttribute>620AFAED-5A39-0CBD-CCE3-5A554DF08B41</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>100</dataTypeSize>
-<ownDataTypeParameters>100,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="codigo_depto" id="18146C83-34A5-A7EB-8A9B-5A687D3107CF">
-<createdBy>Omen</createdBy>
-<createdTime>2026-12-09 04:27:37 UTC</createdTime>
-<generatorID>093F3569-D5CE-3341-98CF-5A44456BCC49</generatorID>
-<ownerDesignName>MaquiRent_GT</ownerDesignName>
-<engineerTo>
-<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
-</engineerTo>
-<referedAttribute>D6218896-654A-F089-4DE0-C7D85B370426</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
@@ -107,6 +91,7 @@
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
 <pk>true</pk>
+<newElementsIDs>924948DC-65F1-4ABB-6E5E-C4D67EC48FDB</newElementsIDs>
 <usedAttributes>
 <attributeRef>924948DC-65F1-4ABB-6E5E-C4D67EC48FDB</attributeRef>
 </usedAttributes>

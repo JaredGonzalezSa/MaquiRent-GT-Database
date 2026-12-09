@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="codigo_modelo" id="F5A9B979-CFF7-FAD4-7B40-FC949609EF97">
+<Attribute name="cod_modelo" id="F5A9B979-CFF7-FAD4-7B40-FC949609EF97">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 11:30:26 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -28,7 +28,7 @@
 <dataTypeSize>10</dataTypeSize>
 <ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="nombre_modelo" id="5A5BF150-484F-368F-2F78-D145AAEEB991">
+<Attribute name="nombre" id="5A5BF150-484F-368F-2F78-D145AAEEB991">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 11:30:42 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
