@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>A5434ECD-E5B6-7F4B-AEF6-BAE5C874C754</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>caracteriza</nameOnSource>
+<nameOnTarget>presenta</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>FA8103D2-22FA-60BC-6B74-6F37574354AB</sourcePk>
 <identifying>true</identifying>
+<nameOnSource>contiene</nameOnSource>
+<nameOnTarget>pertenece a</nameOnTarget>
 <optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>DD4FB88D-7840-323B-9EAA-6108E72372A0</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>agrupa</nameOnSource>
+<nameOnTarget>corresponde a</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

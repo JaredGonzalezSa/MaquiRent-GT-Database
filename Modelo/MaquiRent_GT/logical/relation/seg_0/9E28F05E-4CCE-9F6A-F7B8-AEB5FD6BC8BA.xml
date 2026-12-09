@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>F6BD038C-7724-3FA4-7760-6ACB83C0CB0D</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>clasifica</nameOnSource>
+<nameOnTarget>pertenece a</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

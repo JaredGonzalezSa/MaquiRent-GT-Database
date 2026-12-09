@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>25DDF084-6D06-66A4-C8C9-B37DAF627FAC</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>solicita</nameOnSource>
+<nameOnTarget>corresponde a</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

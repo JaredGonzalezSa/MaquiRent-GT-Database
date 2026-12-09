@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>5E40004C-7D31-B840-4614-4BB0A8157355</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>distingue</nameOnSource>
+<nameOnTarget>pertenece a</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

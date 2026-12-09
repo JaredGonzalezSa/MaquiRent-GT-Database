@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>62245709-C11E-098F-2CC4-C75E0BD41335</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>corresponde a</nameOnSource>
+<nameOnTarget>utiliza</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>E75C62A3-4C23-253B-615E-9A896BB671D4</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>clasifica</nameOnSource>
+<nameOnTarget>utiliza</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

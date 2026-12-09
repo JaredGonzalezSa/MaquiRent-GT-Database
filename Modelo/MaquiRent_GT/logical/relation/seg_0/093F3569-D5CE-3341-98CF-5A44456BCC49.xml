@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>247D4A91-5F98-41F8-7BDF-797B5080E9FA</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>alberga</nameOnSource>
+<nameOnTarget>se ubica en</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

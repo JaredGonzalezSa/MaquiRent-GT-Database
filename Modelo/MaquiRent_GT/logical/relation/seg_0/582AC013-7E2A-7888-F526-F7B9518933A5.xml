@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>7FA68870-44DD-0E78-6E38-BA60EE9F9BB1</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>emplea</nameOnSource>
+<nameOnTarget>trabaja en</nameOnTarget>
 <optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
