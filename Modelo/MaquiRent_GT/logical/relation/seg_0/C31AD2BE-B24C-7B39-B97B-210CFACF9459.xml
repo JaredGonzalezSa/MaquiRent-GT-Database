@@ -10,6 +10,8 @@
 <targetTransferable>false</targetTransferable>
 <sourcePk>E3B1F87D-9BF5-C972-E7A0-492798F676B9</sourcePk>
 <identifying>true</identifying>
+<nameOnSource>figura en</nameOnSource>
+<nameOnTarget>referencia</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

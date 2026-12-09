@@ -10,6 +10,8 @@
 <targetTransferable>false</targetTransferable>
 <sourcePk>7AD6450F-475C-8CA7-42E8-C6FFC76D42D6</sourcePk>
 <identifying>true</identifying>
+<nameOnSource>incluye</nameOnSource>
+<nameOnTarget>pertenece a</nameOnTarget>
 <optionalSource>false</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
