@@ -115,15 +115,19 @@
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
+<constraintName>CK_CLIENTE_TIPO</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="tipo_cliente IN (&apos;INDIVIDUAL&apos;, &apos;EMPRESA&apos;)"/>
+</checkConstraint>
 <ownDataTypeParameters>30,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
-<identifier id="25DDF084-6D06-66A4-C8C9-B37DAF627FAC" name="cliente PK">
+<identifier id="25DDF084-6D06-66A4-C8C9-B37DAF627FAC" name="CLIENTE PK">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 11:10:12 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -131,6 +135,7 @@
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
 <pk>true</pk>
+<newElementsIDs>CE12D448-A9AA-C568-3EE6-EC867556E535</newElementsIDs>
 <usedAttributes>
 <attributeRef>CE12D448-A9AA-C568-3EE6-EC867556E535</attributeRef>
 </usedAttributes>

@@ -47,9 +47,13 @@
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
+<constraintName>CK_CONTRATO_FECHAS</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT008</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="fecha_prevista_devolucion &gt;= fecha_inicio"/>
+</checkConstraint>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="cod_cliente" id="B31349D0-DFBD-9031-8A39-1B9650B5164A">
@@ -89,10 +93,15 @@
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
+<constraintName>CK_CONTRATO_ESTADO</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="estado IN (&apos;ACTIVO&apos;, &apos;FINALIZADO&apos;, &apos;CANCELADO&apos;, &apos;VENCIDO&apos;)"/>
+</checkConstraint>
+<defaultValue>&apos;ACTIVO&apos;</defaultValue>
 <ownDataTypeParameters>30,,</ownDataTypeParameters>
 </Attribute>
 </attributes>

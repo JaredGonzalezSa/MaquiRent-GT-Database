@@ -22,11 +22,15 @@
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
+<constraintName>CK_DETALLE_TARIFA</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
 <dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="tarifa_aplicada &gt; 0"/>
+</checkConstraint>
 <ownDataTypeParameters>,10,2</ownDataTypeParameters>
 </Attribute>
 <Attribute name="cod_unidad" id="1908B4D8-CB02-6C62-25A2-2DFAA2FBE977">
@@ -42,7 +46,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="num_contrato" id="95EA5B76-6A30-10AA-BACF-A91E8DBD676B">
 <createdBy>Omen</createdBy>
@@ -68,10 +72,10 @@
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
 <pk>true</pk>
-<newElementsIDs>64FF1C53-CF5F-3B84-4C5C-29E403019A1D,A4A32BF1-3848-9ABC-81AA-00E00C99C2C7</newElementsIDs>
+<newElementsIDs>A4A32BF1-3848-9ABC-81AA-00E00C99C2C7,64FF1C53-CF5F-3B84-4C5C-29E403019A1D</newElementsIDs>
 <usedAttributes>
-<attributeRef>1908B4D8-CB02-6C62-25A2-2DFAA2FBE977</attributeRef>
 <attributeRef>95EA5B76-6A30-10AA-BACF-A91E8DBD676B</attributeRef>
+<attributeRef>1908B4D8-CB02-6C62-25A2-2DFAA2FBE977</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

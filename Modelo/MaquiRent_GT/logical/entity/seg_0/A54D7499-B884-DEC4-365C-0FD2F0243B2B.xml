@@ -66,7 +66,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>10</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="cod_sucursal" id="889E3F94-A2CF-4E23-8772-8CAB16E56F43">
 <createdBy>Omen</createdBy>
@@ -90,10 +90,15 @@
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
+<constraintName>CK_UNIDAD_ESTADO</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="estado_operativo IN (&apos;DISPONIBLE&apos;, &apos;ALQUILADA&apos;, &apos;MANTENIMIENTO&apos;, &apos;FUERA_DE_SERVICIO&apos;)"/>
+</checkConstraint>
+<defaultValue>&apos;DISPONIBLE&apos;</defaultValue>
 <ownDataTypeParameters>30,,</ownDataTypeParameters>
 </Attribute>
 </attributes>

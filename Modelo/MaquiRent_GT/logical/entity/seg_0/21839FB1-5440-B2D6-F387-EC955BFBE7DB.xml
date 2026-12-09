@@ -47,11 +47,15 @@
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
+<constraintName>CK_PAGO_MONTO</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>10</dataTypePrecision>
 <dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="monto &gt; 0"/>
+</checkConstraint>
 <ownDataTypeParameters>,10,2</ownDataTypeParameters>
 </Attribute>
 <Attribute name="num_contrato" id="52430F62-A174-B873-060C-E59566F040DC">
@@ -75,15 +79,20 @@
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
+<constraintName>CK_PAGO_METODO</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="metodo_pago IN (&apos;EFECTIVO&apos;, &apos;TARJETA&apos;, &apos;TRANSFERENCIA&apos;)"/>
+</checkConstraint>
+<defaultValue>&apos;EFECTIVO&apos;</defaultValue>
 <ownDataTypeParameters>30,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
-<identifier id="5F8114BA-21A2-CBFC-083F-04603FEDC61D" name="PAGOS PK">
+<identifier id="5F8114BA-21A2-CBFC-083F-04603FEDC61D" name="PAGO PK">
 <createdBy>Omen</createdBy>
 <createdTime>2026-12-09 13:23:48 UTC</createdTime>
 <ownerDesignName>MaquiRent_GT</ownerDesignName>
@@ -91,6 +100,7 @@
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
 <pk>true</pk>
+<newElementsIDs>FF7D0FC4-BFF9-365C-90BB-BAF3E5580EF3</newElementsIDs>
 <usedAttributes>
 <attributeRef>FF7D0FC4-BFF9-365C-90BB-BAF3E5580EF3</attributeRef>
 </usedAttributes>

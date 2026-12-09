@@ -22,10 +22,14 @@
 <engineerTo>
 <item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
 </engineerTo>
+<constraintName>CK_DETALLE_DEV_CONDICION</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="condicion IN (&apos;BUENA&apos;, &apos;REGULAR&apos;, &apos;MALA&apos;)"/>
+</checkConstraint>
 <ownDataTypeParameters>30,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="observaciones" id="75E61B50-0E35-293D-B4FA-7DDD0BBB6B41">

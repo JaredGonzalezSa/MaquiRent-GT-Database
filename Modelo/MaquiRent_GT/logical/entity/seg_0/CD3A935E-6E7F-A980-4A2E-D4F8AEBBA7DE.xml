@@ -1,0 +1,186 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="CD3A935E-6E7F-A980-4A2E-D4F8AEBBA7DE" name="MANTENIMIENTO">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:13:59 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_mantenimiento" id="F491F05D-8345-7C85-06DD-5D25250EE325">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:14:10 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo" id="DBEE1CAD-8D7D-E8FC-0BE6-63903CD92A97">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:37:45 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<constraintName>CK_MANTENIMIENTO_TIPO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="tipo IN (&apos;PREVENTIVO&apos;, &apos;CORRECTIVO&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_inicio" id="4FB4A2EC-57CB-E046-58FB-AF62605272E5">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:38:47 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_fin" id="1F3222EB-F3EE-ECCC-246A-CA6BF950D7EF">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:39:25 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<constraintName>CK_MANTENIMIENTO_FECHAS</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="fecha_fin &gt;= fecha_inicio"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descripcion" id="FC3DAF49-F57D-A105-8457-2D8E029EB59B">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:39:39 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250</dataTypeSize>
+<ownDataTypeParameters>250,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="costo" id="C58891DD-F8B5-BF3B-E8CE-8B6861726D2F">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:40:05 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<constraintName>CK_MANTENIMIENTO_COSTO</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="costo &gt;= 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="081D5727-DDDD-0693-E414-C3C7E8149585">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:41:11 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<constraintName>CK_MANTENIMIENTO_ESTADO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="estado IN (&apos;PENDIENTE&apos;, &apos;EN_PROCESO&apos;, &apos;FINALIZADO&apos;, &apos;CANCELADO&apos;)"/>
+</checkConstraint>
+<defaultValue>&apos;PENDIENTE&apos;</defaultValue>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_unidad" id="CA2509DA-F1B2-A91A-283F-FEC3C3A11A47">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:43:04 UTC</createdTime>
+<generatorID>382E7D86-8B62-AB7B-40EA-780BC336AB40</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<referedAttribute>A7078A94-D17C-538D-D2C3-BF963E32091E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_empleado" id="1460E262-25AB-E9F7-A24C-91DCED56E48D">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:45:04 UTC</createdTime>
+<generatorID>F1904140-97A0-822B-BC4D-19DED777B0B9</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<referedAttribute>83B09486-1650-447D-8AB6-8BE8377854A4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_devolucion" id="304A2D9B-48E5-8487-6964-CD4C05161264">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:52:24 UTC</createdTime>
+<generatorID>D547637E-80B9-9E69-CF82-2736C1C38CF2</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>D2ADCBDD-E4DE-B35A-BD33-B2889102E585</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F01506B3-C666-0BB3-F9AF-0F22CDFC3409" name="MANTENIMIENTO PK">
+<createdBy>cesar</createdBy>
+<createdTime>2026-12-09 21:14:30 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F491F05D-8345-7C85-06DD-5D25250EE325</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
