@@ -54,6 +54,34 @@
 <dataTypeScale>2</dataTypeScale>
 <ownDataTypeParameters>,10,2</ownDataTypeParameters>
 </Attribute>
+<Attribute name="id_contrato" id="52430F62-A174-B873-060C-E59566F040DC">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 13:25:09 UTC</createdTime>
+<generatorID>6F1276C7-5823-0C1C-7C4B-6C95D25CCE2A</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<referedAttribute>27B6F93B-3ED2-124E-D567-8048E8061927</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_metodo_de_pago" id="CBD18241-6FA9-6827-8A6F-E1D31881E751">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 13:26:04 UTC</createdTime>
+<generatorID>EC1CE1D3-BC55-A056-1E66-AC164A0C6FE6</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<referedAttribute>489426A3-4572-6692-8569-B45786F06217</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="5F8114BA-21A2-CBFC-083F-04603FEDC61D" name="PAGOS PK">

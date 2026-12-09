@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_18" directorySegmentName="seg_0" id="EC1CE1D3-BC55-A056-1E66-AC164A0C6FE6">
+<createdBy>Omen</createdBy>
+<createdTime>2026-12-09 13:26:04 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="1A84691D-CF54-6400-4635-C12E8F844CED" value="true"/>
+</engineerTo>
+<sourcePk>62245709-C11E-098F-2CC4-C75E0BD41335</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D6FFEC05-E32D-F0B3-E2A8-736A0B6A97A1</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>21839FB1-5440-B2D6-F387-EC955BFBE7DB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
