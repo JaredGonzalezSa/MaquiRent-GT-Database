@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1360" width="1500" height="1360">
+<rect x="0" y="0" width="1500" height="1360" fill="#FFFFFF" />
+<rect x="40.0" y="70.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#FEF9E7" stroke="#D68910" stroke-width="1.5" />
+<text x="52.0" y="91.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#7E5109" font-weight="700">1. CATEGORIA clasifica MODELO (1:N)</text>
+<rect x="40.0" y="385.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#FEF9E7" stroke="#D68910" stroke-width="1.5" />
+<text x="52.0" y="406.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#7E5109" font-weight="700">2. MARCA fabrica MODELO (1:N)</text>
+<rect x="40.0" y="700.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#FDEDEC" stroke="#C0392B" stroke-width="1.5" />
+<text x="52.0" y="721.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#78281F" font-weight="700">3. MODELO describe UNIDAD_MAQUINARIA (1:N)</text>
+<rect x="40.0" y="1015.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#F8FBFF" stroke="#2E86C1" stroke-width="1.5" />
+<text x="52.0" y="1036.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#1B4F72" font-weight="700">4. SUCURSAL resguarda UNIDAD_MAQUINARIA (1:N)</text>
+<line x1="410.0" y1="142.3" x2="920.0" y2="139.8" stroke="#B9770E" stroke-width="1.5" />
+<line x1="410.0" y1="148.3" x2="920.0" y2="168.9" stroke="#B9770E" stroke-width="1.5" />
+<line x1="410.0" y1="187.6" x2="920.0" y2="205.7" stroke="#B9770E" stroke-width="1.5" />
+<line x1="360.0" y1="301.0" x2="1010.0" y2="301.0" stroke="#B9770E" stroke-width="2" />
+<line x1="368.0" y1="293.0" x2="368.0" y2="309.0" stroke="#B9770E" stroke-width="2" />
+<line x1="374.0" y1="293.0" x2="374.0" y2="309.0" stroke="#B9770E" stroke-width="2" />
+<line x1="997.0" y1="301.0" x2="1010.0" y2="309.0" stroke="#B9770E" stroke-width="2" />
+<line x1="997.0" y1="301.0" x2="1010.0" y2="293.0" stroke="#B9770E" stroke-width="2" />
+<circle cx="990.0" cy="301.0" r="5.5" fill="#FFFFFF" stroke="#B9770E" stroke-width="2" />
+<text x="685.0" y="291.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#7E5109">clasifica</text>
+<line x1="410.0" y1="457.3" x2="920.0" y2="454.8" stroke="#B9770E" stroke-width="1.5" />
+<line x1="410.0" y1="463.3" x2="920.0" y2="483.9" stroke="#B9770E" stroke-width="1.5" />
+<line x1="410.0" y1="502.6" x2="920.0" y2="520.7" stroke="#B9770E" stroke-width="1.5" />
+<line x1="360.0" y1="616.0" x2="1010.0" y2="616.0" stroke="#B9770E" stroke-width="2" />
+<line x1="368.0" y1="608.0" x2="368.0" y2="624.0" stroke="#B9770E" stroke-width="2" />
+<line x1="374.0" y1="608.0" x2="374.0" y2="624.0" stroke="#B9770E" stroke-width="2" />
+<line x1="997.0" y1="616.0" x2="1010.0" y2="624.0" stroke="#B9770E" stroke-width="2" />
+<line x1="997.0" y1="616.0" x2="1010.0" y2="608.0" stroke="#B9770E" stroke-width="2" />
+<circle cx="990.0" cy="616.0" r="5.5" fill="#FFFFFF" stroke="#B9770E" stroke-width="2" />
+<text x="685.0" y="606.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#7E5109">fabrica</text>
+<line x1="410.0" y1="772.3" x2="920.0" y2="769.8" stroke="#C0392B" stroke-width="1.5" />
+<line x1="410.0" y1="778.3" x2="920.0" y2="798.9" stroke="#C0392B" stroke-width="1.5" />
+<line x1="410.0" y1="817.6" x2="920.0" y2="835.7" stroke="#C0392B" stroke-width="1.5" />
+<line x1="360.0" y1="931.0" x2="1010.0" y2="931.0" stroke="#C0392B" stroke-width="2" />
+<line x1="368.0" y1="923.0" x2="368.0" y2="939.0" stroke="#C0392B" stroke-width="2" />
+<line x1="374.0" y1="923.0" x2="374.0" y2="939.0" stroke="#C0392B" stroke-width="2" />
+<line x1="997.0" y1="931.0" x2="1010.0" y2="939.0" stroke="#C0392B" stroke-width="2" />
+<line x1="997.0" y1="931.0" x2="1010.0" y2="923.0" stroke="#C0392B" stroke-width="2" />
+<circle cx="990.0" cy="931.0" r="5.5" fill="#FFFFFF" stroke="#C0392B" stroke-width="2" />
+<text x="685.0" y="921.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#78281F">tiene unidades</text>
+<line x1="410.0" y1="1087.3" x2="920.0" y2="1084.8" stroke="#1B4F72" stroke-width="1.5" />
+<line x1="410.0" y1="1093.3" x2="920.0" y2="1113.9" stroke="#1B4F72" stroke-width="1.5" />
+<line x1="410.0" y1="1132.6" x2="920.0" y2="1150.7" stroke="#1B4F72" stroke-width="1.5" />
+<line x1="360.0" y1="1246.0" x2="1010.0" y2="1246.0" stroke="#1B4F72" stroke-width="2" />
+<line x1="368.0" y1="1238.0" x2="368.0" y2="1254.0" stroke="#1B4F72" stroke-width="2" />
+<line x1="374.0" y1="1238.0" x2="374.0" y2="1254.0" stroke="#1B4F72" stroke-width="2" />
+<line x1="997.0" y1="1246.0" x2="1010.0" y2="1254.0" stroke="#1B4F72" stroke-width="2" />
+<line x1="997.0" y1="1246.0" x2="1010.0" y2="1238.0" stroke="#1B4F72" stroke-width="2" />
+<circle cx="990.0" cy="1246.0" r="5.5" fill="#FFFFFF" stroke="#1B4F72" stroke-width="2" />
+<text x="685.0" y="1236.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#1B4F72">tiene asignada</text>
+<text x="46.0" y="40.7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17.0" fill="#7E5109" font-weight="700">Módulo 2: Análisis de Relaciones con Instancias de Prueba y Cardinalidades</text>
+<text x="280.0" y="113.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#7E5109" font-weight="700">Categorías</text>
+<text x="1070.0" y="113.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#7E5109" font-weight="700">Modelos</text>
+<rect x="150.0" y="128.0" width="260.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="160.0" y="145.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CAT-01  |  Excavación</text>
+<rect x="150.0" y="168.0" width="260.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="160.0" y="185.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CAT-02  |  Compactación</text>
+<rect x="150.0" y="208.0" width="260.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="225.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">CAT-03  |  Elevación (sin modelos*)</text>
+<rect x="920.0" y="125.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="930.0" y="141.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MOD-01  |  Miniexcavadora 301.7</text>
+<rect x="920.0" y="161.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="930.0" y="177.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MOD-02  |  Retroexcavadora 420F</text>
+<rect x="920.0" y="197.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="930.0" y="213.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MOD-03  |  Plancha Compactadora WP1550</text>
+<rect x="150.0" y="280.0" width="210.0" height="42.0" rx="8" ry="8" fill="#FDEBD0" stroke="#9C640C" stroke-width="1.5" />
+<text x="255.0" y="303.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#7E5109" font-weight="700">CATEGORIA</text>
+<rect x="1010.0" y="280.0" width="210.0" height="42.0" rx="8" ry="8" fill="#FDEBD0" stroke="#9C640C" stroke-width="1.5" />
+<text x="1115.0" y="303.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#7E5109" font-weight="700">MODELO</text>
+<text x="385.0" y="280.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="280.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="280.0" y="428.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#7E5109" font-weight="700">Marcas</text>
+<text x="1070.0" y="428.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#7E5109" font-weight="700">Modelos</text>
+<rect x="150.0" y="443.0" width="260.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="160.0" y="460.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MAR-01  |  Caterpillar</text>
+<rect x="150.0" y="483.0" width="260.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="160.0" y="500.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MAR-02  |  Wacker Neuson</text>
+<rect x="150.0" y="523.0" width="260.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="540.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">MAR-03  |  Makita (sin modelos*)</text>
+<rect x="920.0" y="440.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="930.0" y="456.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MOD-01  |  Miniexcavadora 301.7</text>
+<rect x="920.0" y="476.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="930.0" y="492.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MOD-02  |  Retroexcavadora 420F</text>
+<rect x="920.0" y="512.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#9C640C" stroke-width="1.5" />
+<text x="930.0" y="528.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MOD-03  |  Plancha Compactadora WP1550</text>
+<rect x="150.0" y="595.0" width="210.0" height="42.0" rx="8" ry="8" fill="#FDEBD0" stroke="#9C640C" stroke-width="1.5" />
+<text x="255.0" y="618.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#7E5109" font-weight="700">MARCA</text>
+<rect x="1010.0" y="595.0" width="210.0" height="42.0" rx="8" ry="8" fill="#FDEBD0" stroke="#9C640C" stroke-width="1.5" />
+<text x="1115.0" y="618.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#7E5109" font-weight="700">MODELO</text>
+<text x="385.0" y="595.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="595.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="280.0" y="743.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#78281F" font-weight="700">Modelos</text>
+<text x="1070.0" y="743.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#78281F" font-weight="700">Unidades físicas</text>
+<rect x="150.0" y="758.0" width="260.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="160.0" y="775.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MOD-01  |  Miniexcavadora 301.7</text>
+<rect x="150.0" y="798.0" width="260.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="160.0" y="815.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MOD-03  |  Plancha WP1550</text>
+<rect x="150.0" y="838.0" width="260.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="855.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">MOD-04  |  Generador 10kW (sin stock*)</text>
+<rect x="920.0" y="755.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="930.0" y="771.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">UNI-001  |  SN-CAT-8801 (DISPONIBLE)</text>
+<rect x="920.0" y="791.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="930.0" y="807.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">UNI-002  |  SN-CAT-8802 (ALQUILADA)</text>
+<rect x="920.0" y="827.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="930.0" y="843.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">UNI-003  |  SN-WN-4410 (DISPONIBLE)</text>
+<rect x="150.0" y="910.0" width="210.0" height="42.0" rx="8" ry="8" fill="#FDEBD0" stroke="#9C640C" stroke-width="1.5" />
+<text x="255.0" y="933.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#7E5109" font-weight="700">MODELO</text>
+<rect x="1010.0" y="910.0" width="210.0" height="42.0" rx="8" ry="8" fill="#FADBD8" stroke="#78281F" stroke-width="1.5" />
+<text x="1115.0" y="933.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#78281F" font-weight="700">UNIDAD_MAQUINARIA</text>
+<text x="385.0" y="910.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="910.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="280.0" y="1058.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">Sucursales</text>
+<text x="1070.0" y="1058.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#78281F" font-weight="700">Unidades físicas</text>
+<rect x="150.0" y="1073.0" width="260.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="160.0" y="1090.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">SUC-01  |  Sede Central Zona 9</text>
+<rect x="150.0" y="1113.0" width="260.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="160.0" y="1130.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">SUC-02  |  Sede Zona 12</text>
+<rect x="150.0" y="1153.0" width="260.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="1170.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">SUC-04  |  Sede Nueva (sin equipo*)</text>
+<rect x="920.0" y="1070.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="930.0" y="1086.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">UNI-001  |  SN-CAT-8801</text>
+<rect x="920.0" y="1106.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="930.0" y="1122.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">UNI-002  |  SN-CAT-8802</text>
+<rect x="920.0" y="1142.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="930.0" y="1158.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">UNI-003  |  SN-WN-4410</text>
+<rect x="150.0" y="1225.0" width="210.0" height="42.0" rx="8" ry="8" fill="#DAE8FC" stroke="#1B4F72" stroke-width="1.5" />
+<text x="255.0" y="1248.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">SUCURSAL</text>
+<rect x="1010.0" y="1225.0" width="210.0" height="42.0" rx="8" ry="8" fill="#FADBD8" stroke="#78281F" stroke-width="1.5" />
+<text x="1115.0" y="1248.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#78281F" font-weight="700">UNIDAD_MAQUINARIA</text>
+<text x="385.0" y="1225.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="1225.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+</svg>

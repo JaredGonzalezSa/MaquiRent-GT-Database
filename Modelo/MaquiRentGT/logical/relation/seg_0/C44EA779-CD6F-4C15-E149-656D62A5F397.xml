@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_DEVOLUCION_CONTRATO" directorySegmentName="seg_0" id="C44EA779-CD6F-4C15-E149-656D62A5F397">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:13:14 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<sourcePk>BA949192-E3C2-E580-F2DE-F25278A55F70</sourcePk>
+<dominantRole>F870EAF7-BC49-9DC8-8EB1-BB1A87CAAA61</dominantRole>
+<identifying>false</identifying>
+<nameOnSource>registra</nameOnSource>
+<nameOnTarget>corresponde a</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F870EAF7-BC49-9DC8-8EB1-BB1A87CAAA61</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>D1E2BBC2-EA41-A7ED-3CD2-9BF30425443B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

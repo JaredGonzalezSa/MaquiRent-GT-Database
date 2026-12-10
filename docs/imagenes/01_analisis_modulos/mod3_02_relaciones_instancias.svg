@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1370" width="1500" height="1370">
+<rect x="0" y="0" width="1500" height="1370" fill="#FFFFFF" />
+<rect x="40.0" y="70.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#FAF5FC" stroke="#7D3C98" stroke-width="1.5" />
+<text x="52.0" y="91.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#5B2C6F" font-weight="700">1. CLIENTE solicita CONTRATO (1:N)</text>
+<rect x="40.0" y="385.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#F4FBF7" stroke="#1E8449" stroke-width="1.5" />
+<text x="52.0" y="406.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#145A32" font-weight="700">2. EMPLEADO genera CONTRATO (1:N — determina también la sucursal del contrato)</text>
+<rect x="40.0" y="700.0" width="1420.0" height="305.0" rx="8" ry="8" fill="#E8F8F5" stroke="#148F77" stroke-width="1.5" />
+<text x="52.0" y="721.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#0E6251" font-weight="700">3. CONTRATO incluye UNIDAD_MAQUINARIA (N:M → resuelta por DETALLE_CONTRATO)</text>
+<rect x="40.0" y="1030.0" width="1420.0" height="295.0" rx="8" ry="8" fill="#E8F8F5" stroke="#148F77" stroke-width="1.5" />
+<text x="52.0" y="1051.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#0E6251" font-weight="700">4. CONTRATO recibe PAGO (1:N)</text>
+<line x1="420.0" y1="142.3" x2="920.0" y2="139.8" stroke="#0E6251" stroke-width="1.5" />
+<line x1="420.0" y1="154.7" x2="920.0" y2="198.0" stroke="#0E6251" stroke-width="1.5" />
+<line x1="420.0" y1="181.6" x2="920.0" y2="176.5" stroke="#0E6251" stroke-width="1.5" />
+<line x1="360.0" y1="301.0" x2="1010.0" y2="301.0" stroke="#0E6251" stroke-width="2" />
+<line x1="368.0" y1="293.0" x2="368.0" y2="309.0" stroke="#0E6251" stroke-width="2" />
+<line x1="374.0" y1="293.0" x2="374.0" y2="309.0" stroke="#0E6251" stroke-width="2" />
+<line x1="997.0" y1="301.0" x2="1010.0" y2="309.0" stroke="#0E6251" stroke-width="2" />
+<line x1="997.0" y1="301.0" x2="1010.0" y2="293.0" stroke="#0E6251" stroke-width="2" />
+<circle cx="990.0" cy="301.0" r="5.5" fill="#FFFFFF" stroke="#0E6251" stroke-width="2" />
+<text x="685.0" y="291.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#0E6251">solicita</text>
+<line x1="420.0" y1="457.3" x2="920.0" y2="454.8" stroke="#1E8449" stroke-width="1.5" />
+<line x1="420.0" y1="469.7" x2="920.0" y2="513.0" stroke="#1E8449" stroke-width="1.5" />
+<line x1="420.0" y1="496.6" x2="920.0" y2="491.5" stroke="#1E8449" stroke-width="1.5" />
+<line x1="360.0" y1="616.0" x2="1010.0" y2="616.0" stroke="#1E8449" stroke-width="2" />
+<line x1="368.0" y1="608.0" x2="368.0" y2="624.0" stroke="#1E8449" stroke-width="2" />
+<line x1="374.0" y1="608.0" x2="374.0" y2="624.0" stroke="#1E8449" stroke-width="2" />
+<line x1="997.0" y1="616.0" x2="1010.0" y2="624.0" stroke="#1E8449" stroke-width="2" />
+<line x1="997.0" y1="616.0" x2="1010.0" y2="608.0" stroke="#1E8449" stroke-width="2" />
+<circle cx="990.0" cy="616.0" r="5.5" fill="#FFFFFF" stroke="#1E8449" stroke-width="2" />
+<text x="685.0" y="606.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#145A32">genera</text>
+<line x1="420.0" y1="771.7" x2="920.0" y2="766.9" stroke="#0E6251" stroke-width="1.5" />
+<line x1="420.0" y1="783.4" x2="920.0" y2="821.9" stroke="#0E6251" stroke-width="1.5" />
+<line x1="420.0" y1="804.8" x2="920.0" y2="774.6" stroke="#0E6251" stroke-width="1.5" />
+<line x1="420.0" y1="810.7" x2="920.0" y2="802.1" stroke="#0E6251" stroke-width="1.5" />
+<line x1="420.0" y1="849.6" x2="920.0" y2="837.2" stroke="#0E6251" stroke-width="1.5" />
+<line x1="360.0" y1="946.0" x2="1010.0" y2="946.0" stroke="#0E6251" stroke-width="2" />
+<line x1="373.0" y1="946.0" x2="360.0" y2="938.0" stroke="#0E6251" stroke-width="2" />
+<line x1="373.0" y1="946.0" x2="360.0" y2="954.0" stroke="#0E6251" stroke-width="2" />
+<circle cx="380.0" cy="946.0" r="5.5" fill="#FFFFFF" stroke="#0E6251" stroke-width="2" />
+<line x1="996.0" y1="954.0" x2="996.0" y2="938.0" stroke="#0E6251" stroke-width="2" />
+<line x1="996.0" y1="946.0" x2="1010.0" y2="954.0" stroke="#0E6251" stroke-width="2" />
+<line x1="996.0" y1="946.0" x2="1010.0" y2="938.0" stroke="#0E6251" stroke-width="2" />
+<text x="685.0" y="936.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#0E6251">incluye</text>
+<line x1="420.0" y1="1102.3" x2="920.0" y2="1099.8" stroke="#0E6251" stroke-width="1.5" />
+<line x1="420.0" y1="1108.5" x2="920.0" y2="1128.9" stroke="#0E6251" stroke-width="1.5" />
+<line x1="420.0" y1="1147.8" x2="920.0" y2="1165.6" stroke="#0E6251" stroke-width="1.5" />
+<line x1="360.0" y1="1261.0" x2="1010.0" y2="1261.0" stroke="#0E6251" stroke-width="2" />
+<line x1="368.0" y1="1253.0" x2="368.0" y2="1269.0" stroke="#0E6251" stroke-width="2" />
+<line x1="374.0" y1="1253.0" x2="374.0" y2="1269.0" stroke="#0E6251" stroke-width="2" />
+<line x1="997.0" y1="1261.0" x2="1010.0" y2="1269.0" stroke="#0E6251" stroke-width="2" />
+<line x1="997.0" y1="1261.0" x2="1010.0" y2="1253.0" stroke="#0E6251" stroke-width="2" />
+<circle cx="990.0" cy="1261.0" r="5.5" fill="#FFFFFF" stroke="#0E6251" stroke-width="2" />
+<text x="685.0" y="1251.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#0E6251">recibe</text>
+<text x="46.0" y="40.7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17.0" fill="#0E6251" font-weight="700">Módulo 3: Análisis de Relaciones con Instancias de Prueba y Cardinalidades</text>
+<text x="285.0" y="113.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#5B2C6F" font-weight="700">Clientes</text>
+<text x="1070.0" y="113.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">Contratos</text>
+<rect x="150.0" y="128.0" width="270.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="160.0" y="145.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CLI-01  |  Juan López</text>
+<rect x="150.0" y="168.0" width="270.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="160.0" y="185.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CLI-02  |  Constructora Sol, S.A.</text>
+<rect x="150.0" y="208.0" width="270.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="225.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">CLI-03  |  María Pérez (sin contratos*)</text>
+<rect x="920.0" y="125.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="930.0" y="141.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-001  |  02/12/2026 (FINALIZADO)</text>
+<rect x="920.0" y="161.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="930.0" y="177.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-002  |  05/12/2026 (ACTIVO)</text>
+<rect x="920.0" y="197.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="930.0" y="213.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-003  |  07/12/2026 (ANULADO)</text>
+<rect x="150.0" y="280.0" width="210.0" height="42.0" rx="8" ry="8" fill="#E1D5E7" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="255.0" y="303.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#5B2C6F" font-weight="700">CLIENTE</text>
+<rect x="1010.0" y="280.0" width="210.0" height="42.0" rx="8" ry="8" fill="#D1F2EB" stroke="#0E6251" stroke-width="1.5" />
+<text x="1115.0" y="303.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">CONTRATO</text>
+<text x="385.0" y="280.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="280.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="285.0" y="428.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#145A32" font-weight="700">Empleados</text>
+<text x="1070.0" y="428.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">Contratos</text>
+<rect x="150.0" y="443.0" width="270.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="160.0" y="460.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">EMP-01  |  Carlos Méndez (SUC-01)</text>
+<rect x="150.0" y="483.0" width="270.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="160.0" y="500.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">EMP-03  |  Luis García (SUC-02)</text>
+<rect x="150.0" y="523.0" width="270.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="540.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">EMP-02  |  Ana Morales (técnica, sin contratos*)</text>
+<rect x="920.0" y="440.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="930.0" y="456.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-001  |  02/12/2026</text>
+<rect x="920.0" y="476.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="930.0" y="492.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-002  |  05/12/2026</text>
+<rect x="920.0" y="512.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="930.0" y="528.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-003  |  07/12/2026</text>
+<rect x="150.0" y="595.0" width="210.0" height="42.0" rx="8" ry="8" fill="#D5E8D4" stroke="#145A32" stroke-width="1.5" />
+<text x="255.0" y="618.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#145A32" font-weight="700">EMPLEADO</text>
+<rect x="1010.0" y="595.0" width="210.0" height="42.0" rx="8" ry="8" fill="#D1F2EB" stroke="#0E6251" stroke-width="1.5" />
+<text x="1115.0" y="618.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">CONTRATO</text>
+<text x="385.0" y="595.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="595.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="285.0" y="743.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">Contratos</text>
+<text x="1070.0" y="743.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#78281F" font-weight="700">Unidades físicas</text>
+<rect x="150.0" y="758.0" width="270.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="160.0" y="775.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-001  |  02/12 – 04/12 (FINALIZADO)</text>
+<rect x="150.0" y="798.0" width="270.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="160.0" y="815.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-002  |  05/12 – 08/12 (ACTIVO)</text>
+<rect x="150.0" y="838.0" width="270.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="160.0" y="855.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-003  |  07/12 – 09/12 (ANULADO)</text>
+<rect x="920.0" y="752.0" width="300.0" height="27.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="930.0" y="767.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">UNI-001  |  Miniexcavadora (Q850/día)</text>
+<rect x="920.0" y="786.0" width="300.0" height="27.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="930.0" y="801.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">UNI-002  |  Miniexcavadora (Q850/día)</text>
+<rect x="920.0" y="820.0" width="300.0" height="27.0" rx="8" ry="8" fill="#FFFFFF" stroke="#78281F" stroke-width="1.5" />
+<text x="930.0" y="835.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">UNI-003  |  Plancha WP1550 (Q250/día)</text>
+<rect x="920.0" y="854.0" width="300.0" height="27.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="930.0" y="869.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">UNI-004  |  Sin alquileres aún*</text>
+<rect x="150.0" y="925.0" width="210.0" height="42.0" rx="8" ry="8" fill="#D1F2EB" stroke="#0E6251" stroke-width="1.5" />
+<text x="255.0" y="948.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">CONTRATO</text>
+<rect x="1010.0" y="925.0" width="210.0" height="42.0" rx="8" ry="8" fill="#FADBD8" stroke="#78281F" stroke-width="1.5" />
+<text x="1115.0" y="948.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#78281F" font-weight="700">UNIDAD_MAQUINARIA</text>
+<text x="385.0" y="925.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="985.0" y="925.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..N</text>
+<text x="285.0" y="1073.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">Contratos</text>
+<text x="1070.0" y="1073.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">Pagos / Abonos</text>
+<rect x="150.0" y="1088.0" width="270.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="160.0" y="1105.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-001  |  Importe Q2,200.00</text>
+<rect x="150.0" y="1128.0" width="270.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="160.0" y="1145.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CON-002  |  Importe Q5,100.00</text>
+<rect x="150.0" y="1168.0" width="270.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="1185.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">CON-003  |  ANULADO (sin pagos*)</text>
+<rect x="920.0" y="1085.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="930.0" y="1101.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">PAG-001  |  Q1,000.00 (EFECTIVO)</text>
+<rect x="920.0" y="1121.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="930.0" y="1137.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">PAG-002  |  Q1,200.00 (TRANSFERENCIA)</text>
+<rect x="920.0" y="1157.0" width="300.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#0E6251" stroke-width="1.5" />
+<text x="930.0" y="1173.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">PAG-003  |  Q2,000.00 (TARJETA)</text>
+<rect x="150.0" y="1240.0" width="210.0" height="42.0" rx="8" ry="8" fill="#D1F2EB" stroke="#0E6251" stroke-width="1.5" />
+<text x="255.0" y="1263.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">CONTRATO</text>
+<rect x="1010.0" y="1240.0" width="210.0" height="42.0" rx="8" ry="8" fill="#D1F2EB" stroke="#0E6251" stroke-width="1.5" />
+<text x="1115.0" y="1263.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#0E6251" font-weight="700">PAGO</text>
+<text x="385.0" y="1240.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="1240.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+</svg>

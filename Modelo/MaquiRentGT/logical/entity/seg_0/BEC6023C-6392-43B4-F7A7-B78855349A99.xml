@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="BEC6023C-6392-43B4-F7A7-B78855349A99" name="MARCA">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:01:55 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_marca" id="CB49110A-8299-612A-7D1C-596BFFC9A0E0">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:02:06 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="F4C389ED-A380-BB9E-6556-225901ECB187">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:02:25 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2659A20B-0DD5-F262-DECC-4DA3AF73560E" name="MARCA PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:02:22 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>CB49110A-8299-612A-7D1C-596BFFC9A0E0</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="0BA0DA85-D398-F5C1-BAC3-C7B94E843816" name="UQ_MARCA_NOMBRE">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:24:02 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<newElementsIDs>F4C389ED-A380-BB9E-6556-225901ECB187</newElementsIDs>
+<usedAttributes>
+<attributeRef>F4C389ED-A380-BB9E-6556-225901ECB187</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

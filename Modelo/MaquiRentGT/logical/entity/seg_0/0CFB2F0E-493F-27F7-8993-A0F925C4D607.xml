@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0CFB2F0E-493F-27F7-8993-A0F925C4D607" name="PAGO">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:39:30 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_pago" id="794C8209-F832-A493-D477-AA97CA184C1E">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:39:39 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_pago" id="34D0C3D1-A1FB-3EBD-FB67-AA4E74F15863">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:39:58 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="monto" id="1BEB6ECB-E292-5061-2C1F-DAA93AE62F19">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:40:14 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<constraintName>CHK_PAGO_MONTO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="monto &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="metodo_pago" id="89E99A54-B9DB-99E9-4FD6-DA137320453D">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:40:37 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<constraintName>chk_metodo_pago</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="EFECTIVO" description="Pago en efectivo"/>
+<valueDef value="TARJETA" description="Pago con tarjeta"/>
+<valueDef value="TRANSFERENCIA" description="Transferencia bancaria"/>
+</listOfValues>
+<defaultValue>EFECTIVO</defaultValue>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="num_contrato" id="CA5FE644-7272-B3D0-0744-8850BB20C957">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:53:50 UTC</createdTime>
+<generatorID>41643043-EFC8-DA4B-D13C-CFAE5D370089</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>DEF33A12-67C0-6ADE-DA88-67B765385703</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CA4A422A-BED9-B9D2-0E80-B4E0FFFB37F4" name="PAGO PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:39:56 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>794C8209-F832-A493-D477-AA97CA184C1E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

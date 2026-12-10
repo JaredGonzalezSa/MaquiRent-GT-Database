@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F870EAF7-BC49-9DC8-8EB1-BB1A87CAAA61" name="CONTRATO">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:33:35 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="num_contrato" id="DEF33A12-67C0-6ADE-DA88-67B765385703">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:33:45 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_inicio" id="D1440FA2-3E00-D997-B994-4CBAB129C4BF">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:34:02 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_prevista_devolucion" id="218A0D3E-9653-BD97-CF39-81510E690A04">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:34:20 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="06408D2C-0AB2-A823-9546-0D2ABC9DB779">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:34:40 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<constraintName>chk_estado</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="ACTIVO" description="Contrato vigente"/>
+<valueDef value="ANULADO" description="Anulado sin entrega ni pagos"/>
+<valueDef value="FINALIZADO" description="Maquinaria devuelta"/>
+</listOfValues>
+<defaultValue>ACTIVO</defaultValue>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_cliente" id="C41563F7-F126-5F5E-C1A2-188E48C6E1B4">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:44:46 UTC</createdTime>
+<generatorID>4E19A120-577A-215A-D3E1-7B51A03EC149</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>31EFC943-64EF-7190-ECD0-73E93A75F285</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_empleado" id="F45016F3-4D14-7861-E38B-35FF124216EB">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:48:24 UTC</createdTime>
+<generatorID>5B353E5B-80BC-FB91-FA8A-FA6F9B97FC22</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>683EB2C0-4378-8140-AB27-50E992B80838</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BA949192-E3C2-E580-F2DE-F25278A55F70" name="CONTRATO PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:34:00 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DEF33A12-67C0-6ADE-DA88-67B765385703</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

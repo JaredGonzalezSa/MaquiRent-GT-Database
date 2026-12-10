@@ -1,0 +1,158 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8289F323-BB3B-A3BE-A529-E71FA6AFA7B4" name="CLIENTE">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:28:43 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_cliente" id="31EFC943-64EF-7190-ECD0-73E93A75F285">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:28:56 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_cliente" id="D972D248-E91C-A696-243A-CCF7CCE34D7C">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:29:14 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<constraintName>CHK_CLIENTE_TIPO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="EMPRESA" description="Empresa o razón social"/>
+<valueDef value="INDIVIDUAL" description="Persona individual"/>
+</listOfValues>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="num_documento" id="8837E996-2148-3A30-EE17-8F36BBD52974">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:29:54 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_razon_social" id="FB8D5F86-FD1F-0D4A-9BAC-DF5564FDEDAD">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:30:43 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="A8856BC1-495B-7673-83F6-DD5F6DA8C722">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:31:01 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono" id="DCE6A031-211A-52A2-147C-ACF25BE11746">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:31:26 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="correo" id="ADD0A92E-4CE6-1FE1-929A-ACE3FA25B35D">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:31:52 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo_documento" id="7ECE5865-CDA6-53FC-1499-D96539E4D037">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:46:34 UTC</createdTime>
+<generatorID>4FB86AF5-AB70-1767-2F5C-4DA58350F97A</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>0F5AD1CD-15AA-2F06-6607-71A81026BBC7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2C82147C-1C36-97FB-40AC-09F0B330047B" name="CLIENTE PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:29:13 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>31EFC943-64EF-7190-ECD0-73E93A75F285</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="6D964630-9C26-714B-2760-51F6B3EBF214" name="UQ_CLIENTE_DOCUMENTO">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:54:26 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<newElementsIDs>4FB86AF5-AB70-1767-2F5C-4DA58350F97A,8837E996-2148-3A30-EE17-8F36BBD52974</newElementsIDs>
+<usedAttributes>
+<attributeRef>7ECE5865-CDA6-53FC-1499-D96539E4D037</attributeRef>
+<attributeRef>8837E996-2148-3A30-EE17-8F36BBD52974</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

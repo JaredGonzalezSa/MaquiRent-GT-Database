@@ -1,0 +1,134 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C485522E-6EAE-5FAE-7771-EB776983E120" name="UNIDAD_MAQUINARIA">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:12:26 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_unidad" id="AD65069C-EC57-C5AD-2E32-113F47C9A7B0">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:12:35 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="num_serie" id="A735923B-91CB-796A-E02E-83EF84684532">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:12:54 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_adquisicion" id="86588FA9-0C80-9833-81F4-7D1959331272">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:13:10 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado_operativo" id="280CB6F4-77FA-CC2E-7EA4-DC97A975BE5D">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:13:50 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<constraintName>chk_estado_operativo</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="ALQUILADA" description="Entregada en contrato activo"/>
+<valueDef value="DISPONIBLE" description="Lista para alquiler"/>
+<valueDef value="EN_MANTENIMIENTO" description="En intervención preventiva o correctiva"/>
+<valueDef value="FUERA_DE_SERVICIO" description="Retirada tras fallo sin éxito"/>
+</listOfValues>
+<defaultValue>DISPONIBLE</defaultValue>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_modelo" id="867B0800-6E0F-D5E2-3A52-A61F219CAED5">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:21:23 UTC</createdTime>
+<generatorID>EEAFF6F5-E99E-AFA8-01E7-7B5711E980C2</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>28D363BF-1583-00B4-7D89-7EBE8B5859D1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_sucursal" id="BDCDB209-C8FA-57D9-EF73-AAE8BED3B0AE">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:22:37 UTC</createdTime>
+<generatorID>64ED0E96-C6D0-9BFD-8D74-D363CEEE14CE</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>5E2208CD-850D-90EE-022A-F45D985B5E8B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="AAC8EEEA-ECF3-A63A-9B92-137540B7AC84" name="UNIDAD_MAQUINARIA PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:12:51 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>AD65069C-EC57-C5AD-2E32-113F47C9A7B0</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="CB5D0E6F-6AC8-90A2-B87E-CD3A1365A076" name="UQ_UNIDAD_NUM_SERIE">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:24:24 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<newElementsIDs>A735923B-91CB-796A-E02E-83EF84684532</newElementsIDs>
+<usedAttributes>
+<attributeRef>A735923B-91CB-796A-E02E-83EF84684532</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

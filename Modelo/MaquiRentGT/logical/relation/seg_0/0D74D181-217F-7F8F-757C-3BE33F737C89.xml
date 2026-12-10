@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_MANT_EMPLEADO" directorySegmentName="seg_0" id="0D74D181-217F-7F8F-757C-3BE33F737C89">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:20:51 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<sourcePk>4E3492B0-FF0E-A919-6A22-E735927B7F85</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>atiende</nameOnSource>
+<nameOnTarget>es ejecutado por</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F28AB7CA-FEB3-ED49-908B-6ED24017605C</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2961CA8E-0CED-1270-1172-4EB93A6EC0DE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

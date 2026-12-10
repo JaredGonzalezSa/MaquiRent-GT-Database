@@ -1,0 +1,155 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4DC896AE-537A-6753-ED82-033AD9A8BD97" name="CLIENTE">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>8289F323-BB3B-A3BE-A529-E71FA6AFA7B4</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_cliente" id="F9A721E9-E33F-E200-F972-01B690727751">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>31EFC943-64EF-7190-ECD0-73E93A75F285</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_cliente" id="65FF2C65-F779-DDD9-C72D-EB7BFDEA6907">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>D972D248-E91C-A696-243A-CCF7CCE34D7C</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<constraintName>CHK_CLIENTE_TIPO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="EMPRESA" description="Empresa o razón social"/>
+<valueDef value="INDIVIDUAL" description="Persona individual"/>
+</listOfValues>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="num_documento" id="6F9FAFB0-A674-487C-04B0-11F5ACBAD652">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>8837E996-2148-3A30-EE17-8F36BBD52974</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_razon_social" id="44FB65AE-9012-838D-0946-74E0049F631C">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>FB8D5F86-FD1F-0D4A-9BAC-DF5564FDEDAD</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="74E1DA4B-EE29-8EA0-483E-70AA8FF6F752">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>A8856BC1-495B-7673-83F6-DD5F6DA8C722</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="E5787A7A-A1CE-7BA3-0118-A441D8950796">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>DCE6A031-211A-52A2-147C-ACF25BE11746</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="correo" id="936FEBD5-7143-672E-14E6-359E846CCBBF">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>ADD0A92E-4CE6-1FE1-929A-ACE3FA25B35D</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_tipo_documento" id="C4CE7F46-3ADE-0B34-D804-268010EE4406">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>7ECE5865-CDA6-53FC-1499-D96539E4D037</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BC37DA7F-48BD-1645-B44B-C156D3985059" referredColumn="37876087-AAE4-E4F7-5648-14138ED24D99"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9FF934CE-BA36-9DF9-0212-A50B7503B7CD" name="CLIENTE_PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>2C82147C-1C36-97FB-40AC-09F0B330047B</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F9A721E9-E33F-E200-F972-01B690727751"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="10F9421B-F25F-423E-1289-60AF28038012" name="UQ_CLIENTE_DOCUMENTO">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>6D964630-9C26-714B-2760-51F6B3EBF214</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C4CE7F46-3ADE-0B34-D804-268010EE4406"/>
+<colUsage columnID="6F9FAFB0-A674-487C-04B0-11F5ACBAD652"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="43BA8B69-8F82-95A6-83A7-51C770F1E2E4" name="CLIENTE_TIPO_DOCUMENTO_FK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>4FB86AF5-AB70-1767-2F5C-4DA58350F97A</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C4CE7F46-3ADE-0B34-D804-268010EE4406"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

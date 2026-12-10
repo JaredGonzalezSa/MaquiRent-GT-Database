@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B8A8F04D-0F41-0A67-F043-D8986713011A" containerWithKeyObject="E23BAA35-6D58-19B0-A5E2-5175327D4419" localFKIndex="87EC13A6-92E6-BBEA-AA21-32095063A801" name="PAGO_CONTRATO_FK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>41643043-EFC8-DA4B-D13C-CFAE5D370089</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<referredTableLongName>CONTRATO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E39A238C-E204-2BFE-E5CF-AC8B4C65D263</referredTableID>
+<keyObject>D4287484-CD38-60F5-090B-F53778738558</keyObject>
+<referredKeyID>D4287484-CD38-60F5-090B-F53778738558</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>num_contrato</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7D097605-E0AD-BB3E-24D7-D4FF283B4AEA" containerWithKeyObject="8919B258-B5EB-8C01-FBF1-4739F24BEC3E" localFKIndex="8364D2A0-1260-3625-B07B-608D5BCE61AC" name="MUNICIPIO_DEPARTAMENTO_FK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>DEB0E908-187B-93D2-9E09-788F838D109D</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<referredTableLongName>DEPARTAMENTO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A09632C3-8966-6E0F-0A2F-F50784F1A94E</referredTableID>
+<keyObject>77CA7AE8-B714-ADFC-F547-08AB32A21F2D</keyObject>
+<referredKeyID>77CA7AE8-B714-ADFC-F547-08AB32A21F2D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cod_departamento</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

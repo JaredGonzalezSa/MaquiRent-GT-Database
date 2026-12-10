@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_EMPLEADO_SUCURSAL" directorySegmentName="seg_0" id="8C917F2A-4BB9-D456-CD1F-6C55F1C3417B">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:43:11 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<sourcePk>4DB6FAD4-BD80-F182-351F-B4EF21960B46</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>asigna</nameOnSource>
+<nameOnTarget>trabaja en </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>6CB380A1-421C-686D-BFE8-A3DE2953D04B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F28AB7CA-FEB3-ED49-908B-6ED24017605C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

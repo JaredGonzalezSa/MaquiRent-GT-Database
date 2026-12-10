@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_MANT_UNIDAD" directorySegmentName="seg_0" id="D606F167-55FE-EDF9-70A7-780336CC32F6">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:25:45 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<sourcePk>AAC8EEEA-ECF3-A63A-9B92-137540B7AC84</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>recibe mantenimiento</nameOnSource>
+<nameOnTarget>atiende a</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C485522E-6EAE-5FAE-7771-EB776983E120</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2961CA8E-0CED-1270-1172-4EB93A6EC0DE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

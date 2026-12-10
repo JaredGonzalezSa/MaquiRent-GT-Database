@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8919B258-B5EB-8C01-FBF1-4739F24BEC3E" name="MUNICIPIO">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>4859843C-3E69-6F07-B16B-1C56588F0E95</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_municipio" id="E6380387-4E3F-958F-32B6-21498A1E0D1E">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>13617FFA-07F0-75A3-E89B-AF1257F76E61</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_municipio" id="5B3FEC5A-B5F1-0CC1-ACED-C0F61343B8F6">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>8B0AF318-774D-09F0-E1A3-5CF6FF6F2AF4</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cod_departamento" id="01A076EC-BE3E-E53A-9AEB-76989DC20933">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>73B12D24-3D2F-BE96-D38A-90D801BCB5D2</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7D097605-E0AD-BB3E-24D7-D4FF283B4AEA" referredColumn="623EA9A8-FBE5-88F8-8F1F-8ABF2AF8B472"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="896C2648-5E4F-61D8-B805-7375C54AC3A8" name="MUNICIPIO_PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>DB7B7C98-227D-8852-DF4B-85EFFFB76A82</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E6380387-4E3F-958F-32B6-21498A1E0D1E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="03793FB9-6C16-8146-9818-E809294DA720" name="UQ_MUNICIPIO_DEPTO_NOM">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>2FC93772-77AA-0E4B-EAA0-E4AD980EB21C</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="01A076EC-BE3E-E53A-9AEB-76989DC20933"/>
+<colUsage columnID="5B3FEC5A-B5F1-0CC1-ACED-C0F61343B8F6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8364D2A0-1260-3625-B07B-608D5BCE61AC" name="MUNICIPIO_DEPARTAMENTO_FK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>DEB0E908-187B-93D2-9E09-788F838D109D</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="01A076EC-BE3E-E53A-9AEB-76989DC20933"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

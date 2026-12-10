@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5682AA00-765A-D976-91E0-23033402185D" name="DETALLE_DEVOLUCION">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:03:13 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="condicion" id="41B30C61-400B-78A6-7ADA-E03D226C864E">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:03:22 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<constraintName>chk_condicion</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="BUENA" description="Unidad recibida en buen estado"/>
+<valueDef value="DANADA" description="Unidad recibida con daños"/>
+</listOfValues>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="observaciones" id="7B007A4B-62B8-B43B-1DD6-D727E78F5DCE">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:03:48 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_devolucion" id="B91F608F-30FF-D236-BDA8-F87ECCFFF4BA">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:17:59 UTC</createdTime>
+<generatorID>5534D1A9-9845-B8A2-72EE-F32CCF24EC30</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>3A870FBB-C755-6AE4-118E-C1DCEDCC0477</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_unidad" id="02AD9E49-A571-A923-4DDC-99D572716E86">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:19:09 UTC</createdTime>
+<generatorID>9FD6650C-47EA-3995-ACEB-DED28F982B98</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>AD65069C-EC57-C5AD-2E32-113F47C9A7B0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="DE77E540-DFE7-3E72-8827-4FE6234523AF" name="DETALLE_DEVOLUCION PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:18:39 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B91F608F-30FF-D236-BDA8-F87ECCFFF4BA</attributeRef>
+<attributeRef>02AD9E49-A571-A923-4DDC-99D572716E86</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

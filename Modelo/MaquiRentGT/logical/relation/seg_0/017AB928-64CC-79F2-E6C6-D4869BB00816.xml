@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_SUCURSAL_MUNICIPIO" directorySegmentName="seg_0" id="017AB928-64CC-79F2-E6C6-D4869BB00816">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:40:33 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<sourcePk>DB7B7C98-227D-8852-DF4B-85EFFFB76A82</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>ubica</nameOnSource>
+<nameOnTarget>se ubica en</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>4859843C-3E69-6F07-B16B-1C56588F0E95</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>6CB380A1-421C-686D-BFE8-A3DE2953D04B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

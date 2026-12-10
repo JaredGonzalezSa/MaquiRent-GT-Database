@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1680" width="1500" height="1680">
+<rect x="0" y="0" width="1500" height="1680" fill="#FFFFFF" />
+<rect x="40.0" y="70.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#F8FBFF" stroke="#2E86C1" stroke-width="1.5" />
+<text x="52.0" y="91.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#1B4F72" font-weight="700">1. DEPARTAMENTO contiene MUNICIPIO (1:N)</text>
+<rect x="40.0" y="385.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#F8FBFF" stroke="#2E86C1" stroke-width="1.5" />
+<text x="52.0" y="406.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#1B4F72" font-weight="700">2. MUNICIPIO ubica SUCURSAL (1:N)</text>
+<rect x="40.0" y="700.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#F4FBF7" stroke="#1E8449" stroke-width="1.5" />
+<text x="52.0" y="721.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#145A32" font-weight="700">3. SUCURSAL asigna EMPLEADO (1:N)</text>
+<rect x="40.0" y="1015.0" width="1420.0" height="290.0" rx="8" ry="8" fill="#F4FBF7" stroke="#1E8449" stroke-width="1.5" />
+<text x="52.0" y="1036.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#145A32" font-weight="700">4. CARGO clasifica EMPLEADO (1:N)</text>
+<rect x="40.0" y="1330.0" width="1420.0" height="295.0" rx="8" ry="8" fill="#FAF5FC" stroke="#7D3C98" stroke-width="1.5" />
+<text x="52.0" y="1351.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#5B2C6F" font-weight="700">5. TIPO_DOCUMENTO identifica CLIENTE (1:N)</text>
+<line x1="400.0" y1="142.4" x2="940.0" y2="139.7" stroke="#117A65" stroke-width="1.5" />
+<line x1="400.0" y1="148.0" x2="940.0" y2="169.4" stroke="#117A65" stroke-width="1.5" />
+<line x1="400.0" y1="187.3" x2="940.0" y2="206.1" stroke="#117A65" stroke-width="1.5" />
+<line x1="360.0" y1="301.0" x2="1010.0" y2="301.0" stroke="#117A65" stroke-width="2" />
+<line x1="368.0" y1="293.0" x2="368.0" y2="309.0" stroke="#117A65" stroke-width="2" />
+<line x1="374.0" y1="293.0" x2="374.0" y2="309.0" stroke="#117A65" stroke-width="2" />
+<line x1="997.0" y1="301.0" x2="1010.0" y2="309.0" stroke="#117A65" stroke-width="2" />
+<line x1="997.0" y1="301.0" x2="1010.0" y2="293.0" stroke="#117A65" stroke-width="2" />
+<circle cx="990.0" cy="301.0" r="5.5" fill="#FFFFFF" stroke="#117A65" stroke-width="2" />
+<text x="685.0" y="291.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#117A65">contiene</text>
+<line x1="400.0" y1="457.4" x2="940.0" y2="454.7" stroke="#117A65" stroke-width="1.5" />
+<line x1="400.0" y1="463.0" x2="940.0" y2="484.4" stroke="#117A65" stroke-width="1.5" />
+<line x1="400.0" y1="502.3" x2="940.0" y2="521.1" stroke="#117A65" stroke-width="1.5" />
+<line x1="360.0" y1="616.0" x2="1010.0" y2="616.0" stroke="#117A65" stroke-width="2" />
+<line x1="368.0" y1="608.0" x2="368.0" y2="624.0" stroke="#117A65" stroke-width="2" />
+<line x1="374.0" y1="608.0" x2="374.0" y2="624.0" stroke="#117A65" stroke-width="2" />
+<line x1="997.0" y1="616.0" x2="1010.0" y2="624.0" stroke="#117A65" stroke-width="2" />
+<line x1="997.0" y1="616.0" x2="1010.0" y2="608.0" stroke="#117A65" stroke-width="2" />
+<circle cx="990.0" cy="616.0" r="5.5" fill="#FFFFFF" stroke="#117A65" stroke-width="2" />
+<text x="685.0" y="606.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#117A65">ubica</text>
+<line x1="400.0" y1="772.4" x2="940.0" y2="769.7" stroke="#1E8449" stroke-width="1.5" />
+<line x1="400.0" y1="778.0" x2="940.0" y2="799.4" stroke="#1E8449" stroke-width="1.5" />
+<line x1="400.0" y1="817.3" x2="940.0" y2="836.1" stroke="#1E8449" stroke-width="1.5" />
+<line x1="360.0" y1="931.0" x2="1010.0" y2="931.0" stroke="#1E8449" stroke-width="2" />
+<line x1="368.0" y1="923.0" x2="368.0" y2="939.0" stroke="#1E8449" stroke-width="2" />
+<line x1="374.0" y1="923.0" x2="374.0" y2="939.0" stroke="#1E8449" stroke-width="2" />
+<line x1="997.0" y1="931.0" x2="1010.0" y2="939.0" stroke="#1E8449" stroke-width="2" />
+<line x1="997.0" y1="931.0" x2="1010.0" y2="923.0" stroke="#1E8449" stroke-width="2" />
+<circle cx="990.0" cy="931.0" r="5.5" fill="#FFFFFF" stroke="#1E8449" stroke-width="2" />
+<text x="685.0" y="921.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#145A32">asigna</text>
+<line x1="400.0" y1="1087.4" x2="940.0" y2="1084.7" stroke="#1E8449" stroke-width="1.5" />
+<line x1="400.0" y1="1098.6" x2="940.0" y2="1144.2" stroke="#1E8449" stroke-width="1.5" />
+<line x1="400.0" y1="1126.8" x2="940.0" y2="1121.4" stroke="#1E8449" stroke-width="1.5" />
+<line x1="360.0" y1="1246.0" x2="1010.0" y2="1246.0" stroke="#1E8449" stroke-width="2" />
+<line x1="368.0" y1="1238.0" x2="368.0" y2="1254.0" stroke="#1E8449" stroke-width="2" />
+<line x1="374.0" y1="1238.0" x2="374.0" y2="1254.0" stroke="#1E8449" stroke-width="2" />
+<line x1="997.0" y1="1246.0" x2="1010.0" y2="1254.0" stroke="#1E8449" stroke-width="2" />
+<line x1="997.0" y1="1246.0" x2="1010.0" y2="1238.0" stroke="#1E8449" stroke-width="2" />
+<circle cx="990.0" cy="1246.0" r="5.5" fill="#FFFFFF" stroke="#1E8449" stroke-width="2" />
+<text x="685.0" y="1236.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#145A32">clasifica</text>
+<line x1="400.0" y1="1402.4" x2="940.0" y2="1399.7" stroke="#7D3C98" stroke-width="1.5" />
+<line x1="400.0" y1="1441.8" x2="940.0" y2="1436.4" stroke="#7D3C98" stroke-width="1.5" />
+<line x1="400.0" y1="1413.6" x2="940.0" y2="1459.2" stroke="#7D3C98" stroke-width="1.5" />
+<line x1="360.0" y1="1561.0" x2="1010.0" y2="1561.0" stroke="#7D3C98" stroke-width="2" />
+<line x1="368.0" y1="1553.0" x2="368.0" y2="1569.0" stroke="#7D3C98" stroke-width="2" />
+<line x1="374.0" y1="1553.0" x2="374.0" y2="1569.0" stroke="#7D3C98" stroke-width="2" />
+<line x1="997.0" y1="1561.0" x2="1010.0" y2="1569.0" stroke="#7D3C98" stroke-width="2" />
+<line x1="997.0" y1="1561.0" x2="1010.0" y2="1553.0" stroke="#7D3C98" stroke-width="2" />
+<circle cx="990.0" cy="1561.0" r="5.5" fill="#FFFFFF" stroke="#7D3C98" stroke-width="2" />
+<text x="685.0" y="1551.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#5B2C6F">identifica</text>
+<text x="46.0" y="40.7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17.0" fill="#1B4F72" font-weight="700">Módulo 1: Análisis de Relaciones con Instancias de Prueba y Cardinalidades</text>
+<text x="275.0" y="113.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">Departamentos</text>
+<text x="1080.0" y="113.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">Municipios</text>
+<rect x="150.0" y="128.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="160.0" y="145.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">DEP-01  |  Guatemala</text>
+<rect x="150.0" y="168.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="160.0" y="185.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">DEP-05  |  Escuintla</text>
+<rect x="150.0" y="208.0" width="250.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="225.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">DEP-22  |  Sin municipios aún*</text>
+<rect x="940.0" y="125.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="950.0" y="141.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MUN-01  |  Guatemala</text>
+<rect x="940.0" y="161.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="950.0" y="177.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MUN-02  |  Mixco</text>
+<rect x="940.0" y="197.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="950.0" y="213.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MUN-03  |  San José</text>
+<rect x="150.0" y="280.0" width="210.0" height="42.0" rx="8" ry="8" fill="#DAE8FC" stroke="#1B4F72" stroke-width="1.5" />
+<text x="255.0" y="303.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">DEPARTAMENTO</text>
+<rect x="1010.0" y="280.0" width="210.0" height="42.0" rx="8" ry="8" fill="#DAE8FC" stroke="#1B4F72" stroke-width="1.5" />
+<text x="1115.0" y="303.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">MUNICIPIO</text>
+<text x="385.0" y="280.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="280.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="275.0" y="428.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">Municipios</text>
+<text x="1080.0" y="428.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">Sucursales</text>
+<rect x="150.0" y="443.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="160.0" y="460.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MUN-01  |  Guatemala</text>
+<rect x="150.0" y="483.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="160.0" y="500.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">MUN-02  |  Mixco</text>
+<rect x="150.0" y="523.0" width="250.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="540.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">MUN-03  |  San José (sin sucursales*)</text>
+<rect x="940.0" y="440.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="950.0" y="456.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">SUC-01  |  Sede Central Zona 9</text>
+<rect x="940.0" y="476.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="950.0" y="492.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">SUC-02  |  Sede Zona 12</text>
+<rect x="940.0" y="512.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#1B4F72" stroke-width="1.5" />
+<text x="950.0" y="528.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">SUC-03  |  Sede Roosevelt</text>
+<rect x="150.0" y="595.0" width="210.0" height="42.0" rx="8" ry="8" fill="#DAE8FC" stroke="#1B4F72" stroke-width="1.5" />
+<text x="255.0" y="618.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">MUNICIPIO</text>
+<rect x="1010.0" y="595.0" width="210.0" height="42.0" rx="8" ry="8" fill="#DAE8FC" stroke="#1B4F72" stroke-width="1.5" />
+<text x="1115.0" y="618.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">SUCURSAL</text>
+<text x="385.0" y="595.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="595.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="275.0" y="743.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#145A32" font-weight="700">Sucursales</text>
+<text x="1080.0" y="743.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#145A32" font-weight="700">Empleados</text>
+<rect x="150.0" y="758.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="160.0" y="775.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">SUC-01  |  Sede Central Zona 9</text>
+<rect x="150.0" y="798.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="160.0" y="815.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">SUC-02  |  Sede Zona 12</text>
+<rect x="150.0" y="838.0" width="250.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="855.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">SUC-04  |  Sede Nueva (sin personal*)</text>
+<rect x="940.0" y="755.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="950.0" y="771.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">EMP-01  |  Carlos Méndez</text>
+<rect x="940.0" y="791.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="950.0" y="807.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">EMP-02  |  Ana Morales</text>
+<rect x="940.0" y="827.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="950.0" y="843.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">EMP-03  |  Luis García</text>
+<rect x="150.0" y="910.0" width="210.0" height="42.0" rx="8" ry="8" fill="#DAE8FC" stroke="#1B4F72" stroke-width="1.5" />
+<text x="255.0" y="933.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1B4F72" font-weight="700">SUCURSAL</text>
+<rect x="1010.0" y="910.0" width="210.0" height="42.0" rx="8" ry="8" fill="#D5E8D4" stroke="#145A32" stroke-width="1.5" />
+<text x="1115.0" y="933.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#145A32" font-weight="700">EMPLEADO</text>
+<text x="385.0" y="910.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="910.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="275.0" y="1058.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#145A32" font-weight="700">Cargos</text>
+<text x="1080.0" y="1058.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#145A32" font-weight="700">Empleados</text>
+<rect x="150.0" y="1073.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="160.0" y="1090.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CAR-01  |  Asesor de Alquiler</text>
+<rect x="150.0" y="1113.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="160.0" y="1130.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CAR-02  |  Técnico de Mantenimiento</text>
+<rect x="150.0" y="1153.0" width="250.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="1170.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">CAR-03  |  Auditor (sin empleados*)</text>
+<rect x="940.0" y="1070.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="950.0" y="1086.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">EMP-01  |  Carlos Méndez</text>
+<rect x="940.0" y="1106.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="950.0" y="1122.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">EMP-02  |  Ana Morales</text>
+<rect x="940.0" y="1142.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#145A32" stroke-width="1.5" />
+<text x="950.0" y="1158.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">EMP-03  |  Luis García</text>
+<rect x="150.0" y="1225.0" width="210.0" height="42.0" rx="8" ry="8" fill="#D5E8D4" stroke="#145A32" stroke-width="1.5" />
+<text x="255.0" y="1248.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#145A32" font-weight="700">CARGO</text>
+<rect x="1010.0" y="1225.0" width="210.0" height="42.0" rx="8" ry="8" fill="#D5E8D4" stroke="#145A32" stroke-width="1.5" />
+<text x="1115.0" y="1248.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#145A32" font-weight="700">EMPLEADO</text>
+<text x="385.0" y="1225.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="1225.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="275.0" y="1373.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#5B2C6F" font-weight="700">Tipos de documento</text>
+<text x="1080.0" y="1373.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#5B2C6F" font-weight="700">Clientes</text>
+<rect x="150.0" y="1388.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="160.0" y="1405.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">TD-01  |  DPI</text>
+<rect x="150.0" y="1428.0" width="250.0" height="30.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="160.0" y="1445.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">TD-02  |  NIT</text>
+<rect x="150.0" y="1468.0" width="250.0" height="30.0" rx="8" ry="8" fill="#F4F6F7" stroke="#7F8C8D" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="160.0" y="1485.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573" font-weight="700">TD-03  |  Pasaporte (sin clientes*)</text>
+<rect x="940.0" y="1385.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="950.0" y="1401.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CLI-01  |  Juan López (Individual)</text>
+<rect x="940.0" y="1421.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="950.0" y="1437.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CLI-02  |  Constructora Sol, S.A.</text>
+<rect x="940.0" y="1457.0" width="280.0" height="28.0" rx="8" ry="8" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="950.0" y="1473.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1E1E1E" font-weight="700">CLI-03  |  María Pérez (Individual)</text>
+<rect x="150.0" y="1540.0" width="210.0" height="42.0" rx="8" ry="8" fill="#E1D5E7" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="255.0" y="1563.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#5B2C6F" font-weight="700">TIPO_DOCUMENTO</text>
+<rect x="1010.0" y="1540.0" width="210.0" height="42.0" rx="8" ry="8" fill="#E1D5E7" stroke="#5B2C6F" stroke-width="1.5" />
+<text x="1115.0" y="1563.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#5B2C6F" font-weight="700">CLIENTE</text>
+<text x="385.0" y="1540.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="985.0" y="1540.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+</svg>

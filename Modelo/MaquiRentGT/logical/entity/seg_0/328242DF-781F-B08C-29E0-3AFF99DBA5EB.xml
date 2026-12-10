@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="328242DF-781F-B08C-29E0-3AFF99DBA5EB" name="TIPO_DOCUMENTO">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:27:31 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_tipo_documento" id="0F5AD1CD-15AA-2F06-6607-71A81026BBC7">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:27:42 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="E376A0D0-9F87-078F-EDBB-E9B949D52C99">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:28:05 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="54D3CA2A-58CB-32F7-D77C-BBF06EE612E4" name="TIPO_DOCUMENTO PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:28:03 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0F5AD1CD-15AA-2F06-6607-71A81026BBC7</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="DACD4837-8AB5-32EC-B19B-408A3E2C8135" name="UQ_TIPO_DOCUMENTO_NOM">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 19:53:47 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<newElementsIDs>E376A0D0-9F87-078F-EDBB-E9B949D52C99</newElementsIDs>
+<usedAttributes>
+<attributeRef>E376A0D0-9F87-078F-EDBB-E9B949D52C99</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A3811DB1-D645-DADD-A1C4-5B9F459A7ED5" name="DETALLE_DEVOLUCION">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>5682AA00-765A-D976-91E0-23033402185D</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="condicion" id="7B761584-C6D5-2A78-FE35-30079B9D3FF5">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>41B30C61-400B-78A6-7ADA-E03D226C864E</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<constraintName>chk_condicion</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<listOfValues>
+<valueDef value="BUENA" description="Unidad recibida en buen estado"/>
+<valueDef value="DANADA" description="Unidad recibida con daños"/>
+</listOfValues>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observaciones" id="01CA0389-1965-E832-730D-ADCF6A623C96">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>7B007A4B-62B8-B43B-1DD6-D727E78F5DCE</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 CHAR</dataTypeSize>
+<ownDataTypeParameters>500 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cod_devolucion" id="F777544D-235D-5CB8-2116-2814036F9A88">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>B91F608F-30FF-D236-BDA8-F87ECCFFF4BA</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BD3F14CD-49EA-EE9B-A2EB-90A526D800EC" referredColumn="628F2404-BAEC-B4B8-10F2-45D2CC76DF85"/>
+</associations>
+</Column>
+<Column name="cod_unidad" id="E7700C27-E390-2F70-0D78-C7BDAD043234">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>02AD9E49-A571-A923-4DDC-99D572716E86</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B05081E1-3877-2042-F170-CBEE68F21CBE" referredColumn="567CA146-BB30-EB05-2DED-120280D7C2BF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="128D668D-AF35-CF21-853A-DAB009BD5CA7" name="DETALLE_DEVOLUCION_PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>DE77E540-DFE7-3E72-8827-4FE6234523AF</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F777544D-235D-5CB8-2116-2814036F9A88"/>
+<colUsage columnID="E7700C27-E390-2F70-0D78-C7BDAD043234"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="778546EB-A0C6-A034-9DCE-4170CAFD9031" name="FK_DETDEV_DEVOLUCION">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>5534D1A9-9845-B8A2-72EE-F32CCF24EC30</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F777544D-235D-5CB8-2116-2814036F9A88"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1B3B1CD2-38F8-45B5-8C45-2A947D4DBA23" name="FK_DETDEV_UNIDAD">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>9FD6650C-47EA-3995-ACEB-DED28F982B98</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E7700C27-E390-2F70-0D78-C7BDAD043234"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

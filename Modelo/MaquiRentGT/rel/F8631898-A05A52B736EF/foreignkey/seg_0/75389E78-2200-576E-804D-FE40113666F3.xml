@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="75389E78-2200-576E-804D-FE40113666F3" containerWithKeyObject="93E633F6-58A1-9939-EEE2-90239C5E8207" localFKIndex="7890AE3B-7250-AAD2-0141-1BEC85CFEB2D" name="MODELO_CATEGORIA_FK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>8FDB97E2-19F7-459A-F412-16B6BB7FA1BF</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<referredTableLongName>CATEGORIA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C1EE7AB8-5113-F261-AFD6-FA57D160655F</referredTableID>
+<keyObject>49966CB9-D180-74F9-960E-2D11710A8943</keyObject>
+<referredKeyID>49966CB9-D180-74F9-960E-2D11710A8943</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_categoria</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

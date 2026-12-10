@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D1E2BBC2-EA41-A7ED-3CD2-9BF30425443B" name="DEVOLUCION">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:01:39 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_devolucion" id="3A870FBB-C755-6AE4-118E-C1DCEDCC0477">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:01:49 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_devolucion" id="336BC658-2B4C-7991-C047-7EF51773A203">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:02:11 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="num_contrato" id="1240DA04-89FA-A056-DDAD-C468654B47CA">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:13:14 UTC</createdTime>
+<generatorID>C44EA779-CD6F-4C15-E149-656D62A5F397</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>DEF33A12-67C0-6ADE-DA88-67B765385703</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_empleado" id="40A100B1-4A60-DF05-CF38-D284C6C5D794">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:16:09 UTC</createdTime>
+<generatorID>A8373157-8D5A-0C4D-2664-7A80EA9F1EF0</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<referedAttribute>683EB2C0-4378-8140-AB27-50E992B80838</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="978518D2-D78E-8BA1-CEB8-A535B81EB583" name="DEVOLUCION PK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:02:08 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3A870FBB-C755-6AE4-118E-C1DCEDCC0477</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="F965D9A2-BA07-5DE3-73B7-71455F503B70" name="UQ_DEVOLUCION_CONTRATO">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:27:22 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<newElementsIDs>C44EA779-CD6F-4C15-E149-656D62A5F397</newElementsIDs>
+<usedAttributes>
+<attributeRef>1240DA04-89FA-A056-DDAD-C468654B47CA</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

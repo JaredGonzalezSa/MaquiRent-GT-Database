@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100">
+<rect x="0" y="0" width="1600" height="1100" fill="#FFFFFF" />
+<rect x="40.0" y="80.0" width="1520.0" height="455.0" rx="8" ry="8" fill="#EBF5FB" stroke="#2874A6" stroke-width="1" />
+<text x="52.0" y="101.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#1A5276" font-weight="700">4.1 Entidades Explícitas: DEVOLUCION y MANTENIMIENTO</text>
+<rect x="40.0" y="565.0" width="1520.0" height="495.0" rx="8" ry="8" fill="#F4F6F7" stroke="#566573" stroke-width="1" />
+<text x="52.0" y="586.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#2C3E50" font-weight="700">4.2 Relación N:M (DEVOLUCION – UNIDAD_MAQUINARIA) y Resolución mediante DETALLE_DEVOLUCION</text>
+<line x1="267.5" y1="235.0" x2="267.5" y2="172.0" stroke="#1A5276" stroke-width="1.5" />
+<line x1="267.5" y1="287.0" x2="267.5" y2="340.0" stroke="#2874A6" stroke-width="1.5" />
+<line x1="1007.4" y1="255.0" x2="1007.3" y2="172.0" stroke="#1A5276" stroke-width="1.5" />
+<line x1="935.5" y1="255.0" x2="781.2" y2="183.4" stroke="#1A5276" stroke-width="1.5" />
+<line x1="915.0" y1="277.3" x2="759.9" y2="267.1" stroke="#2874A6" stroke-width="1.5" />
+<line x1="915.0" y1="306.2" x2="782.4" y2="355.7" stroke="#5DADE2" stroke-width="1.5" stroke-dasharray="6,4" />
+<line x1="1072.5" y1="255.0" x2="1200.2" y2="184.1" stroke="#2874A6" stroke-width="1.5" />
+<line x1="1100.0" y1="280.1" x2="1220.0" y2="276.4" stroke="#5DADE2" stroke-width="1.5" stroke-dasharray="6,4" />
+<line x1="1081.1" y1="309.0" x2="1189.0" y2="363.8" stroke="#1A5276" stroke-width="1.5" />
+<line x1="360.0" y1="699.0" x2="680.0" y2="699.0" stroke="#1A5276" stroke-width="2.5" />
+<line x1="870.0" y1="699.0" x2="1185.0" y2="699.0" stroke="#1A5276" stroke-width="1.5" />
+<line x1="689.9" y1="655.0" x2="668.0" y2="624.2" stroke="#1A5276" stroke-width="1.5" />
+<line x1="869.3" y1="655.0" x2="882.5" y2="623.5" stroke="#5DADE2" stroke-width="1.5" stroke-dasharray="6,4" />
+<line x1="350.0" y1="908.8" x2="605.0" y2="908.3" stroke="#1A5276" stroke-width="2" />
+<line x1="358.0" y1="900.8" x2="358.0" y2="916.8" stroke="#1A5276" stroke-width="2" />
+<line x1="364.0" y1="900.8" x2="364.0" y2="916.8" stroke="#1A5276" stroke-width="2" />
+<line x1="591.0" y1="916.3" x2="591.0" y2="900.3" stroke="#1A5276" stroke-width="2" />
+<line x1="591.0" y1="908.3" x2="605.0" y2="916.3" stroke="#1A5276" stroke-width="2" />
+<line x1="591.0" y1="908.3" x2="605.0" y2="900.3" stroke="#1A5276" stroke-width="2" />
+<text x="477.5" y="898.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#1A5276">registra inspección</text>
+<line x1="1185.0" y1="908.8" x2="940.0" y2="908.3" stroke="#78281F" stroke-width="2" />
+<line x1="1177.0" y1="916.8" x2="1177.0" y2="900.8" stroke="#78281F" stroke-width="2" />
+<line x1="1171.0" y1="916.8" x2="1171.0" y2="900.8" stroke="#78281F" stroke-width="2" />
+<line x1="953.0" y1="908.3" x2="940.0" y2="900.3" stroke="#78281F" stroke-width="2" />
+<line x1="953.0" y1="908.3" x2="940.0" y2="916.3" stroke="#78281F" stroke-width="2" />
+<circle cx="960.0" cy="908.4" r="5.5" fill="#FFFFFF" stroke="#78281F" stroke-width="2" />
+<text x="1062.5" y="898.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#78281F">es inspeccionada en</text>
+<text x="46.0" y="40.7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="17.0" fill="#1A5276" font-weight="700">Módulo 4: Devoluciones, Inspección y Mantenimientos — Entidades Explícitas y Entidad Asociativa (Chen)</text>
+<rect x="1060.0" y="15.0" width="500.0" height="46.0" rx="8" ry="8" fill="#F8F9FA" stroke="#BDC3C7" stroke-width="1" />
+<text x="1310.0" y="40.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#2C3E50" font-weight="700" text-decoration="underline">Leyenda: Subrayado = Identificador (PK)  |  Borde discontinuo = Opcional (NULL)</text>
+<rect x="180.0" y="235.0" width="175.0" height="52.0" rx="0" ry="0" fill="#D4E6F1" stroke="#1A5276" stroke-width="2" />
+<text x="267.5" y="263.7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14.0" fill="#1A5276" font-weight="700">DEVOLUCION</text>
+<ellipse cx="267.5" cy="151.0" rx="72.5" ry="21.0" fill="#FFFFFF" stroke="#1A5276" stroke-width="1.5" />
+<text x="267.5" y="153.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700" text-decoration="underline">cod_devolucion</text>
+<ellipse cx="267.5" cy="361.0" rx="77.5" ry="21.0" fill="#FFFFFF" stroke="#2874A6" stroke-width="1.5" />
+<text x="267.5" y="363.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#2C3E50">fecha_devolucion</text>
+<path d="M 90.0 410.0 L 394.0 410.0 L 410.0 426.0 L 410.0 505.0 L 90.0 505.0 Z" fill="#FCF3CF" stroke="#B7950B" stroke-width="1.5" />
+<path d="M 394.0 410.0 L 394.0 426.0 L 410.0 426.0" fill="none" stroke="#B7950B" stroke-width="1" />
+<text x="98.0" y="439.6" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#4D3B00">Reglas de DEVOLUCION:</text>
+<text x="98.0" y="452.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#4D3B00">• Recepción única por contrato (1:0..1)</text>
+<text x="98.0" y="466.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#4D3B00">• num_contrato será FK + UNIQUE + NOT NULL</text>
+<text x="98.0" y="479.2" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#4D3B00">• Registra empleado receptor de la sede</text>
+<rect x="915.0" y="255.0" width="185.0" height="54.0" rx="0" ry="0" fill="#D4E6F1" stroke="#1A5276" stroke-width="2" />
+<text x="1007.5" y="284.7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14.0" fill="#1A5276" font-weight="700">MANTENIMIENTO</text>
+<ellipse cx="1007.0" cy="151.0" rx="80.0" ry="21.0" fill="#FFFFFF" stroke="#1A5276" stroke-width="1.5" />
+<text x="1007.0" y="153.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700" text-decoration="underline">cod_mantenimiento</text>
+<ellipse cx="725.0" cy="176.0" rx="60.0" ry="21.0" fill="#FFFFFF" stroke="#1A5276" stroke-width="1.5" />
+<text x="725.0" y="178.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700">tipo</text>
+<ellipse cx="692.5" cy="266.0" rx="67.5" ry="21.0" fill="#FFFFFF" stroke="#2874A6" stroke-width="1.5" />
+<text x="692.5" y="268.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#2C3E50">fecha_inicio</text>
+<ellipse cx="705.0" cy="361.0" rx="80.0" ry="21.0" fill="#FFFFFF" stroke="#5DADE2" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="705.0" y="363.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276">fecha_fin (opcional)</text>
+<ellipse cx="1262.5" cy="176.0" rx="67.5" ry="21.0" fill="#FFFFFF" stroke="#2874A6" stroke-width="1.5" />
+<text x="1262.5" y="178.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#2C3E50">descripcion</text>
+<ellipse cx="1292.5" cy="276.0" rx="72.5" ry="21.0" fill="#FFFFFF" stroke="#5DADE2" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="1292.5" y="278.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276">costo (opcional)</text>
+<ellipse cx="1250.0" cy="371.0" rx="65.0" ry="21.0" fill="#FFFFFF" stroke="#1A5276" stroke-width="1.5" />
+<text x="1250.0" y="373.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700">estado</text>
+<path d="M 665.0 415.0 L 1409.0 415.0 L 1425.0 431.0 L 1425.0 515.0 L 665.0 515.0 Z" fill="#FCF3CF" stroke="#B7950B" stroke-width="1.5" />
+<path d="M 1409.0 415.0 L 1409.0 431.0 L 1425.0 431.0" fill="none" stroke="#B7950B" stroke-width="1" />
+<text x="673.0" y="440.5" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#4D3B00">Reglas de MANTENIMIENTO:</text>
+<text x="673.0" y="453.7" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#4D3B00">• tipo CHECK ∈ {PREVENTIVO, CORRECTIVO}</text>
+<text x="673.0" y="466.9" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#4D3B00">• estado CHECK ∈ {EN_PROCESO, COMPLETADO_EXITO, COMPLETADO_SIN_EXITO} DEFAULT &#x27;EN_PROCESO&#x27;</text>
+<text x="673.0" y="480.1" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#4D3B00">• Si estado = &#x27;EN_PROCESO&#x27; → fecha_fin y costo son NULL; al concluir ambos son NOT NULL (costo &gt;= 0)</text>
+<text x="673.0" y="493.3" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="10.0" fill="#4D3B00">• Si tipo = &#x27;PREVENTIVO&#x27; → cod_devolucion IS NULL</text>
+<text x="86.0" y="616.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#2C3E50" font-weight="700">En notación de Chen (relación N:M de inspección con atributos propios):</text>
+<rect x="180.0" y="675.0" width="180.0" height="48.0" rx="0" ry="0" fill="#D4E6F1" stroke="#1A5276" stroke-width="2" />
+<text x="270.0" y="701.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#1A5276" font-weight="700">DEVOLUCION</text>
+<polygon points="775.0,655.0 870.0,699.0 775.0,743.0 680.0,699.0" fill="#EBF5FB" stroke="#1A5276" stroke-width="2" />
+<text x="775.0" y="701.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1A5276" font-weight="700">INSPECCIONA</text>
+<rect x="1185.0" y="675.0" width="210.0" height="48.0" rx="0" ry="0" fill="#FADBD8" stroke="#78281F" stroke-width="2" />
+<text x="1290.0" y="701.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#78281F" font-weight="700">UNIDAD_MAQUINARIA</text>
+<ellipse cx="612.5" cy="615.0" rx="62.5" ry="20.0" fill="#FFFFFF" stroke="#1A5276" stroke-width="1.5" />
+<text x="612.5" y="617.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700">condicion</text>
+<ellipse cx="955.0" cy="615.0" rx="80.0" ry="20.0" fill="#FFFFFF" stroke="#5DADE2" stroke-width="1.5" stroke-dasharray="6,4" />
+<text x="955.0" y="617.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276">observaciones (opc)</text>
+<text x="520.0" y="683.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#1A5276" font-weight="700">(1, N)</text>
+<text x="1035.0" y="683.3" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#78281F" font-weight="700">(0, N)</text>
+<text x="86.0" y="804.8" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="12.0" fill="#2C3E50" font-weight="700">Resolución en Ingeniería de Información (entidad asociativa con clave compuesta PK = (cod_devolucion, cod_unidad)):</text>
+<rect x="150.0" y="885.0" width="200.0" height="48.0" rx="8" ry="8" fill="#D4E6F1" stroke="#1A5276" stroke-width="1.8" />
+<text x="250.0" y="911.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#1A5276" font-weight="700">DEVOLUCION</text>
+<rect x="605.0" y="845.0" width="335.0" height="126.0" rx="8" ry="8" fill="#EBF5FB" stroke="#1A5276" stroke-width="2" />
+<text x="772.5" y="881.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700">DETALLE_DEVOLUCION</text>
+<text x="772.5" y="895.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700">────────────────────</text>
+<text x="772.5" y="910.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700">condicion (BUENA | DANADA) NOT NULL</text>
+<text x="772.5" y="924.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700">observaciones (opcional)</text>
+<text x="772.5" y="939.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#1A5276" font-weight="700">PK (cod_devolucion, cod_unidad)</text>
+<rect x="1185.0" y="885.0" width="215.0" height="48.0" rx="8" ry="8" fill="#FADBD8" stroke="#78281F" stroke-width="1.8" />
+<text x="1292.5" y="911.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" fill="#78281F" font-weight="700">UNIDAD_MAQUINARIA</text>
+<text x="375.0" y="930.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+<text x="580.0" y="930.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..N</text>
+<text x="965.0" y="930.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">0..N</text>
+<text x="1160.0" y="930.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.0" fill="#566573">1..1</text>
+</svg>

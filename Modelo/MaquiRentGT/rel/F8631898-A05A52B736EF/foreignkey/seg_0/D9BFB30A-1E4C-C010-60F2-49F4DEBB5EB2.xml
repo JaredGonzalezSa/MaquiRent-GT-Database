@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D9BFB30A-1E4C-C010-60F2-49F4DEBB5EB2" containerWithKeyObject="93E633F6-58A1-9939-EEE2-90239C5E8207" localFKIndex="8EA7BF2B-DB0B-AB3C-54B0-8EF0DC56A433" name="MODELO_MARCA_FK">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:51:44 UTC</createdTime>
+<generatorID>8D28853F-748B-774C-9F22-5156E383FE7C</generatorID>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<referredTableLongName>MARCA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>DE5B27BE-E2D4-9836-B7DD-D7008262A348</referredTableID>
+<keyObject>CEE8AA15-E631-8BA4-1A1A-4F0DFAE55AD2</keyObject>
+<referredKeyID>CEE8AA15-E631-8BA4-1A1A-4F0DFAE55AD2</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_marca</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

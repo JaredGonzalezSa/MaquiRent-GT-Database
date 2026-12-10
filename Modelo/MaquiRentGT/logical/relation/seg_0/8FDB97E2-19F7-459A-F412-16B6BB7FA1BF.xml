@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_MODELO_CATEGORIA" directorySegmentName="seg_0" id="8FDB97E2-19F7-459A-F412-16B6BB7FA1BF">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 20:17:39 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<sourcePk>0BDB1AC2-457A-CFC1-D9BE-3BAAB90ABA4F</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>clasifica</nameOnSource>
+<nameOnTarget>pertenece a</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>24FE4A76-7AD7-CC19-ECC4-112F939FB489</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>70CDEA6A-ADEF-CA0F-0811-E63BB5F0715D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

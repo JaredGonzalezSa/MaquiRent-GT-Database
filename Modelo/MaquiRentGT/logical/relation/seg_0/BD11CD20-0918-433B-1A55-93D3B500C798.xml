@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_MANT_DEVOLUCION" directorySegmentName="seg_0" id="BD11CD20-0918-433B-1A55-93D3B500C798">
+<createdBy>jared</createdBy>
+<createdTime>2026-12-09 21:23:31 UTC</createdTime>
+<ownerDesignName>MaquiRentGT</ownerDesignName>
+<engineerTo>
+<item key="F8631898-3A96-A097-7DC2-A05A52B736EF" value="true"/>
+</engineerTo>
+<sourcePk>978518D2-D78E-8BA1-CEB8-A535B81EB583</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>origina</nameOnSource>
+<nameOnTarget>se origina en</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D1E2BBC2-EA41-A7ED-3CD2-9BF30425443B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2961CA8E-0CED-1270-1172-4EB93A6EC0DE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
