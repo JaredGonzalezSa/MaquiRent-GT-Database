@@ -102,4 +102,17 @@ WHERE NOT EXISTS (SELECT 1 FROM MODELO m   WHERE m.cod_modelo   = TRIM(su.codigo
 
 Todas las consultas de integridad devolvieron **0 anomalías** antes de la migración.
 
-*(Las secciones 3.4 en adelante se completarán con los Módulos 3 y 4 y las validaciones V1–V5.)*
+### 3.4 Módulos 3 y 4 — Contratos, Pagos, Devoluciones y Mantenimientos
+
+Los 6 archivos operacionales (`10_contrato.csv` a `15_mantenimiento.csv`) se cargaron en tablas `stg_*` (`stg_contrato`, `stg_pago`, `stg_devolucion`, `stg_contrato_unidad`, `stg_devolucion_unidad` y `stg_mantenimiento`) para permitir la importación completa en una sola ronda y la ejecución íntegra de `sql/02_carga.sql` en una sola corrida:
+
+* **`CONTRATO` (213 filas):** desde `stg_contrato`, convirtiendo fechas con `TO_DATE(..., 'YYYY-MM-DD')` y `UPPER(TRIM(estado))`. Se comprobó previamente en SQL (`02b_diagnostico_staging.sql`) que existen `0` discrepancias entre `stg_contrato.codigo_sucursal` y `EMPLEADO.cod_sucursal` / `UNIDAD_MAQUINARIA.cod_sucursal`.
+* **`DETALLE_CONTRATO` (348 filas):** desde `stg_contrato_unidad`, resolviendo `cod_unidad` mediante `JOIN UNIDAD_MAQUINARIA u ON u.num_serie = TRIM(scu.numero_serie)` y convirtiendo `tarifa_aplicada` con `TO_NUMBER` bajo `NLS_NUMERIC_CHARACTERS = '.,'`.
+* **`PAGO` (192 filas):** desde `stg_pago`, traduciendo `'transferencia bancaria'` → `'TRANSFERENCIA'` con `CASE` para ajustar longitud y dominio de `chk_metodo_pago`.
+* **`DEVOLUCION` (180 filas):** desde `stg_devolucion`, convirtiendo `fecha_real_devolucion` a `DATE` y respetando la dependencia hacia `CONTRATO`.
+* **`DETALLE_DEVOLUCION` (314 filas):** desde `stg_devolucion_unidad`, resolviendo `cod_unidad` vía `num_serie` y normalizando `condicion` (`'buena'` → `'BUENA'`, `'dañada'` → `'DANADA'`).
+* **`MANTENIMIENTO` (59 filas):** desde `stg_mantenimiento`, normalizando `tipo` (`UPPER`) y `estado` mediante `CASE` (`'completado satisfactoriamente'` → `'COMPLETADO_EXITO'`, `'completado sin éxito'` → `'COMPLETADO_SIN_EXITO'`, `'en proceso'` → `'EN_PROCESO'`), y conservando en `NULL` los campos opcionales (`fecha_fin`, `costo`, `cod_devolucion`) cuando aplica.
+
+![Figura 2. Diagnóstico SQL comprobando 0 discrepancias de sucursal entre contratos, empleados y unidades](imagenes/04_fase2/02_diagnostico_sucursal_contrato.png)
+
+*(La sección 4 se completará con la ejecución y evidencias de `03_validacion.sql`.)*

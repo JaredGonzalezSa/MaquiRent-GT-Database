@@ -53,3 +53,66 @@ CREATE TABLE stg_unidad_maquinaria (
     codigo_modelo     VARCHAR2(250 CHAR),
     codigo_sucursal   VARCHAR2(250 CHAR)
 );
+
+-- -----------------------------------------------------------------------------
+-- MÓDULOS 3 Y 4: Tablas staging (10_contrato.csv a 15_mantenimiento.csv)
+-- -----------------------------------------------------------------------------
+
+-- Recibe data/10_contrato.csv (213 filas) -> alimenta CONTRATO (213)
+CREATE TABLE stg_contrato (
+    numero_contrato           VARCHAR2(250 CHAR),
+    fecha_inicio              VARCHAR2(250 CHAR),
+    fecha_prevista_devolucion VARCHAR2(250 CHAR),
+    estado                    VARCHAR2(250 CHAR),
+    codigo_cliente            VARCHAR2(250 CHAR),
+    codigo_empleado           VARCHAR2(250 CHAR),
+    codigo_sucursal           VARCHAR2(250 CHAR)
+);
+
+-- Recibe data/11_pago.csv (192 filas) -> alimenta PAGO (192)
+CREATE TABLE stg_pago (
+    codigo_pago     VARCHAR2(250 CHAR),
+    fecha           VARCHAR2(250 CHAR),
+    monto           VARCHAR2(250 CHAR),
+    metodo_pago     VARCHAR2(250 CHAR),
+    numero_contrato VARCHAR2(250 CHAR)
+);
+
+-- Recibe data/12_devolucion.csv (180 filas) -> alimenta DEVOLUCION (180)
+-- Se incluye en staging para permitir importar todos los CSV una sola vez y
+-- ejecutar 02_carga.sql de principio a fin en una sola corrida sin romper la FK a CONTRATO.
+CREATE TABLE stg_devolucion (
+    codigo_devolucion     VARCHAR2(250 CHAR),
+    fecha_real_devolucion VARCHAR2(250 CHAR),
+    numero_contrato       VARCHAR2(250 CHAR),
+    codigo_empleado       VARCHAR2(250 CHAR)
+);
+
+-- Recibe data/13_contrato_unidad.csv (348 filas) -> alimenta DETALLE_CONTRATO (348)
+CREATE TABLE stg_contrato_unidad (
+    numero_contrato VARCHAR2(250 CHAR),
+    numero_serie    VARCHAR2(250 CHAR),
+    tarifa_aplicada VARCHAR2(250 CHAR)
+);
+
+-- Recibe data/14_devolucion_unidad.csv (314 filas) -> alimenta DETALLE_DEVOLUCION (314)
+CREATE TABLE stg_devolucion_unidad (
+    codigo_devolucion VARCHAR2(250 CHAR),
+    numero_serie      VARCHAR2(250 CHAR),
+    condicion         VARCHAR2(250 CHAR),
+    observaciones     VARCHAR2(250 CHAR)
+);
+
+-- Recibe data/15_mantenimiento.csv (59 filas) -> alimenta MANTENIMIENTO (59)
+CREATE TABLE stg_mantenimiento (
+    codigo_mantenimiento VARCHAR2(250 CHAR),
+    codigo_unidad        VARCHAR2(250 CHAR),
+    tipo                 VARCHAR2(250 CHAR),
+    fecha_inicio         VARCHAR2(250 CHAR),
+    fecha_finalizacion   VARCHAR2(250 CHAR),
+    descripcion          VARCHAR2(250 CHAR),
+    costo                VARCHAR2(250 CHAR),
+    estado               VARCHAR2(250 CHAR),
+    codigo_empleado      VARCHAR2(250 CHAR),
+    codigo_devolucion    VARCHAR2(250 CHAR)
+);

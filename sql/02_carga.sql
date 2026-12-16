@@ -15,10 +15,16 @@
 --            06_categoria.csv    -> CATEGORIA (7)
 --            07_marca.csv        -> MARCA (8)
 --            08_modelo.csv       -> MODELO (19)
---        - Carga en staging:
+--        - Carga en staging (9 tablas auxiliares):
 --            04_empleado.csv          -> stg_empleado (32)
 --            05_cliente.csv           -> stg_cliente (60)
 --            09_unidad_maquinaria.csv -> stg_unidad_maquinaria (84)
+--            10_contrato.csv          -> stg_contrato (213)
+--            11_pago.csv              -> stg_pago (192)
+--            12_devolucion.csv        -> stg_devolucion (180)
+--            13_contrato_unidad.csv   -> stg_contrato_unidad (348)
+--            14_devolucion_unidad.csv -> stg_devolucion_unidad (314)
+--            15_mantenimiento.csv     -> stg_mantenimiento (59)
 --   4) Haber ejecutado sql/02b_diagnostico_staging.sql confirmando 0 anomalías.
 -- Motor: Oracle Database 26ai Free
 -- =============================================================================
@@ -94,5 +100,87 @@ SELECT TRIM(su.codigo_unidad),
        TRIM(su.codigo_modelo),
        TRIM(su.codigo_sucursal)
 FROM stg_unidad_maquinaria su;
+
+-- =============================================================================
+-- MÓDULO 3: CONTRATO, DETALLE_CONTRATO y PAGO
+-- =============================================================================
+
+-- 3.1 Poblar CONTRATO normalizando estado y fechas (213 filas)
+INSERT INTO CONTRATO (
+    num_contrato, fecha_inicio, fecha_prevista_devolucion,
+    estado, cod_cliente, cod_empleado
+)
+SELECT TRIM(sc.numero_contrato),
+       TO_DATE(TRIM(sc.fecha_inicio), 'YYYY-MM-DD'),
+       TO_DATE(TRIM(sc.fecha_prevista_devolucion), 'YYYY-MM-DD'),
+       UPPER(TRIM(sc.estado)),
+       TRIM(sc.codigo_cliente),
+       TRIM(sc.codigo_empleado)
+FROM stg_contrato sc;
+
+-- 3.2 Poblar DETALLE_CONTRATO resolviendo cod_unidad mediante num_serie (348 filas)
+INSERT INTO DETALLE_CONTRATO (tarifa_aplicada, num_contrato, cod_unidad)
+SELECT TO_NUMBER(TRIM(scu.tarifa_aplicada)),
+       TRIM(scu.numero_contrato),
+       u.cod_unidad
+FROM stg_contrato_unidad scu
+JOIN UNIDAD_MAQUINARIA u ON u.num_serie = TRIM(scu.numero_serie);
+
+-- 3.3 Poblar PAGO normalizando metodo_pago ('transferencia bancaria' -> 'TRANSFERENCIA') (192 filas)
+INSERT INTO PAGO (cod_pago, fecha_pago, monto, metodo_pago, num_contrato)
+SELECT TRIM(sp.codigo_pago),
+       TO_DATE(TRIM(sp.fecha), 'YYYY-MM-DD'),
+       TO_NUMBER(TRIM(sp.monto)),
+       CASE UPPER(TRIM(sp.metodo_pago))
+            WHEN 'TRANSFERENCIA BANCARIA' THEN 'TRANSFERENCIA'
+            ELSE UPPER(TRIM(sp.metodo_pago))
+       END,
+       TRIM(sp.numero_contrato)
+FROM stg_pago sp;
+
+-- =============================================================================
+-- MÓDULO 4: DEVOLUCION, DETALLE_DEVOLUCION y MANTENIMIENTO
+-- =============================================================================
+
+-- 4.1 Poblar DEVOLUCION convirtiendo fecha_real_devolucion (180 filas)
+INSERT INTO DEVOLUCION (cod_devolucion, fecha_devolucion, num_contrato, cod_empleado)
+SELECT TRIM(sd.codigo_devolucion),
+       TO_DATE(TRIM(sd.fecha_real_devolucion), 'YYYY-MM-DD'),
+       TRIM(sd.numero_contrato),
+       TRIM(sd.codigo_empleado)
+FROM stg_devolucion sd;
+
+-- 4.2 Poblar DETALLE_DEVOLUCION resolviendo cod_unidad y normalizando condicion ('dañada' -> 'DANADA') (314 filas)
+INSERT INTO DETALLE_DEVOLUCION (condicion, observaciones, cod_devolucion, cod_unidad)
+SELECT CASE LOWER(TRIM(sdu.condicion))
+            WHEN 'buena'  THEN 'BUENA'
+            WHEN 'dañada' THEN 'DANADA'
+       END,
+       TRIM(sdu.observaciones),
+       TRIM(sdu.codigo_devolucion),
+       u.cod_unidad
+FROM stg_devolucion_unidad sdu
+JOIN UNIDAD_MAQUINARIA u ON u.num_serie = TRIM(sdu.numero_serie);
+
+-- 4.3 Poblar MANTENIMIENTO normalizando tipo, estado y campos opcionales de cierre/devolucion (59 filas)
+INSERT INTO MANTENIMIENTO (
+    cod_mantenimiento, tipo, fecha_inicio, fecha_fin, descripcion,
+    costo, estado, cod_empleado, cod_devolucion, cod_unidad
+)
+SELECT TRIM(sm.codigo_mantenimiento),
+       UPPER(TRIM(sm.tipo)),
+       TO_DATE(TRIM(sm.fecha_inicio), 'YYYY-MM-DD'),
+       TO_DATE(TRIM(sm.fecha_finalizacion), 'YYYY-MM-DD'),
+       TRIM(sm.descripcion),
+       TO_NUMBER(TRIM(sm.costo)),
+       CASE LOWER(TRIM(sm.estado))
+            WHEN 'completado satisfactoriamente' THEN 'COMPLETADO_EXITO'
+            WHEN 'completado sin éxito'          THEN 'COMPLETADO_SIN_EXITO'
+            WHEN 'en proceso'                    THEN 'EN_PROCESO'
+       END,
+       TRIM(sm.codigo_empleado),
+       TRIM(sm.codigo_devolucion),
+       TRIM(sm.codigo_unidad)
+FROM stg_mantenimiento sm;
 
 COMMIT;
