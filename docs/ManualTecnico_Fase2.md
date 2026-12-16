@@ -51,9 +51,25 @@ Para garantizar reproducibilidad desde un esquema vacío y evitar mezclar los da
 ### Orden oficial de ejecución de scripts
 
 1. **`sql/01_ddl.sql`** — Crea las 17 tablas y sus restricciones declarativas en un esquema vacío.
-2. **`sql/02_carga.sql`** — Crea las tablas auxiliares de carga (`stg_*`), ejecuta la limpieza/transformación en SQL y migra los datos en orden de dependencia referencial hacia las 17 tablas definitivas.
-3. **`sql/03_validacion.sql`** — Ejecuta las 5 validaciones obligatorias (`V1` a `V5`).
-4. **`Consultas/01.sql` a `Consultas/12.sql`** — Ejecuta los 12 reportes solicitados con fecha de corte **30 de noviembre de 2026**.
-5. **`sql/04_vistas.sql`** — Crea las tres vistas solicitadas (`vw_disponibilidad_sucursal`, `vw_equipos_mayor_demanda`, `vw_saldos_pendientes`) y comprueba su equivalencia con los reportes 04, 05 y 10.
+2. **`sql/02a_staging.sql`** — Crea las tablas auxiliares (`stg_*`) únicamente para los archivos CSV que requieren desdoblamiento de entidades, normalización de dominios o resolución de claves por `numero_serie`.
+3. **Importación de archivos CSV (`data/`)** — Carga desde Oracle SQL Developer (`UTF8`, delimitador `,`, cabecera activada, `Coincidir por: Posición` debido a la marca BOM UTF-8 presente en los 15 archivos) hacia las tablas directas y hacia las tablas `stg_*`.
+4. **`sql/02_carga.sql`** — Ejecuta las transformaciones SQL y migra los registros desde las tablas `stg_*` hacia las tablas definitivas en orden estricto de dependencia referencial (ejecutable en una sola corrida).
+5. **`sql/03_validacion.sql`** — Ejecuta las 5 validaciones obligatorias (`V1` a `V5`).
+6. **`Consultas/01.sql` a `Consultas/12.sql`** — Ejecuta los 12 reportes solicitados con fecha de corte **30 de noviembre de 2026**.
+7. **`sql/04_vistas.sql`** — Crea las tres vistas solicitadas (`vw_disponibilidad_sucursal`, `vw_equipos_mayor_demanda`, `vw_saldos_pendientes`) y comprueba su equivalencia con los reportes 04, 05 y 10.
 
-*(Las secciones 3 a 6 se completarán progresivamente conforme se ejecute y verifique cada etapa.)*
+---
+
+## 3. Procedimiento de Carga y Limpieza de Datos
+
+### 3.1 Módulo 1 — Ubicación, Sucursales, Empleados y Clientes
+
+* **Carga directa por asistente (sin transformación):**
+  * `01_departamento.csv` → `DEPARTAMENTO` (**8 filas**).
+  * `02_municipio.csv` → `MUNICIPIO` (**13 filas**).
+  * `03_sucursal.csv` → `SUCURSAL` (**8 filas**).
+* **Carga mediante staging + transformación SQL:**
+  * `04_empleado.csv` → `stg_empleado` (32 filas): el archivo incluye el cargo como texto repetido en cada empleado. Se extrajeron los 4 cargos distintos mediante `SELECT DISTINCT TRIM(cargo)` numerados secuencialmente (`'1'` a `'4'`) con `TO_CHAR(ROW_NUMBER() OVER (ORDER BY nombre_cargo))` hacia `CARGO` (**4 filas**), y luego se cargó `EMPLEADO` (**32 filas**) enlazando `cod_cargo` vía `JOIN CARGO` y convirtiendo `fecha_contratacion` con `TO_DATE(..., 'YYYY-MM-DD')`.
+  * `05_cliente.csv` → `stg_cliente` (60 filas): el archivo incluye `tipo_documento` como texto y `tipo_cliente` en minúsculas (`individual`/`empresa`). Se pobló `TIPO_DOCUMENTO` (**2 filas**: `'1'` DPI, `'2'` NIT) y se migró `CLIENTE` (**60 filas**) aplicando `UPPER(TRIM(tipo_cliente))` para cumplir `CHK_CLIENTE_TIPO`, `LOWER(TRIM(correo_electronico))` (conservando como `NULL` los 15 clientes sin correo) y `JOIN TIPO_DOCUMENTO`.
+
+*(Las secciones 3.2 en adelante se completarán conforme se verifique cada módulo.)*
