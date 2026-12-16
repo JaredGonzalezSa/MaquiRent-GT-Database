@@ -1,0 +1,9 @@
+﻿codigo_sucursal,nombre,direccion,telefono,codigo_municipio
+1,MaquiRent Capital,"Zona 1, avenida 1, bodega 2",22000001,1
+2,MaquiRent Mixco,"Zona 1, avenida 2, bodega 2",22000002,2
+3,MaquiRent Villa Nueva,"Zona 1, avenida 3, bodega 2",22000003,3
+4,MaquiRent Antigua,"Zona 1, avenida 4, bodega 2",22000004,4
+5,MaquiRent Escuintla,"Zona 1, avenida 5, bodega 2",22000005,7
+6,MaquiRent Xela,"Zona 1, avenida 6, bodega 2",22000006,8
+7,MaquiRent Cobán,"Zona 1, avenida 7, bodega 2",22000007,9
+8,MaquiRent Flores,"Zona 1, avenida 8, bodega 2",22000008,10

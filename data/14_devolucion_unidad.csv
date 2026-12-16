@@ -1,0 +1,315 @@
+﻿codigo_devolucion,numero_serie,condicion,observaciones
+1,MR00003,buena,
+2,MR00033,buena,
+2,MR00032,buena,
+2,MR00031,buena,Sin daños visibles
+3,MR00056,dañada,Falla en componente; requiere revisión
+4,MR00079,buena,Sin daños visibles
+5,MR00019,dañada,Falla en componente; requiere revisión
+6,MR00046,buena,
+7,MR00064,buena,Sin daños visibles
+7,MR00061,buena,
+7,MR00063,dañada,Falla en componente; requiere revisión
+8,MR00009,buena,Sin daños visibles
+9,MR00026,buena,
+10,MR00057,buena,
+10,MR00055,buena,Sin daños visibles
+10,MR00058,buena,
+11,MR00079,dañada,Falla en componente; requiere revisión
+12,MR00018,dañada,Falla en componente; requiere revisión
+13,MR00042,buena,
+14,MR00064,buena,Sin daños visibles
+14,MR00062,buena,
+14,MR00070,buena,
+15,MR00003,buena,Sin daños visibles
+15,MR00008,buena,Sin daños visibles
+16,MR00027,buena,
+16,MR00025,buena,Sin daños visibles
+17,MR00057,buena,
+17,MR00056,buena,Sin daños visibles
+17,MR00050,buena,Sin daños visibles
+18,MR00082,buena,
+18,MR00077,buena,
+18,MR00081,buena,Sin daños visibles
+19,MR00013,buena,
+19,MR00016,buena,
+20,MR00040,buena,
+20,MR00043,buena,
+21,MR00065,buena,
+21,MR00064,buena,Sin daños visibles
+21,MR00066,buena,Sin daños visibles
+22,MR00004,buena,Sin daños visibles
+23,MR00028,dañada,Falla en componente; requiere revisión
+23,MR00029,buena,Sin daños visibles
+24,MR00052,buena,Sin daños visibles
+24,MR00054,buena,Sin daños visibles
+25,MR00082,dañada,Falla en componente; requiere revisión
+26,MR00013,dañada,Falla en componente; requiere revisión
+26,MR00018,buena,Sin daños visibles
+27,MR00046,buena,
+27,MR00045,buena,
+28,MR00066,buena,
+29,MR00001,buena,Sin daños visibles
+30,MR00034,buena,Sin daños visibles
+30,MR00030,buena,Sin daños visibles
+31,MR00056,buena,Sin daños visibles
+31,MR00054,buena,
+32,MR00079,buena,Sin daños visibles
+32,MR00073,buena,
+33,MR00016,buena,
+34,MR00046,buena,
+35,MR00065,buena,Sin daños visibles
+35,MR00064,buena,Sin daños visibles
+36,MR00008,buena,
+37,MR00033,buena,Sin daños visibles
+37,MR00034,dañada,Falla en componente; requiere revisión
+38,MR00051,buena,
+39,MR00077,buena,Sin daños visibles
+39,MR00074,buena,
+40,MR00022,buena,
+40,MR00015,dañada,Falla en componente; requiere revisión
+41,MR00045,buena,
+42,MR00068,dañada,Falla en componente; requiere revisión
+43,MR00002,buena,
+44,MR00029,buena,
+45,MR00054,buena,
+45,MR00056,buena,Sin daños visibles
+45,MR00053,buena,Sin daños visibles
+46,MR00081,buena,Sin daños visibles
+47,MR00022,buena,
+47,MR00014,buena,
+48,MR00037,dañada,Falla en componente; requiere revisión
+48,MR00039,buena,Sin daños visibles
+49,MR00068,dañada,Falla en componente; requiere revisión
+50,MR00001,buena,
+50,MR00006,buena,
+51,MR00026,buena,
+51,MR00027,buena,
+51,MR00029,buena,
+52,MR00051,buena,Sin daños visibles
+52,MR00057,buena,Sin daños visibles
+52,MR00049,buena,
+53,MR00082,buena,Sin daños visibles
+54,MR00018,buena,Sin daños visibles
+54,MR00020,buena,
+54,MR00019,dañada,Falla en componente; requiere revisión
+55,MR00045,buena,
+56,MR00061,dañada,Falla en componente; requiere revisión
+56,MR00067,buena,
+56,MR00069,buena,
+57,MR00010,buena,
+57,MR00008,buena,Sin daños visibles
+57,MR00004,buena,Sin daños visibles
+58,MR00031,buena,Sin daños visibles
+59,MR00049,dañada,Falla en componente; requiere revisión
+59,MR00050,buena,
+60,MR00076,buena,Sin daños visibles
+60,MR00082,buena,
+61,MR00022,buena,
+61,MR00021,buena,
+61,MR00020,buena,Sin daños visibles
+62,MR00044,buena,Sin daños visibles
+62,MR00043,buena,Sin daños visibles
+63,MR00062,buena,
+63,MR00063,buena,Sin daños visibles
+64,MR00008,buena,
+65,MR00032,buena,
+66,MR00052,buena,
+66,MR00056,buena,Sin daños visibles
+67,MR00082,buena,
+68,MR00020,dañada,Falla en componente; requiere revisión
+68,MR00019,buena,
+69,MR00045,buena,
+69,MR00046,buena,
+69,MR00041,buena,Sin daños visibles
+70,MR00063,buena,Sin daños visibles
+70,MR00065,buena,Sin daños visibles
+71,MR00009,buena,
+72,MR00028,buena,
+73,MR00055,buena,Sin daños visibles
+74,MR00080,buena,Sin daños visibles
+75,MR00018,buena,
+76,MR00046,buena,Sin daños visibles
+76,MR00040,buena,
+76,MR00045,buena,
+77,MR00061,buena,
+78,MR00009,buena,Sin daños visibles
+78,MR00007,dañada,Falla en componente; requiere revisión
+79,MR00031,buena,Sin daños visibles
+79,MR00028,buena,
+79,MR00032,buena,
+80,MR00057,buena,
+81,MR00079,buena,
+81,MR00076,buena,
+82,MR00014,buena,
+82,MR00021,buena,Sin daños visibles
+83,MR00044,buena,
+84,MR00070,buena,
+85,MR00006,buena,Sin daños visibles
+85,MR00005,buena,
+85,MR00010,buena,
+86,MR00032,buena,Sin daños visibles
+87,MR00056,buena,Sin daños visibles
+88,MR00076,dañada,Falla en componente; requiere revisión
+89,MR00015,buena,
+89,MR00021,buena,Sin daños visibles
+90,MR00042,buena,Sin daños visibles
+91,MR00069,buena,
+91,MR00070,buena,Sin daños visibles
+91,MR00062,buena,
+92,MR00002,buena,
+92,MR00003,buena,
+93,MR00028,buena,
+93,MR00034,buena,Sin daños visibles
+94,MR00049,buena,Sin daños visibles
+94,MR00053,buena,
+94,MR00052,dañada,Falla en componente; requiere revisión
+95,MR00077,buena,Sin daños visibles
+95,MR00075,buena,Sin daños visibles
+96,MR00013,buena,Sin daños visibles
+97,MR00039,buena,
+97,MR00042,buena,
+98,MR00069,buena,Sin daños visibles
+98,MR00070,buena,Sin daños visibles
+99,MR00001,dañada,Falla en componente; requiere revisión
+99,MR00006,buena,
+100,MR00026,buena,Sin daños visibles
+100,MR00029,buena,
+101,MR00054,buena,
+102,MR00077,dañada,Falla en componente; requiere revisión
+103,MR00019,buena,
+103,MR00013,buena,Sin daños visibles
+104,MR00037,buena,Sin daños visibles
+104,MR00038,buena,Sin daños visibles
+105,MR00065,buena,
+106,MR00008,dañada,Falla en componente; requiere revisión
+107,MR00033,buena,Sin daños visibles
+107,MR00032,buena,
+107,MR00025,buena,Sin daños visibles
+108,MR00051,buena,Sin daños visibles
+109,MR00079,buena,Sin daños visibles
+109,MR00076,buena,
+109,MR00082,buena,
+110,MR00021,buena,
+110,MR00019,buena,
+110,MR00022,buena,
+111,MR00039,buena,
+111,MR00045,dañada,Falla en componente; requiere revisión
+111,MR00040,dañada,Falla en componente; requiere revisión
+112,MR00064,buena,
+113,MR00009,dañada,Falla en componente; requiere revisión
+114,MR00033,buena,
+114,MR00025,buena,
+114,MR00030,buena,
+115,MR00056,buena,Sin daños visibles
+116,MR00078,buena,Sin daños visibles
+117,MR00022,buena,Sin daños visibles
+117,MR00021,buena,
+118,MR00040,buena,
+118,MR00041,buena,Sin daños visibles
+119,MR00061,buena,
+120,MR00006,buena,
+121,MR00027,buena,Sin daños visibles
+121,MR00032,buena,
+122,MR00052,buena,
+123,MR00075,buena,Sin daños visibles
+124,MR00020,buena,
+124,MR00018,dañada,Falla en componente; requiere revisión
+124,MR00019,buena,Sin daños visibles
+125,MR00043,buena,Sin daños visibles
+126,MR00070,buena,Sin daños visibles
+126,MR00069,dañada,Falla en componente; requiere revisión
+127,MR00001,buena,
+127,MR00002,buena,
+128,MR00034,buena,Sin daños visibles
+128,MR00025,buena,
+129,MR00054,dañada,Falla en componente; requiere revisión
+130,MR00082,buena,
+130,MR00075,buena,
+130,MR00080,buena,
+131,MR00013,buena,Sin daños visibles
+131,MR00016,buena,
+131,MR00021,buena,
+132,MR00046,buena,
+132,MR00045,buena,Sin daños visibles
+133,MR00061,buena,Sin daños visibles
+133,MR00069,dañada,Falla en componente; requiere revisión
+134,MR00001,buena,
+135,MR00029,buena,Sin daños visibles
+135,MR00028,buena,Sin daños visibles
+135,MR00030,buena,
+136,MR00054,buena,Sin daños visibles
+136,MR00055,buena,
+137,MR00077,buena,
+137,MR00082,dañada,Falla en componente; requiere revisión
+138,MR00014,buena,
+139,MR00044,buena,Sin daños visibles
+140,MR00064,buena,Sin daños visibles
+140,MR00065,buena,
+141,MR00008,buena,
+142,MR00029,buena,
+142,MR00034,buena,Sin daños visibles
+143,MR00053,buena,
+143,MR00052,buena,Sin daños visibles
+143,MR00055,dañada,Falla en componente; requiere revisión
+144,MR00074,buena,
+144,MR00081,buena,
+145,MR00020,buena,
+145,MR00015,buena,Sin daños visibles
+146,MR00039,dañada,Falla en componente; requiere revisión
+146,MR00042,buena,Sin daños visibles
+147,MR00067,buena,
+148,MR00008,buena,Sin daños visibles
+149,MR00034,buena,
+150,MR00050,buena,
+150,MR00058,buena,
+151,MR00073,buena,
+151,MR00078,buena,
+151,MR00081,buena,Sin daños visibles
+152,MR00021,buena,
+152,MR00015,buena,
+153,MR00039,buena,
+154,MR00061,buena,Sin daños visibles
+155,MR00003,buena,
+155,MR00004,buena,
+156,MR00033,buena,Sin daños visibles
+156,MR00028,dañada,Falla en componente; requiere revisión
+157,MR00052,buena,
+157,MR00058,dañada,Falla en componente; requiere revisión
+158,MR00080,buena,Sin daños visibles
+158,MR00079,buena,
+159,MR00022,buena,Sin daños visibles
+159,MR00013,dañada,Falla en componente; requiere revisión
+160,MR00044,buena,
+161,MR00070,buena,
+162,MR00008,buena,
+162,MR00003,buena,Sin daños visibles
+162,MR00006,buena,Sin daños visibles
+163,MR00031,buena,Sin daños visibles
+163,MR00026,dañada,Falla en componente; requiere revisión
+164,MR00051,buena,
+165,MR00080,buena,Sin daños visibles
+165,MR00078,buena,
+165,MR00082,dañada,Falla en componente; requiere revisión
+166,MR00022,buena,Sin daños visibles
+166,MR00017,buena,Sin daños visibles
+167,MR00043,dañada,Falla en componente; requiere revisión
+167,MR00038,buena,Sin daños visibles
+168,MR00064,buena,
+168,MR00063,buena,
+169,MR00009,buena,
+170,MR00034,buena,
+170,MR00030,buena,
+171,MR00057,buena,Sin daños visibles
+172,MR00080,buena,Sin daños visibles
+173,MR00012,buena,
+174,MR00023,buena,
+175,MR00048,buena,
+176,MR00059,buena,Sin daños visibles
+177,MR00084,buena,
+178,MR00001,dañada,Falla en componente; requiere revisión
+178,MR00002,buena,Sin daños visibles
+179,MR00038,dañada,Falla en componente; requiere revisión
+179,MR00039,buena,
+180,MR00073,dañada,Falla en componente; requiere revisión
+180,MR00074,buena,

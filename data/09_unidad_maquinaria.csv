@@ -1,0 +1,85 @@
+﻿codigo_unidad,numero_serie,fecha_adquisicion,estado_operativo,codigo_modelo,codigo_sucursal
+1,MR00001,2025-02-02,en mantenimiento,4,1
+2,MR00002,2024-03-03,alquilada,6,1
+3,MR00003,2025-04-04,alquilada,8,1
+4,MR00004,2024-05-05,alquilada,10,1
+5,MR00005,2025-06-06,disponible,12,1
+6,MR00006,2024-07-07,alquilada,14,1
+7,MR00007,2025-08-08,disponible,16,1
+8,MR00008,2024-09-09,disponible,2,1
+9,MR00009,2025-10-10,disponible,4,1
+10,MR00010,2024-11-11,disponible,6,1
+11,MR00011,2025-12-12,disponible,19,1
+12,MR00012,2024-01-13,disponible,17,1
+13,MR00013,2025-02-14,fuera de servicio,7,2
+14,MR00014,2024-03-15,en mantenimiento,9,2
+15,MR00015,2025-04-16,alquilada,11,2
+16,MR00016,2024-05-17,alquilada,13,2
+17,MR00017,2025-06-18,alquilada,15,2
+18,MR00018,2024-07-19,disponible,1,2
+19,MR00019,2025-08-20,alquilada,3,2
+20,MR00020,2024-09-01,disponible,5,2
+21,MR00021,2025-10-02,disponible,7,2
+22,MR00022,2024-11-03,disponible,9,2
+23,MR00023,2025-12-04,disponible,17,2
+24,MR00024,2024-01-05,disponible,18,2
+25,MR00025,2025-02-06,alquilada,10,3
+26,MR00026,2024-03-07,alquilada,12,3
+27,MR00027,2025-04-08,alquilada,14,3
+28,MR00028,2024-05-09,disponible,16,3
+29,MR00029,2025-06-10,alquilada,2,3
+30,MR00030,2024-07-11,disponible,4,3
+31,MR00031,2025-08-12,disponible,6,3
+32,MR00032,2024-09-13,disponible,8,3
+33,MR00033,2025-10-14,disponible,10,3
+34,MR00034,2024-11-15,disponible,12,3
+35,MR00035,2025-12-16,disponible,18,3
+36,MR00036,2024-01-17,disponible,19,3
+37,MR00037,2025-02-18,en mantenimiento,13,4
+38,MR00038,2024-03-19,en mantenimiento,15,4
+39,MR00039,2025-04-20,alquilada,1,4
+40,MR00040,2024-05-01,alquilada,3,4
+41,MR00041,2025-06-02,alquilada,5,4
+42,MR00042,2024-07-03,disponible,7,4
+43,MR00043,2025-08-04,alquilada,9,4
+44,MR00044,2024-09-05,disponible,11,4
+45,MR00045,2025-10-06,disponible,13,4
+46,MR00046,2024-11-07,disponible,15,4
+47,MR00047,2025-12-08,disponible,19,4
+48,MR00048,2024-01-09,disponible,17,4
+49,MR00049,2025-02-10,fuera de servicio,16,5
+50,MR00050,2024-03-11,alquilada,2,5
+51,MR00051,2025-04-12,alquilada,4,5
+52,MR00052,2024-05-13,alquilada,6,5
+53,MR00053,2025-06-14,disponible,8,5
+54,MR00054,2024-07-15,alquilada,10,5
+55,MR00055,2025-08-16,disponible,12,5
+56,MR00056,2024-09-17,disponible,14,5
+57,MR00057,2025-10-18,disponible,16,5
+58,MR00058,2024-11-19,disponible,2,5
+59,MR00059,2025-12-20,disponible,17,5
+60,MR00060,2024-01-01,disponible,18,5
+61,MR00061,2025-02-02,en mantenimiento,3,6
+62,MR00062,2024-03-03,alquilada,5,6
+63,MR00063,2025-04-04,alquilada,7,6
+64,MR00064,2024-05-05,alquilada,9,6
+65,MR00065,2025-06-06,disponible,11,6
+66,MR00066,2024-07-07,alquilada,13,6
+67,MR00067,2025-08-08,disponible,15,6
+68,MR00068,2024-09-09,disponible,1,6
+69,MR00069,2025-10-10,disponible,3,6
+70,MR00070,2024-11-11,disponible,5,6
+71,MR00071,2025-12-12,disponible,18,6
+72,MR00072,2024-01-13,disponible,19,6
+73,MR00073,2025-02-14,en mantenimiento,6,7
+74,MR00074,2024-03-15,alquilada,8,7
+75,MR00075,2025-04-16,alquilada,10,7
+76,MR00076,2024-05-17,alquilada,12,7
+77,MR00077,2025-06-18,disponible,14,7
+78,MR00078,2024-07-19,alquilada,16,7
+79,MR00079,2025-08-20,disponible,2,7
+80,MR00080,2024-09-01,disponible,4,7
+81,MR00081,2025-10-02,disponible,6,7
+82,MR00082,2024-11-03,disponible,8,7
+83,MR00083,2025-12-04,disponible,19,7
+84,MR00084,2024-01-05,disponible,17,7

@@ -1,0 +1,20 @@
+﻿codigo_modelo,nombre,descripcion,tarifa_diaria,codigo_categoria,codigo_marca
+1,320,Excavadora hidráulica,2400,1,1
+2,PC200,Excavadora de orugas,2200,1,2
+3,3CX,Retroexcavadora,1700,1,4
+4,BW120,Rodillo compactador,950,2,3
+5,BVP18,Placa vibratoria,250,2,3
+6,BS60,Apisonador,220,2,7
+7,GS1930,Plataforma de tijera,650,3,5
+8,S45,Plataforma articulada,1200,3,5
+9,EU70,Generador portátil,420,4,6
+10,G25,Generador diésel,680,4,7
+11,GX160,Generador compacto,190,4,6
+12,CT36,Allanadora,320,5,7
+13,Vibrador 45,Vibrador de concreto,130,5,7
+14,D6,Tractor de orugas,2900,6,1
+15,WA200,Cargador frontal,2100,6,2
+16,155,Minicargador,1250,6,4
+17,D25980,Martillo demoledor,190,7,8
+18,DWE560,Sierra circular,85,7,8
+19,DCD996,Taladro percutor,75,7,8

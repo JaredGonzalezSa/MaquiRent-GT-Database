@@ -1,0 +1,61 @@
+﻿codigo_cliente,tipo_cliente,tipo_documento,numero_documento,nombre,direccion,telefono,correo_electronico
+1,individual,DPI,9000000000001,Sofía García Hernández,"Zona 2, sector 2",56000001,cliente001@example.test
+2,individual,DPI,9000000000002,Diego Morales Castillo,"Zona 3, sector 3",56000002,cliente002@example.test
+3,empresa,NIT,90000003,"Constructora Pérez 3, S.A.","Zona 4, sector 4",56000003,cliente003@example.test
+4,individual,DPI,9000000000004,Pablo Hernández Méndez,"Zona 5, sector 5",56000004,
+5,individual,NIT,90000005,Gabriela Castillo Cruz,"Zona 6, sector 6",56000005,cliente005@example.test
+6,empresa,NIT,90000006,"Constructora Ramírez 6, S.A.","Zona 7, sector 7",56000006,cliente006@example.test
+7,individual,DPI,9000000000007,Elena Méndez Herrera,"Zona 8, sector 1",56000007,cliente007@example.test
+8,individual,DPI,9000000000008,Miguel Cruz Reyes,"Zona 9, sector 2",56000008,
+9,empresa,NIT,90000009,"Constructora Vásquez 9, S.A.","Zona 10, sector 3",56000009,cliente009@example.test
+10,individual,NIT,90000010,Fernando Herrera Ramos,"Zona 11, sector 4",56000010,cliente010@example.test
+11,individual,DPI,9000000000011,Paola Reyes Aguilar,"Zona 12, sector 5",56000011,cliente011@example.test
+12,empresa,NIT,90000012,"Constructora Chávez 12, S.A.","Zona 1, sector 6",56000012,
+13,individual,DPI,9000000000013,Isabel Ramos López,"Zona 2, sector 7",56000013,cliente013@example.test
+14,individual,DPI,9000000000014,Mario Aguilar García,"Zona 3, sector 1",56000014,cliente014@example.test
+15,empresa,NIT,90000015,"Constructora Molina 15, S.A.","Zona 4, sector 2",56000015,cliente015@example.test
+16,individual,DPI,9000000000016,Javier López Pérez,"Zona 5, sector 3",56000016,
+17,individual,DPI,9000000000017,Rosa García Hernández,"Zona 6, sector 4",56000017,cliente017@example.test
+18,empresa,NIT,90000018,"Constructora Morales 18, S.A.","Zona 7, sector 5",56000018,cliente018@example.test
+19,individual,DPI,9000000000019,Claudia Pérez Ramírez,"Zona 8, sector 6",56000019,cliente019@example.test
+20,individual,NIT,90000020,Sergio Hernández Méndez,"Zona 9, sector 7",56000020,
+21,empresa,NIT,90000021,"Constructora Castillo 21, S.A.","Zona 10, sector 1",56000021,cliente021@example.test
+22,individual,DPI,9000000000022,Raúl Ramírez Vásquez,"Zona 11, sector 2",56000022,cliente022@example.test
+23,individual,DPI,9000000000023,Patricia Méndez Herrera,"Zona 12, sector 3",56000023,cliente023@example.test
+24,empresa,NIT,90000024,"Constructora Cruz 24, S.A.","Zona 1, sector 4",56000024,
+25,individual,NIT,90000025,Mónica Vásquez Chávez,"Zona 2, sector 5",56000025,cliente025@example.test
+26,individual,DPI,9000000000026,Oscar Herrera Ramos,"Zona 3, sector 6",56000026,cliente026@example.test
+27,empresa,NIT,90000027,"Constructora Reyes 27, S.A.","Zona 4, sector 7",56000027,cliente027@example.test
+28,individual,DPI,9000000000028,Luis Chávez Molina,"Zona 5, sector 1",56000028,
+29,individual,DPI,9000000000029,María Ramos López,"Zona 6, sector 2",56000029,cliente029@example.test
+30,empresa,NIT,90000030,"Constructora Aguilar 30, S.A.","Zona 7, sector 3",56000030,cliente030@example.test
+31,individual,DPI,9000000000031,Andrea Molina Morales,"Zona 8, sector 4",56000031,cliente031@example.test
+32,individual,DPI,9000000000032,José López Pérez,"Zona 9, sector 5",56000032,
+33,empresa,NIT,90000033,"Constructora García 33, S.A.","Zona 10, sector 6",56000033,cliente033@example.test
+34,individual,DPI,9000000000034,Diego Morales Castillo,"Zona 11, sector 7",56000034,cliente034@example.test
+35,individual,NIT,90000035,Lucía Pérez Ramírez,"Zona 12, sector 1",56000035,cliente035@example.test
+36,empresa,NIT,90000036,"Constructora Hernández 36, S.A.","Zona 1, sector 2",56000036,
+37,individual,DPI,9000000000037,Gabriela Castillo Cruz,"Zona 2, sector 3",56000037,cliente037@example.test
+38,individual,DPI,9000000000038,Jorge Ramírez Vásquez,"Zona 3, sector 4",56000038,cliente038@example.test
+39,empresa,NIT,90000039,"Constructora Méndez 39, S.A.","Zona 4, sector 5",56000039,cliente039@example.test
+40,individual,NIT,90000040,Miguel Cruz Reyes,"Zona 5, sector 6",56000040,
+41,individual,DPI,9000000000041,Daniela Vásquez Chávez,"Zona 6, sector 7",56000041,cliente041@example.test
+42,empresa,NIT,90000042,"Constructora Herrera 42, S.A.","Zona 7, sector 1",56000042,cliente042@example.test
+43,individual,DPI,9000000000043,Paola Reyes Aguilar,"Zona 8, sector 2",56000043,cliente043@example.test
+44,individual,DPI,9000000000044,Ricardo Chávez Molina,"Zona 9, sector 3",56000044,
+45,empresa,NIT,90000045,"Constructora Ramos 45, S.A.","Zona 10, sector 4",56000045,cliente045@example.test
+46,individual,DPI,9000000000046,Mario Aguilar García,"Zona 11, sector 5",56000046,cliente046@example.test
+47,individual,DPI,9000000000047,Valeria Molina Morales,"Zona 12, sector 6",56000047,cliente047@example.test
+48,empresa,NIT,90000048,"Constructora López 48, S.A.","Zona 1, sector 7",56000048,
+49,individual,DPI,9000000000049,Rosa García Hernández,"Zona 2, sector 1",56000049,cliente049@example.test
+50,individual,NIT,90000050,Hugo Morales Castillo,"Zona 3, sector 2",56000050,cliente050@example.test
+51,empresa,NIT,90000051,"Constructora Pérez 51, S.A.","Zona 4, sector 3",56000051,cliente051@example.test
+52,individual,DPI,9000000000052,Sergio Hernández Méndez,"Zona 5, sector 4",56000052,
+53,individual,DPI,9000000000053,Diana Castillo Cruz,"Zona 6, sector 5",56000053,cliente053@example.test
+54,empresa,NIT,90000054,"Constructora Ramírez 54, S.A.","Zona 7, sector 6",56000054,cliente054@example.test
+55,individual,NIT,90000055,Patricia Méndez Herrera,"Zona 8, sector 7",56000055,cliente055@example.test
+56,individual,DPI,9000000000056,David Cruz Reyes,"Zona 9, sector 1",56000056,
+57,empresa,NIT,90000057,"Constructora Vásquez 57, S.A.","Zona 10, sector 2",56000057,cliente057@example.test
+58,individual,DPI,9000000000058,Oscar Herrera Ramos,"Zona 11, sector 3",56000058,cliente058@example.test
+59,individual,DPI,9000000000059,Ana Reyes Aguilar,"Zona 12, sector 4",56000059,cliente059@example.test
+60,empresa,NIT,90000060,"Constructora Chávez 60, S.A.","Zona 1, sector 5",56000060,
