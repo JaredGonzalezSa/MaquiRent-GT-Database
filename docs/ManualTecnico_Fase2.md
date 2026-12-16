@@ -51,12 +51,13 @@ Para garantizar reproducibilidad desde un esquema vacío y evitar mezclar los da
 ### Orden oficial de ejecución de scripts
 
 1. **`sql/01_ddl.sql`** — Crea las 17 tablas y sus restricciones declarativas en un esquema vacío.
-2. **`sql/02a_staging.sql`** — Crea las tablas auxiliares (`stg_*`) únicamente para los archivos CSV que requieren desdoblamiento de entidades, normalización de dominios o resolución de claves por `numero_serie`.
+2. **`sql/02a_staging.sql`** — Crea las tablas auxiliares (`stg_*`) para los archivos CSV que requieren desdoblamiento de entidades, normalización de dominios, resolución de claves por `numero_serie` o dependencia posterior a una tabla cargada desde staging.
 3. **Importación de archivos CSV (`data/`)** — Carga desde Oracle SQL Developer (`UTF8`, delimitador `,`, cabecera activada, `Coincidir por: Posición` debido a la marca BOM UTF-8 presente en los 15 archivos) hacia las tablas directas y hacia las tablas `stg_*`.
-4. **`sql/02_carga.sql`** — Ejecuta las transformaciones SQL y migra los registros desde las tablas `stg_*` hacia las tablas definitivas en orden estricto de dependencia referencial (ejecutable en una sola corrida).
-5. **`sql/03_validacion.sql`** — Ejecuta las 5 validaciones obligatorias (`V1` a `V5`).
-6. **`Consultas/01.sql` a `Consultas/12.sql`** — Ejecuta los 12 reportes solicitados con fecha de corte **30 de noviembre de 2026**.
-7. **`sql/04_vistas.sql`** — Crea las tres vistas solicitadas (`vw_disponibilidad_sucursal`, `vw_equipos_mayor_demanda`, `vw_saldos_pendientes`) y comprueba su equivalencia con los reportes 04, 05 y 10.
+4. **`sql/02b_diagnostico_staging.sql`** — Ejecuta consultas de integridad previa sobre las tablas `stg_*` (duplicados de claves, nulos en campos obligatorios, dominios válidos y referencias huérfanas) antes de insertar en el modelo definitivo.
+5. **`sql/02_carga.sql`** — Ejecuta las transformaciones SQL y migra los registros desde las tablas `stg_*` hacia las tablas definitivas en orden estricto de dependencia referencial (ejecutable en una sola corrida).
+6. **`sql/03_validacion.sql`** — Ejecuta las 5 validaciones obligatorias (`V1` a `V5`).
+7. **`Consultas/01.sql` a `Consultas/12.sql`** — Ejecuta los 12 reportes solicitados con fecha de corte **30 de noviembre de 2026**.
+8. **`sql/04_vistas.sql`** — Crea las tres vistas solicitadas (`vw_disponibilidad_sucursal`, `vw_equipos_mayor_demanda`, `vw_saldos_pendientes`) y comprueba su equivalencia con los reportes 04, 05 y 10.
 
 ---
 
@@ -72,4 +73,33 @@ Para garantizar reproducibilidad desde un esquema vacío y evitar mezclar los da
   * `04_empleado.csv` → `stg_empleado` (32 filas): el archivo incluye el cargo como texto repetido en cada empleado. Se extrajeron los 4 cargos distintos mediante `SELECT DISTINCT TRIM(cargo)` numerados secuencialmente (`'1'` a `'4'`) con `TO_CHAR(ROW_NUMBER() OVER (ORDER BY nombre_cargo))` hacia `CARGO` (**4 filas**), y luego se cargó `EMPLEADO` (**32 filas**) enlazando `cod_cargo` vía `JOIN CARGO` y convirtiendo `fecha_contratacion` con `TO_DATE(..., 'YYYY-MM-DD')`.
   * `05_cliente.csv` → `stg_cliente` (60 filas): el archivo incluye `tipo_documento` como texto y `tipo_cliente` en minúsculas (`individual`/`empresa`). Se pobló `TIPO_DOCUMENTO` (**2 filas**: `'1'` DPI, `'2'` NIT) y se migró `CLIENTE` (**60 filas**) aplicando `UPPER(TRIM(tipo_cliente))` para cumplir `CHK_CLIENTE_TIPO`, `LOWER(TRIM(correo_electronico))` (conservando como `NULL` los 15 clientes sin correo) y `JOIN TIPO_DOCUMENTO`.
 
-*(Las secciones 3.2 en adelante se completarán conforme se verifique cada módulo.)*
+### 3.2 Módulo 2 — Catálogo y Unidades de Maquinaria
+
+* **Carga directa por asistente (sin transformación):**
+  * `06_categoria.csv` → `CATEGORIA` (**7 filas**).
+  * `07_marca.csv` → `MARCA` (**8 filas**).
+  * `08_modelo.csv` → `MODELO` (**19 filas**).
+* **Carga mediante staging + transformación SQL:**
+  * `09_unidad_maquinaria.csv` → `stg_unidad_maquinaria` (84 filas): la columna `estado_operativo` viene en minúsculas y con espacios (`disponible`, `alquilada`, `en mantenimiento`, `fuera de servicio`). Tras comprobar en `02b_diagnostico_staging.sql` ausencia de duplicados en `codigo_unidad`/`numero_serie` y de referencias huérfanas hacia `MODELO` y `SUCURSAL`, se migró hacia `UNIDAD_MAQUINARIA` (**84 filas**) aplicando `REPLACE(UPPER(TRIM(estado_operativo)), ' ', '_')` y `TO_DATE(TRIM(fecha_adquisicion), 'YYYY-MM-DD')`.
+
+### 3.3 Diagnóstico previo de integridad en staging (`sql/02b_diagnostico_staging.sql`)
+
+Antes de ejecutar cualquier `INSERT` hacia las tablas definitivas, se verifica la integridad de cada tabla `stg_*` mediante `sql/02b_diagnostico_staging.sql` (duplicados de claves primarias/únicas con `GROUP BY ... HAVING COUNT(*) > 1`, valores fuera de dominio `CHECK`, nulos en atributos obligatorios y referencias huérfanas con `NOT EXISTS`). Como ejemplo representativo sobre `stg_empleado`, `stg_cliente` y `stg_unidad_maquinaria`:
+
+```sql
+-- Duplicados de documento de negocio en stg_cliente (esperado: 0 filas)
+SELECT UPPER(TRIM(tipo_documento)) AS tipo_doc, TRIM(numero_documento) AS num_doc, COUNT(*) AS repeticiones
+FROM stg_cliente
+GROUP BY UPPER(TRIM(tipo_documento)), TRIM(numero_documento)
+HAVING COUNT(*) > 1;
+
+-- Referencias huérfanas en stg_unidad_maquinaria hacia MODELO o SUCURSAL (esperado: 0 filas)
+SELECT su.codigo_unidad, su.codigo_modelo, su.codigo_sucursal
+FROM stg_unidad_maquinaria su
+WHERE NOT EXISTS (SELECT 1 FROM MODELO m   WHERE m.cod_modelo   = TRIM(su.codigo_modelo))
+   OR NOT EXISTS (SELECT 1 FROM SUCURSAL s WHERE s.cod_sucursal = TRIM(su.codigo_sucursal));
+```
+
+Todas las consultas de integridad devolvieron **0 anomalías** antes de la migración.
+
+*(Las secciones 3.4 en adelante se completarán con los Módulos 3 y 4 y las validaciones V1–V5.)*

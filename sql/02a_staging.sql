@@ -39,3 +39,17 @@ CREATE TABLE stg_cliente (
     telefono           VARCHAR2(250 CHAR),
     correo_electronico VARCHAR2(250 CHAR)
 );
+
+-- -----------------------------------------------------------------------------
+-- MÓDULO 2: Tabla staging (09_unidad_maquinaria.csv)
+-- -----------------------------------------------------------------------------
+
+-- Recibe data/09_unidad_maquinaria.csv (84 filas) -> alimenta UNIDAD_MAQUINARIA (84)
+CREATE TABLE stg_unidad_maquinaria (
+    codigo_unidad     VARCHAR2(250 CHAR),
+    numero_serie      VARCHAR2(250 CHAR),
+    fecha_adquisicion VARCHAR2(250 CHAR),
+    estado_operativo  VARCHAR2(250 CHAR),
+    codigo_modelo     VARCHAR2(250 CHAR),
+    codigo_sucursal   VARCHAR2(250 CHAR)
+);

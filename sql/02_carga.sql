@@ -8,13 +8,18 @@
 --   2) Haber ejecutado sql/02a_staging.sql.
 --   3) Haber importado los CSV en SQL Developer (UTF8, delimitador ',',
 --      Cabecera activada, Coincidir por: Posición):
---        - Carga directa Módulo 1:
+--        - Carga directa (catálogos base):
 --            01_departamento.csv -> DEPARTAMENTO (8)
 --            02_municipio.csv    -> MUNICIPIO (13)
 --            03_sucursal.csv     -> SUCURSAL (8)
---        - Carga en staging Módulo 1:
---            04_empleado.csv     -> stg_empleado (32)
---            05_cliente.csv      -> stg_cliente (60)
+--            06_categoria.csv    -> CATEGORIA (7)
+--            07_marca.csv        -> MARCA (8)
+--            08_modelo.csv       -> MODELO (19)
+--        - Carga en staging:
+--            04_empleado.csv          -> stg_empleado (32)
+--            05_cliente.csv           -> stg_cliente (60)
+--            09_unidad_maquinaria.csv -> stg_unidad_maquinaria (84)
+--   4) Haber ejecutado sql/02b_diagnostico_staging.sql confirmando 0 anomalías.
 -- Motor: Oracle Database 26ai Free
 -- =============================================================================
 
@@ -72,5 +77,22 @@ SELECT TRIM(sc.codigo_cliente),
        td.id_tipo_documento
 FROM stg_cliente sc
 JOIN TIPO_DOCUMENTO td ON td.nombre = UPPER(TRIM(sc.tipo_documento));
+
+-- =============================================================================
+-- MÓDULO 2: UNIDAD_MAQUINARIA
+-- =============================================================================
+
+-- 2.1 Poblar UNIDAD_MAQUINARIA normalizando estado_operativo y fecha_adquisicion (84 filas)
+INSERT INTO UNIDAD_MAQUINARIA (
+    cod_unidad, num_serie, fecha_adquisicion,
+    estado_operativo, cod_modelo, cod_sucursal
+)
+SELECT TRIM(su.codigo_unidad),
+       TRIM(su.numero_serie),
+       TO_DATE(TRIM(su.fecha_adquisicion), 'YYYY-MM-DD'),
+       REPLACE(UPPER(TRIM(su.estado_operativo)), ' ', '_'),
+       TRIM(su.codigo_modelo),
+       TRIM(su.codigo_sucursal)
+FROM stg_unidad_maquinaria su;
 
 COMMIT;
