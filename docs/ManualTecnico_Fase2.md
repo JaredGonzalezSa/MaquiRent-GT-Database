@@ -10,9 +10,9 @@ Facultad de Ingeniería — Escuela de Ciencias y Sistemas
 
 | Carné | Integrante | Aportes en Fase 2 |
 | :---: | :--- | :--- |
-| 202500177 | Carlos Alfonzo Jared González Sagastume | Carga histórica mediante tablas `stg_*`, scripts `02_carga.sql` y `03_validacion.sql` (V1–V5), consultas 04, 05, 10, 11, vistas (`04_vistas.sql`) e integración final. |
-| 202503934 | Diego Enrique Flores Ruiz | Consultas 01, 02, 06 y 09, validación cruzada de reportes y evidencias de ejecución. |
-| 202506978 | Cesar Emmanuel Cipriano López | Consultas 03, 07, 08 y 12, validación cruzada de reportes y evidencias de ejecución. |
+| 202500177 | Carlos Alfonzo Jared González Sagastume | Auditoría de CSVs, carga histórica con tablas `stg_*`, scripts `02a_staging.sql`, `02b_diagnostico_staging.sql`, `02_carga.sql` y `03_validacion.sql` (V1–V5), consultas 10 y 11, vistas (`04_vistas.sql`) e integración final. |
+| 202503934 | Diego Enrique Flores Ruiz | Consultas 01, 02, 04, 06 y 09, validación cruzada de reportes y evidencias de ejecución. |
+| 202506978 | Cesar Emmanuel Cipriano López | Consultas 03, 05, 07, 08 y 12, validación cruzada de reportes y evidencias de ejecución. |
 
 ---
 
@@ -115,4 +115,44 @@ Los 6 archivos operacionales (`10_contrato.csv` a `15_mantenimiento.csv`) se car
 
 ![Figura 2. Diagnóstico SQL comprobando 0 discrepancias de sucursal entre contratos, empleados y unidades](imagenes/04_fase2/02_diagnostico_sucursal_contrato.png)
 
-*(La sección 4 se completará con la ejecución y evidencias de `03_validacion.sql`.)*
+> **Nota sobre tablas auxiliares:** Las 9 tablas `stg_*` se conservan en el esquema `MAQUIRENT_F2` como respaldo auditable de los datos crudos de origen; no tienen llaves foráneas hacia las 17 tablas definitivas y pueden eliminarse en cualquier momento sin afectar el modelo.
+
+---
+
+## 4. Validaciones Posteriores a la Carga (`sql/03_validacion.sql`)
+
+Una vez confirmada la carga de las 17 tablas mediante `COMMIT`, se ejecutaron las cinco validaciones obligatorias definidas en la rúbrica (`V1` a `V5`). Todas las comprobaciones finalizaron en estado **`OK`** con **`0` diferencias y `0` anomalías**.
+
+### 4.1 V1 — Conciliación de conteos por bloque con el origen
+
+Compara las filas cargadas en cada una de las 17 tablas definitivas contra el total de filas de los 15 archivos CSV de origen (incluyendo los dos catálogos derivados: `CARGO` con 4 filas y `TIPO_DOCUMENTO` con 2 filas).
+
+![Figura 3. Resultado de la validación V1 — Conciliación de conteos en las 17 tablas](imagenes/04_fase2/03_validacion_V1.png)
+
+### 4.2 V2 — Ausencia de duplicados en identificadores de negocio
+
+Verifica mediante `GROUP BY ... HAVING COUNT(*) > 1` que no existan valores repetidos en los 12 identificadores únicos de negocio (`nombre` en catálogos, `correo` de empleado, `(id_tipo_documento, num_documento)` en cliente, `num_serie` en unidad, `num_contrato` en devolución y claves compuestas de detalles).
+
+![Figura 4. Resultado de la validación V2 — Ausencia de duplicados en identificadores de negocio](imagenes/04_fase2/04_validacion_V2.png)
+
+### 4.3 V3 — Ausencia de referencias huérfanas
+
+Evalúa mediante `NOT EXISTS` las 21 relaciones referenciales del esquema (20 claves foráneas obligatorias y la referencia opcional `MANTENIMIENTO.cod_devolucion` cuando no es nula), confirmando `0` registros huérfanos.
+
+![Figura 5. Resultado de la validación V3 — Ausencia de referencias huérfanas en todas las FKs](imagenes/04_fase2/05_validacion_V3.png)
+
+### 4.4 V4 — Coherencia de estados, alquileres activos y mantenimientos en proceso
+
+Comprueba 10 reglas de coherencia operativa: correspondencia bidireccional entre contratos `ACTIVO` y unidades `ALQUILADA` (28 unidades), ausencia de solapamientos de una misma unidad en múltiples contratos activos o mantenimientos `EN_PROCESO`, correspondencia entre mantenimientos `EN_PROCESO` y unidades `EN_MANTENIMIENTO` (6 unidades), correspondencia entre contratos `FINALIZADO` y devoluciones registradas (180), existencia de mantenimiento `CORRECTIVO` para las 42 unidades devueltas en condición `DANADA`, y estado `FUERA_DE_SERVICIO` para las 2 unidades con mantenimiento `COMPLETADO_SIN_EXITO`.
+
+![Figura 6. Resultado de la validación V4 — Coherencia de estados y operaciones activas](imagenes/04_fase2/06_validacion_V4.png)
+
+### 4.5 V5 — Pagos dentro del importe contratado y devoluciones completas
+
+Utiliza expresiones de tabla comunes (`WITH`) separadas para el importe contratado y el total pagado (evitando multiplicación de filas al cruzar `DETALLE_CONTRATO` y `PAGO`) con la regla de días contratados `GREATEST(1, TRUNC(fecha_prevista_devolucion) - TRUNC(fecha_inicio))`. Confirma `0` contratos sobrepagados, `0` pagos sobre contratos `ANULADO`, `0` contratos no anulados sin detalle, y `0` unidades faltantes o sobrantes entre `DETALLE_CONTRATO` y `DETALLE_DEVOLUCION`.
+
+![Figura 7. Resultado de la validación V5 — Pagos dentro del importe contratado y devoluciones completas](imagenes/04_fase2/07_validacion_V5.png)
+
+---
+
+*(Las secciones 5 y 6 se completarán con las 12 consultas SQL y las 3 vistas solicitadas.)*
