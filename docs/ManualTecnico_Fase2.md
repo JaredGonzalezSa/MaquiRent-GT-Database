@@ -185,4 +185,92 @@ Utiliza expresiones de tabla comunes (`WITH`) separadas para el importe contrata
 
 ---
 
-*(Las secciones 5 y 6 se completarán con las 12 consultas SQL y las 3 vistas solicitadas.)*
+## 5. Consultas SQL — Reportes de Gerencia (`Consultas/01.sql` a `12.sql`)
+
+Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` tomando como fecha de corte el **30 de noviembre de 2026** (`DATE '2026-11-30'`) y aplicando la regla de días contratados `GREATEST(1, TRUNC(fecha_prevista_devolucion) - TRUNC(fecha_inicio))`.
+
+> **Guía de formato para completar esta sección (Diego y César):** seguir exactamente el mismo formato usado en las secciones **5.10** y **5.11** (enunciado literal + explicación técnica breve de tablas/JOINs/filtros + resumen de resultado + captura en `imagenes/04_fase2/consultas/`).
+
+### 5.1 Consulta 01 — Directorio de maquinaria (`Consultas/01.sql`) — *Responsable: Diego*
+
+> **Requerimiento:** Listar las unidades disponibles con código, número de serie, modelo, marca, categoría, sucursal y tarifa diaria vigente. Ordenar por sucursal, categoría y código de unidad.
+
+*(Pendiente redacción técnica de Diego — captura disponible en `imagenes/04_fase2/consultas/C01.png`.)*
+
+### 5.2 Consulta 02 — Alquileres activos y vencidos (`Consultas/02.sql`) — *Responsable: Diego*
+
+> **Requerimiento:** Mostrar número de contrato, cliente, fecha prevista de devolución, días de retraso y condición (vencido o dentro del plazo). Considerar únicamente contratos activos, los días de retraso serán cero si aún no vencen.
+
+*(Pendiente redacción técnica de Diego — captura disponible en `imagenes/04_fase2/consultas/C02.png`.)*
+
+### 5.3 Consulta 03 — Duración de alquileres (`Consultas/03.sql`) — *Responsable: César*
+
+> **Requerimiento:** Mostrar número de contrato, fechas contratadas, días contratados y clasificación: corto (1 a 3 días), medio (4 a 7) o largo (8 o más). Excluir anulados.
+
+*(Pendiente redacción técnica de César — captura disponible en `imagenes/04_fase2/consultas/C03.png`.)*
+
+### 5.4 Consulta 04 — Disponibilidad por sucursal (`Consultas/04.sql`) — *Responsable: Diego*
+
+> **Requerimiento:** Mostrar código y nombre de cada sucursal, cantidad total de unidades y cantidades disponibles, alquiladas, en mantenimiento y fuera de servicio. Incluir sucursales sin unidades.
+
+*(Pendiente redacción técnica de Diego — captura disponible en `imagenes/04_fase2/consultas/C04.png`.)*
+
+### 5.5 Consulta 05 — Demanda de maquinaria (`Consultas/05.sql`) — *Responsable: César*
+
+> **Requerimiento:** Mostrar código y nombre del modelo, categoría, marca, cantidad de contratos distintos, cantidad total de asignaciones de unidades a contratos y días contratados acumulados por asignación. Excluir contratos anulados, incluir modelos con demanda. Ordenar por cantidad de asignaciones de mayor a menor.
+
+*(Pendiente redacción técnica de César — captura disponible en `imagenes/04_fase2/consultas/C05.png`.)*
+
+### 5.6 Consulta 06 — Ingresos mensuales (`Consultas/06.sql`) — *Responsable: Diego*
+
+> **Requerimiento:** Mostrar sucursal, año, mes, cantidad de pagos y total recibido en quetzales, según la fecha del pago. Excluir contratos anulados. Ordenar por sucursal, año y mes.
+
+*(Pendiente redacción técnica de Diego — capturas disponibles en `imagenes/04_fase2/consultas/C06_1.png` y `C06_2.png`.)*
+
+### 5.7 Consulta 07 — Desempeño de empleados (`Consultas/07.sql`) — *Responsable: César*
+
+> **Requerimiento:** Mostrar código, nombre, cargo, sucursal, cantidad de contratos atendidos y monto contratado total, excluyendo anulados. Incluir empleados sin contratos, con totales en cero.
+
+*(Pendiente redacción técnica de César — captura disponible en `imagenes/04_fase2/consultas/C07.png`.)*
+
+### 5.8 Consulta 08 — Costos de mantenimiento (`Consultas/08.sql`) — *Responsable: César*
+
+> **Requerimiento:** Mostrar categoría, cantidad de intervenciones completadas y costo total de estas, independientemente del resultado de la intervención. Incluir categorías sin intervenciones completadas, con cantidad y costo en cero.
+
+*(Pendiente redacción técnica de César — captura disponible en `imagenes/04_fase2/consultas/C08.png`.)*
+
+### 5.9 Consulta 09 — Historial por cliente (`Consultas/09.sql`) — *Responsable: Diego*
+
+> **Requerimiento:** Mostrar cliente, número de contrato, sucursal, fechas de inicio, devolución prevista y real, estado e importe contratado. Excluir anulados, conservar los contratos sin devolución registrada.
+
+*(Pendiente redacción técnica de Diego — capturas disponibles en `imagenes/04_fase2/consultas/C09_1.png` a `C09_4.png`.)*
+
+### 5.10 Consulta 10 — Saldos pendientes (`Consultas/10.sql`) — *Responsable: Jared*
+
+> **Requerimiento:** Mostrar número de contrato, cliente, estado, importe contratado, total abonado y saldo pendiente. Incluir contratos sin pagos, excluir anulados y mostrar únicamente saldos mayores que cero.
+
+* **Solución técnica:** Se utilizan dos expresiones de tabla comunes (`WITH`) independientes: `importe_contrato` calcula el importe histórico de cada contrato no anulado (`GREATEST(1, TRUNC(fecha_prevista_devolucion) - TRUNC(fecha_inicio)) * SUM(tarifa_aplicada)`) y `pagos_contrato` suma `PAGO.monto` por contrato. Separar ambas agregaciones evita la multiplicación cartesiana entre detalles de contrato y pagos. Posteriormente se enlaza `CLIENTE` con `JOIN`, `pagos_contrato` con `LEFT JOIN` y `NVL(pc.total_abonado, 0)` para conservar contratos sin abonos, filtrando `saldo_pendiente > 0` y ordenando de mayor a menor saldo (`ORDER BY saldo_pendiente DESC, TO_NUMBER(ic.num_contrato) ASC`).
+* **Resultado verificado:** **85 contratos** con saldo pendiente mayor a cero (40 contratos sin pagos registrados y 45 con abonos parciales). Encabezan los contratos `39` (Q36,900.00), `150` (Q35,200.00) y `97` (Q28,975.00).
+
+![Figura 17. Resultado de la Consulta 10 — Saldos pendientes](imagenes/04_fase2/consultas/C10.png)
+
+### 5.11 Consulta 11 — Demanda superior al promedio (`Consultas/11.sql`) — *Responsable: Jared*
+
+> **Requerimiento:** Mostrar código y nombre del modelo, categoría, cantidad de asignaciones a contratos no anulados y promedio de asignaciones por modelo de su categoría. Incluir en el cálculo del promedio los modelos sin alquileres, mostrar solo los que superen dicho promedio.
+
+* **Solución técnica:** El CTE `asignaciones_modelo` parte de `MODELO` unido con `CATEGORIA` y aplica `LEFT JOIN` hacia `UNIDAD_MAQUINARIA` y hacia una subconsulta de `DETALLE_CONTRATO` filtrado por `CONTRATO.estado <> 'ANULADO'`. Esto garantiza que los modelos sin alquileres (como `DWE560` y `DCD996` en *Herramientas*) aparezcan con `0` asignaciones y entren correctamente en el cálculo del promedio de su categoría (`1.67` en *Herramientas*). En la consulta principal se emplea una **subconsulta correlacionada** tanto en el `SELECT` (para mostrar el promedio redondeado a 2 decimales de la categoría correspondiente) como en el `WHERE` (`am.asignaciones > (SELECT AVG(...) ...)`), ordenando por categoría, asignaciones descendentes y `TO_NUMBER(am.cod_modelo)`.
+* **Resultado verificado:** **11 modelos** que superan el promedio de su respectiva categoría a lo largo de las 7 categorías (entre ellos `PC200` y `3CX` en *Excavación*, `S45` en *Elevación* y `D25980` en *Herramientas*).
+
+![Figura 18. Resultado de la Consulta 11 — Modelos con demanda superior al promedio de su categoría](imagenes/04_fase2/consultas/C11.png)
+
+### 5.12 Consulta 12 — Registros sin actividad (`Consultas/12.sql`) — *Responsable: César*
+
+> **Requerimiento:** Obtener mediante operaciones de conjuntos los clientes sin contratos no anulados y las unidades nunca asignadas a un contrato no anulado. Presentar un solo resultado con tipo de registro, código y nombre (cliente o modelo de la unidad).
+
+*(Pendiente redacción técnica de César — captura disponible en `imagenes/04_fase2/consultas/C12.png`.)*
+
+---
+
+## 6. Vistas Reutilizables (`sql/04_vistas.sql`)
+
+*(Se completará tras ejecutar y capturar `vw_disponibilidad_sucursal`, `vw_equipos_mayor_demanda` y `vw_saldos_pendientes`.)*
