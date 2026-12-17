@@ -25,7 +25,7 @@ Facultad de Ingeniería — Escuela de Ciencias y Sistemas
 Proyecto integrador para **MaquiRent GT** en **Oracle Database 26ai Free**, desarrollado en fases progresivas:
 
 - **Fase 1 (Completada):** Diseño conceptual, lógico y relacional normalizado hasta Tercera Forma Normal (3FN) con **17 tablas** y 63 restricciones declarativas (`PK`, `UNIQUE`, `CHECK`, `FK`), implementado mediante `sql/01_ddl.sql` y validado con pruebas positivas (`P1–P5`) y negativas (`N1–N5`).
-- **Fase 2 (En curso — Etapa 1 completada):** Carga reproducible de los **15 archivos CSV históricos** en un esquema limpio (`MAQUIRENT_F2`) utilizando tablas auxiliares de preparación (`stg_*`), diagnóstico de integridad previa en SQL, validación integral (`V1–V5`), desarrollo de **12 consultas de reporte** (con fecha de corte **30 de noviembre de 2026**) y **3 vistas reutilizables** para la Fase 3.
+- **Fase 2 (Completada):** Carga reproducible de los **15 archivos CSV históricos** en un esquema limpio (`MAQUIRENT_F2`) utilizando tablas auxiliares de preparación (`stg_*`), diagnóstico de integridad previa en SQL, validación integral (`V1–V5`), desarrollo de **12 consultas de reporte** (con fecha de corte **30 de noviembre de 2026**) y **3 vistas reutilizables** para la Fase 3.
 
 ### Módulos del Modelo (17 tablas)
 
@@ -57,7 +57,7 @@ Proyecto integrador para **MaquiRent GT** en **Oracle Database 26ai Free**, desa
 │   └── 01.sql ... 12.sql                # Doce reportes gerenciales con fecha de corte 2026-11-30
 ├── docs/
 │   ├── ManualTecnico.md / .pdf          # Manual técnico de Fase 1
-│   ├── ManualTecnico_Fase2.md           # Manual técnico de Fase 2 (en progreso)
+│   ├── ManualTecnico_Fase2.md / .pdf    # Manual técnico completo de Fase 2
 │   ├── Diccionario.md / .pdf            # Diccionario de datos y dominios Oracle
 │   └── imagenes/                        # Diagramas SVG y capturas de evidencia (Fase 1 y Fase 2)
 ├── 0774_MaquiRent_GT_Fase1.pdf

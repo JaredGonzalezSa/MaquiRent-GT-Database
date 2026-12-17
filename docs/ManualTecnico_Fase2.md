@@ -189,14 +189,12 @@ Utiliza expresiones de tabla comunes (`WITH`) separadas para el importe contrata
 
 Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` tomando como fecha de corte el **30 de noviembre de 2026** (`DATE '2026-11-30'`) y aplicando la regla de días contratados `GREATEST(1, TRUNC(fecha_prevista_devolucion) - TRUNC(fecha_inicio))`.
 
-> **Guía de formato para completar esta sección (Diego y César):** seguir exactamente el mismo formato usado en las secciones **5.10** y **5.11** (enunciado literal + explicación técnica breve de tablas/JOINs/filtros + resumen de resultado + captura en `imagenes/04_fase2/consultas/`).
-
 ### 5.1 Consulta 01 — Directorio de maquinaria (`Consultas/01.sql`) — *Responsable: Diego*
 
 > **Requerimiento:** Listar las unidades disponibles con código, número de serie, modelo, marca, categoría, sucursal y tarifa diaria vigente. Ordenar por sucursal, categoría y código de unidad.
 
-- **Solucion tecnica:** Se parte de `UNIDAD_MAQUINARIA` y se utiliza `JOIN` con `MODELO`, `MARCA`, `CATEGORIA` y `SUCURSAL` para obtener los datos de cada unidad y su ubicacion La tarifa diaria vigente se toma de `MODELO.tarifa_diaria` Se filtra por `estado_operativo = 'DISPONIBLE'` y se ordena por nombre de sucursal, categoria y codigo de unidad
-- **Resultado verificado:** **48 unidades disponibles** con sus datos de modelo, marca, categoria, sucursal y tarifa diaria vigente
+* **Solución técnica:** Se parte de `UNIDAD_MAQUINARIA` y se utiliza `JOIN` con `MODELO`, `MARCA`, `CATEGORIA` y `SUCURSAL` para obtener los datos de cada unidad y su ubicación. La tarifa diaria vigente se toma de `MODELO.tarifa_diaria`. Se filtra por `estado_operativo = 'DISPONIBLE'` y se ordena por nombre de sucursal, categoría y código de unidad.
+* **Resultado verificado:** **48 unidades disponibles** con sus datos de modelo, marca, categoría, sucursal y tarifa diaria vigente.
 
 ![Figura 8. Resultado de la Consulta 01 — Directorio de maquinaria](imagenes/04_fase2/consultas/C01.png)
 
@@ -204,8 +202,8 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 > **Requerimiento:** Mostrar número de contrato, cliente, fecha prevista de devolución, días de retraso y condición (vencido o dentro del plazo). Considerar únicamente contratos activos, los días de retraso serán cero si aún no vencen.
 
-- **Solucion tecnica:** Se relacionan `CONTRATO` y `CLIENTE` mediante `JOIN` y se consideran solamente los contratos con estado `ACTIVO` Los dias de retraso se calculan con `GREATEST(0, DATE '2026-11-30' - TRUNC(fecha_prevista_devolucion))` para evitar valores negativos Un `CASE` muestra `VENCIDO` cuando la fecha prevista es anterior al corte y `DENTRO DEL PLAZO` en los demas casos Se ordena por fecha prevista de devolucion y numero de contrato
-- **Resultado verificado:** **21 contratos activos**, de los cuales **7 estan vencidos** con 2 dias de retraso y **14 estan dentro del plazo** con cero dias de retraso
+* **Solución técnica:** Se relacionan `CONTRATO` y `CLIENTE` mediante `JOIN` y se consideran solamente los contratos con estado `ACTIVO`. Los días de retraso se calculan con `GREATEST(0, DATE '2026-11-30' - TRUNC(fecha_prevista_devolucion))` para evitar valores negativos. Un `CASE` muestra `VENCIDO` cuando la fecha prevista es anterior al corte y `DENTRO DEL PLAZO` en los demás casos. Se ordena por fecha prevista de devolución y número de contrato.
+* **Resultado verificado:** **21 contratos activos**, de los cuales **7 están vencidos** con 2 días de retraso y **14 están dentro del plazo** con cero días de retraso.
 
 ![Figura 9. Resultado de la Consulta 02 — Alquileres activos y vencidos](imagenes/04_fase2/consultas/C02.png)
 
@@ -222,8 +220,8 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 > **Requerimiento:** Mostrar código y nombre de cada sucursal, cantidad total de unidades y cantidades disponibles, alquiladas, en mantenimiento y fuera de servicio. Incluir sucursales sin unidades.
 
-- **Solucion tecnica:** Se parte de `SUCURSAL` y se aplica `LEFT JOIN` con `UNIDAD_MAQUINARIA` para incluir las sucursales que no tienen unidades `COUNT(unidad.cod_unidad)` obtiene el total y `SUM` con `CASE` cuenta las unidades de cada estado Se agrupa por codigo y nombre de sucursal y se ordena por nombre y codigo
-- **Resultado verificado:** **8 sucursales** con **84 unidades** en total distribuidas en **48 disponibles**, **28 alquiladas**, **6 en mantenimiento** y **2 fuera de servicio** La sucursal `MaquiRent Flores` aparece con todos sus conteos en cero
+* **Solución técnica:** Se parte de `SUCURSAL` y se aplica `LEFT JOIN` con `UNIDAD_MAQUINARIA` para incluir las sucursales que no tienen unidades. `COUNT(unidad.cod_unidad)` obtiene el total y `SUM` con `CASE` cuenta las unidades de cada estado. Se agrupa por código y nombre de sucursal y se ordena por nombre y código.
+* **Resultado verificado:** **8 sucursales** con **84 unidades** en total, distribuidas en **48 disponibles**, **28 alquiladas**, **6 en mantenimiento** y **2 fuera de servicio**. La sucursal `MaquiRent Flores` aparece con todos sus conteos en cero.
 
 ![Figura 11. Resultado de la Consulta 04 — Disponibilidad por sucursal](imagenes/04_fase2/consultas/C04.png)
 
@@ -240,8 +238,8 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 > **Requerimiento:** Mostrar sucursal, año, mes, cantidad de pagos y total recibido en quetzales, según la fecha del pago. Excluir contratos anulados. Ordenar por sucursal, año y mes.
 
-- **Solucion tecnica:** Se relaciona `PAGO` con `CONTRATO`, `EMPLEADO` y `SUCURSAL` mediante `JOIN` para identificar la sucursal que atendio cada contrato Se excluyen los contratos `ANULADO` y se consideran los pagos con fecha anterior a `DATE '2026-12-01'` para incluir todo el dia de corte `EXTRACT` obtiene el anio y mes de la fecha de pago mientras `COUNT(*)` cuenta los pagos y `SUM(pago.monto)` calcula el ingreso Se agrupa por sucursal, anio y mes y se ordena por nombre de sucursal, anio y mes
-- **Resultado verificado:** **76 registros mensuales por sucursal** que agrupan **192 pagos** entre enero y noviembre de 2026 con un total recibido de **Q1,168,167**
+* **Solución técnica:** Se relaciona `PAGO` con `CONTRATO`, `EMPLEADO` y `SUCURSAL` mediante `JOIN` para identificar la sucursal que atendió cada contrato. Se excluyen los contratos `ANULADO` y se consideran los pagos con fecha anterior a `DATE '2026-12-01'` para incluir todo el día de corte. `EXTRACT` obtiene el año y mes de la fecha de pago, mientras `COUNT(*)` cuenta los pagos y `SUM(pago.monto)` calcula el ingreso. Se agrupa por sucursal, año y mes y se ordena por nombre de sucursal, año y mes.
+* **Resultado verificado:** **76 registros mensuales por sucursal** que agrupan **192 pagos** entre enero y noviembre de 2026, con un total recibido de **Q1,168,167.00**.
 
 ![Figura 13. Resultado de la Consulta 06 — Ingresos mensuales parte 1 de 2](imagenes/04_fase2/consultas/C06_1.png)
 
@@ -269,8 +267,8 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 > **Requerimiento:** Mostrar cliente, número de contrato, sucursal, fechas de inicio, devolución prevista y real, estado e importe contratado. Excluir anulados, conservar los contratos sin devolución registrada.
 
-- **Solucion tecnica:** Se relacionan `CONTRATO`, `CLIENTE`, `EMPLEADO` y `SUCURSAL` mediante `JOIN` Una subconsulta agrupa `DETALLE_CONTRATO` por contrato y calcula el importe con `GREATEST(1, TRUNC(fecha_prevista_devolucion) - TRUNC(fecha_inicio)) * SUM(tarifa_aplicada)` para usar las tarifas historicas y un minimo de un dia El `LEFT JOIN` con `DEVOLUCION` conserva los contratos sin devolucion registrada dejando su fecha real en `NULL` Se excluyen los contratos `ANULADO` y se ordena por nombre y codigo de cliente, fecha de inicio y numero de contrato
-- **Resultado verificado:** **201 contratos no anulados** correspondientes a **48 clientes** El historial incluye **180 contratos finalizados** y **21 activos sin devolucion registrada**
+* **Solución técnica:** Se relacionan `CONTRATO`, `CLIENTE`, `EMPLEADO` y `SUCURSAL` mediante `JOIN`. Una subconsulta agrupa `DETALLE_CONTRATO` por contrato y calcula el importe con `GREATEST(1, TRUNC(fecha_prevista_devolucion) - TRUNC(fecha_inicio)) * SUM(tarifa_aplicada)` para usar las tarifas históricas y un mínimo de un día. El `LEFT JOIN` con `DEVOLUCION` conserva los contratos sin devolución registrada, dejando su fecha real en `NULL`. Se excluyen los contratos `ANULADO` y se ordena por nombre y código de cliente, fecha de inicio y número de contrato.
+* **Resultado verificado:** **201 contratos no anulados** correspondientes a **48 clientes**. El historial incluye **180 contratos finalizados** y **21 activos sin devolución registrada**.
 
 ![Figura 17. Resultado de la Consulta 09 — Historial por cliente parte 1 de 4](imagenes/04_fase2/consultas/C09_1.png)
 
