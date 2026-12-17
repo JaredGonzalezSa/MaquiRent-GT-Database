@@ -213,7 +213,8 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 > **Requerimiento:** Mostrar número de contrato, fechas contratadas, días contratados y clasificación: corto (1 a 3 días), medio (4 a 7) o largo (8 o más). Excluir anulados.
 
-*(Pendiente redacción técnica de César)*
+* **Solución técnica:** Se utiliza el CTE `duracion_contratos` para calcular los días contratados a partir de `CONTRATO`, excluyendo los registros con estado `ANULADO`. La expresión `GREATEST(1, TRUNC(fecha_prevista_devolucion) - TRUNC(fecha_inicio))` elimina la componente horaria y garantiza un mínimo de un día. En la consulta principal se utiliza `CASE` para clasificar los alquileres en `CORTO` (1 a 3 días), `MEDIO` (4 a 7 días) y `LARGO` (8 días o más). Se ordena numéricamente por contrato mediante `TO_NUMBER(num_contrato)`.
+* **Resultado verificado:** **201 contratos no anulados** con sus fechas, duración contratada y clasificación correspondiente.
 
 ![Figura 10. Resultado de la Consulta 03 — Duración de alquileres](imagenes/04_fase2/consultas/C03.png)
 
@@ -230,7 +231,8 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 > **Requerimiento:** Mostrar código y nombre del modelo, categoría, marca, cantidad de contratos distintos, cantidad total de asignaciones de unidades a contratos y días contratados acumulados por asignación. Excluir contratos anulados, incluir modelos con demanda. Ordenar por cantidad de asignaciones de mayor a menor.
 
-*(Pendiente redacción técnica de César)*
+* **Solución técnica:** Se relacionan `CONTRATO`, `DETALLE_CONTRATO`, `UNIDAD_MAQUINARIA`, `MODELO`, `CATEGORIA` y `MARCA` mediante `INNER JOIN`, excluyendo los contratos `ANULADO`. Se agrupa por código y nombre del modelo, categoría y marca. `COUNT(DISTINCT c.num_contrato)` cuenta los contratos distintos, mientras que `COUNT(*)` contabiliza las asignaciones de unidades. `SUM` acumula los días contratados por cada asignación, aplicando la regla de mínimo un día. Se ordena por cantidad de asignaciones descendente y código de modelo ascendente.
+* **Resultado verificado:** **17 modelos con demanda**. Los modelos `PC200` y `S45` encabezan el reporte con **28 asignaciones** cada uno.
 
 ![Figura 12. Resultado de la Consulta 05 — Demanda de maquinaria](imagenes/04_fase2/consultas/C05.png)
 
@@ -249,7 +251,8 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 > **Requerimiento:** Mostrar código, nombre, cargo, sucursal, cantidad de contratos atendidos y monto contratado total, excluyendo anulados. Incluir empleados sin contratos, con totales en cero.
 
-*(Pendiente redacción técnica de César)*
+* **Solución técnica:** Se utilizan dos CTEs: `importe_contratos` relaciona `CONTRATO` con `DETALLE_CONTRATO`, excluye los anulados y calcula el importe de cada contrato multiplicando los días contratados por la suma de las tarifas históricas (`tarifa_aplicada`). `desempeno_empleados` agrupa estos importes por empleado y obtiene la cantidad de contratos mediante `COUNT(*)` y el monto total mediante `SUM`. La consulta principal relaciona `EMPLEADO` con `CARGO` y `SUCURSAL`, utilizando `LEFT JOIN` y `NVL` para conservar los empleados sin contratos con valores en cero. Se ordena por monto contratado descendente y código de empleado.
+* **Resultado verificado:** El reporte incluye empleados con contratos atendidos y empleados sin actividad, cuyos conteos e importes aparecen en cero. `Ana Pérez` encabeza el resultado con **26 contratos**.
 
 ![Figura 15. Resultado de la Consulta 07 — Desempeño de empleados](imagenes/04_fase2/consultas/C07.png)
 
@@ -257,7 +260,8 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 > **Requerimiento:** Mostrar categoría, cantidad de intervenciones completadas y costo total de estas, independientemente del resultado de la intervención. Incluir categorías sin intervenciones completadas, con cantidad y costo en cero.
 
-*(Pendiente redacción técnica de César)*
+* **Solución técnica:** El CTE `costos_mantenimiento` relaciona `MANTENIMIENTO`, `UNIDAD_MAQUINARIA` y `MODELO` mediante `INNER JOIN`. Se filtran los estados `COMPLETADO_EXITO` y `COMPLETADO_SIN_EXITO`, excluyendo las intervenciones en proceso. Se agrupa por categoría y se utiliza `COUNT(mt.cod_mantenimiento)` para contabilizar las intervenciones y `SUM(mt.costo)` para calcular su costo total. La consulta principal parte de `CATEGORIA` y aplica `LEFT JOIN` y `NVL` para incluir las categorías sin intervenciones completadas. Se ordena por costo descendente y nombre de categoría.
+* **Resultado verificado:** **7 categorías** con **53 intervenciones completadas**. Excavación presenta el mayor costo, con **Q22,275** en 16 intervenciones, mientras que Herramientas presenta cantidad y costo en cero.
 
 ![Figura 16. Resultado de la Consulta 08 — Costos de mantenimiento](imagenes/04_fase2/consultas/C08.png)
 
@@ -298,7 +302,8 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 > **Requerimiento:** Obtener mediante operaciones de conjuntos los clientes sin contratos no anulados y las unidades nunca asignadas a un contrato no anulado. Presentar un solo resultado con tipo de registro, código y nombre (cliente o modelo de la unidad).
 
-*(Pendiente redacción técnica de César)*
+* **Solución técnica:** Se utilizan los CTEs `clientes_sin_actividad` y `unidades_sin_actividad` con la operación de conjuntos `MINUS`. El primero resta del conjunto de clientes aquellos asociados a contratos no anulados; el segundo resta del conjunto de unidades aquellas registradas en `DETALLE_CONTRATO` y vinculadas a contratos no anulados. Posteriormente se recuperan los nombres de los clientes y los modelos de las unidades mediante `INNER JOIN`. Se combinan ambos resultados con `UNION ALL`, identificando cada registro como `CLIENTE` o `UNIDAD`, y se ordena por tipo y código.
+* **Resultado verificado:** **21 registros sin actividad**, correspondientes a **12 clientes** y **9 unidades de maquinaria**.
 
 ![Figura 23. Resultado de la Consulta 12 — Registros sin actividad](imagenes/04_fase2/consultas/C12.png)
 
