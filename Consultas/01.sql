@@ -1,5 +1,19 @@
+-- =============================================================================
+-- MaquiRent GT - Fase 2
 -- Consulta 01 Directorio de maquinaria
--- Mostrar las unidades disponibles con sus datos y tarifa vigente
+-- Enunciado
+--   Listar las unidades disponibles con codigo numero de serie modelo
+--   marca categoria sucursal y tarifa diaria vigente
+--   Ordenar por sucursal categoria y codigo de unidad
+--
+-- Explicacion
+--   Se parte de UNIDAD_MAQUINARIA y se relaciona con MODELO para obtener
+--   el nombre del modelo y su tarifa diaria vigente
+--   Desde MODELO se relacionan MARCA y CATEGORIA para completar los datos
+--   Tambien se relaciona SUCURSAL para mostrar donde se encuentra cada unidad
+--   Se muestran solamente las unidades con estado DISPONIBLE
+--   El resultado se ordena por sucursal categoria y codigo de unidad
+--
 
 SELECT
     unidad.cod_unidad AS codigo_unidad,

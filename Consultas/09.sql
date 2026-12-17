@@ -1,5 +1,18 @@
+-- =============================================================================
+-- MaquiRent GT - Fase 2
 -- Consulta 09 Historial por cliente
--- Mostrar contratos no anulados aunque no tengan devolucion registrada
+-- Enunciado
+--   Mostrar cliente numero de contrato sucursal fechas de inicio
+--   devolucion prevista y real estado e importe contratado
+--   Excluir anulados y conservar contratos sin devolucion registrada
+--
+-- Explicacion
+--   Se relacionan CONTRATO CLIENTE EMPLEADO y SUCURSAL para mostrar el historial
+--   Una subconsulta calcula el importe con los dias contratados
+--   y la suma de las tarifas historicas de las unidades
+--   GREATEST asegura que se cobre al menos un dia
+--   LEFT JOIN conserva los contratos que aun no tienen devolucion
+--   Se ordena por cliente fecha de inicio y numero de contrato
 
 SELECT
     cliente.nombre_razon_social AS cliente,

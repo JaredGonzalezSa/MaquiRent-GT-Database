@@ -1,5 +1,18 @@
+-- =============================================================================
+-- MaquiRent GT - Fase 2
 -- Consulta 02 Alquileres activos y vencidos
--- Revisar el retraso de los contratos activos al 30 de noviembre de 2026
+-- Enunciado
+--   Mostrar numero de contrato cliente fecha prevista de devolucion
+--   dias de retraso y condicion de los contratos activos
+--   Los dias de retraso deben ser cero si el contrato aun no vence
+--
+-- Explicacion
+--   Se relacionan CONTRATO y CLIENTE para mostrar los datos del alquiler
+--   Se calcula el retraso tomando como fecha de corte el 30 de noviembre de 2026
+--   GREATEST evita que los dias de retraso sean negativos
+--   CASE indica si el contrato esta vencido o dentro del plazo
+--   Se ordena por fecha prevista de devolucion y numero de contrato
+
 
 SELECT
     contrato.num_contrato AS numero_contrato,

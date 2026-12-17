@@ -1,5 +1,17 @@
+-- =============================================================================
+-- MaquiRent GT - Fase 2
 -- Consulta 06 Ingresos mensuales
--- Sumar los pagos por sucursal y mes excluyendo contratos anulados
+-- Enunciado
+--   Mostrar sucursal anio mes cantidad de pagos y total recibido en quetzales
+--   segun la fecha del pago excluyendo contratos anulados
+--   Ordenar por sucursal anio y mes
+--
+-- Explicacion
+--   Se relacionan PAGO CONTRATO EMPLEADO y SUCURSAL para ubicar cada ingreso
+--   Se incluyen los pagos hasta el 30 de noviembre de 2026
+--   EXTRACT obtiene el anio y el mes de cada pago
+--   COUNT cuenta los pagos y SUM calcula el total recibido
+--   Se agrupa por sucursal anio y mes y se ordena de la misma manera
 
 SELECT
     sucursal.nombre AS sucursal,

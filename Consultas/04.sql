@@ -1,5 +1,16 @@
+-- =============================================================================
+-- MaquiRent GT - Fase 2
 -- Consulta 04 Disponibilidad por sucursal
--- Contar las unidades de cada sucursal segun su estado
+-- Enunciado
+--   Mostrar codigo y nombre de cada sucursal junto con el total de unidades
+--   y las cantidades disponibles alquiladas en mantenimiento y fuera de servicio
+--   Incluir las sucursales que no tienen unidades
+--
+-- Explicacion
+--   Se relacionan SUCURSAL y UNIDAD_MAQUINARIA usando LEFT JOIN
+--   para conservar las sucursales sin unidades
+--   COUNT obtiene el total de unidades y SUM con CASE cuenta cada estado
+--   Se agrupa por sucursal y se ordena por nombre y codigo de sucursal
 
 SELECT
     sucursal.cod_sucursal AS codigo_sucursal,
