@@ -306,4 +306,34 @@ Todas las consultas se desarrollaron sobre el esquema histórico `MAQUIRENT_F2` 
 
 ## 6. Vistas Reutilizables (`sql/04_vistas.sql`)
 
-*(Se completará tras ejecutar y capturar `vw_disponibilidad_sucursal`, `vw_equipos_mayor_demanda` y `vw_saldos_pendientes`.)*
+> **Requerimiento:** Crear tres vistas a partir de los reportes 04, 05 y 10, con los nombres `vw_disponibilidad_sucursal`, `vw_equipos_mayor_demanda` y `vw_saldos_pendientes`. El orden solicitado se aplicará al consultar las vistas, no a su definición. Las vistas se reutilizarán en la Fase 3 con los datos vigentes.
+
+Las tres vistas se definieron mediante `CREATE OR REPLACE VIEW` en `sql/04_vistas.sql` **sin cláusula `ORDER BY` interna**, aplicando el ordenamiento únicamente en las sentencias `SELECT` de comprobación. Al consultarlas en tiempo real sobre las tablas definitivas, quedan listas para reflejar automáticamente los cambios de la Fase 3.
+
+| Vista | Reporte base | Filas verificadas | Coincidencia con reporte |
+| :--- | :---: | :---: | :---: |
+| `vw_disponibilidad_sucursal` | Consulta 04 (`04.sql`) | **8** | Exacta (incluye `MaquiRent Flores` en `0`) |
+| `vw_equipos_mayor_demanda` | Consulta 05 (`05.sql`) | **17** | Exacta (excluye contratos anulados y modelos sin demanda) |
+| `vw_saldos_pendientes` | Consulta 10 (`10.sql`) | **85** | Exacta (incluye contratos sin pagos, solo saldos > 0) |
+
+### 6.1 Creación y registro en `USER_VIEWS`
+
+![Figura 24. Creación de las tres vistas y confirmación en USER_VIEWS](imagenes/04_fase2/vistas/01_creacion_vistas.png)
+
+### 6.2 `vw_disponibilidad_sucursal` (equivalente a Consulta 04)
+
+Consultada mediante `SELECT * FROM vw_disponibilidad_sucursal ORDER BY sucursal ASC, TO_NUMBER(codigo_sucursal) ASC;`, devuelve exactamente las **8 sucursales** y las **84 unidades** distribuidas por estado operativo.
+
+![Figura 25. Resultado de consulta sobre vw_disponibilidad_sucursal](imagenes/04_fase2/vistas/02_vw_disponibilidad_sucursal.png)
+
+### 6.3 `vw_equipos_mayor_demanda` (equivalente a Consulta 05)
+
+Consultada mediante `SELECT * FROM vw_equipos_mayor_demanda ORDER BY total_asignaciones DESC, TO_NUMBER(cod_modelo) ASC;`, devuelve exactamente los **17 modelos** con demanda ordenada de mayor a menor cantidad de asignaciones.
+
+![Figura 26. Resultado de consulta sobre vw_equipos_mayor_demanda](imagenes/04_fase2/vistas/03_vw_equipos_mayor_demanda.png)
+
+### 6.4 `vw_saldos_pendientes` (equivalente a Consulta 10)
+
+Consultada mediante `SELECT * FROM vw_saldos_pendientes ORDER BY saldo_pendiente DESC, TO_NUMBER(numero_contrato) ASC;`, devuelve exactamente los **85 contratos** no anulados con saldo mayor a cero (encabezados por los contratos `39`, `150` y `97`).
+
+![Figura 27. Resultado de consulta sobre vw_saldos_pendientes](imagenes/04_fase2/vistas/04_vw_saldos_pendientes.png)
